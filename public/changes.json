@@ -1,15 +1,1 @@
-[
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-DEN-PIT",
-    "away": "DEN",
-    "home": "PIT",
-    "week": 12,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  }
-]
+[]

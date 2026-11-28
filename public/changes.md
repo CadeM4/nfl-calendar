@@ -1,8 +1,5 @@
 # Schedule changes
 
-Verified: 2026-11-28T10:38:34Z
+Verified: 2026-11-28T21:48:22Z
 
-## UPDATED: DEN @ PIT — Week 12
-
-- Status: live → final
-
+No event changes since the previous successful refresh.
