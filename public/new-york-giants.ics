@@ -266,9 +266,9 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Indianapolis Colts
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:33a24dac7a2095d32c081743d88acab8@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew York Giants @ Indianapolis Colts\n
@@ -282,7 +282,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew York Giants @ Indianapolis Colts\n
  or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
  enue\nLucas Oil Stadium\nIndianapolis\n\nSchedule source: https://www.nfl.
  com/games/giants-at-colts-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Lucas Oil Stadium\nIndianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

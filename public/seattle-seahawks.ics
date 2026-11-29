@@ -264,9 +264,9 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ San Francisco 49ers
 DTSTART:20261129T212500Z
 DTEND:20261130T004000Z
-DTSTAMP:20261117T105148Z
+DTSTAMP:20261129T215058Z
 UID:e8f60938b1f588a6811717daca5543c0@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nSeattle Seahawks @ San Francisco 49ers
@@ -280,7 +280,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nSeattle Seahawks @ San Francisco 49ers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
  .com/games/seahawks-at-49ers-2026-reg-12
-LAST-MODIFIED:20261117T105148Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

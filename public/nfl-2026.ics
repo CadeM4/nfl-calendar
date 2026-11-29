@@ -4277,9 +4277,9 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Minnesota Vikings
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:7a73d90f4e1dbaf0094f6b7b1e731c8e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nAtlanta Falcons @ Minnesota Vikings\n\n
@@ -4293,7 +4293,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nAtlanta Falcons @ Minnesota Vikings\n\n
  r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
  nue\nU.S. Bank Stadium\nMinneapolis\n\nSchedule source: https://www.nfl.co
  m/games/falcons-at-vikings-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4303,9 +4303,9 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Houston Texans
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:f374d85e2deff2713b6f88c3b82c5bbc@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nBaltimore Ravens @ Houston Texans\n\nKi
@@ -4319,7 +4319,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nBaltimore Ravens @ Houston Texans\n\nKi
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nReliant Stadium\nHouston\n\nSchedule source: https://www.nfl.co
  m/games/ravens-at-texans-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Reliant Stadium\nHouston
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4329,9 +4329,9 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Cincinnati Bengals
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261117T222946Z
+DTSTAMP:20261129T215058Z
 UID:6c2263de726f7376b081789bb987e009@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew Orleans Saints @ Cincinnati Bengals
@@ -4345,7 +4345,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew Orleans Saints @ Cincinnati Bengals
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nPaycor Stadium\nCincinnati\n\nSchedule source: https://ww
  w.nfl.com/games/saints-at-bengals-2026-reg-12
-LAST-MODIFIED:20261117T222946Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4355,9 +4355,9 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Indianapolis Colts
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:33a24dac7a2095d32c081743d88acab8@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew York Giants @ Indianapolis Colts\n
@@ -4371,7 +4371,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew York Giants @ Indianapolis Colts\n
  or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
  enue\nLucas Oil Stadium\nIndianapolis\n\nSchedule source: https://www.nfl.
  com/games/giants-at-colts-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Lucas Oil Stadium\nIndianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4381,9 +4381,9 @@ BEGIN:VEVENT
 SUMMARY:New York Jets @ Miami Dolphins
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:115a78095509f13f3337cc15a5ed9f19@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew York Jets @ Miami Dolphins\n\nKicko
@@ -4397,7 +4397,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew York Jets @ Miami Dolphins\n\nKicko
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.
  com/games/jets-at-dolphins-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4407,9 +4407,9 @@ BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Jacksonville Jaguars
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261117T222946Z
+DTSTAMP:20261129T215058Z
 UID:c95e7c35e12ccfdfc7e3d527406ce2ce@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nTennessee Titans @ Jacksonville Jaguars
@@ -4423,7 +4423,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nTennessee Titans @ Jacksonville Jaguars
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nEverBank Stadium\nJacksonville\n\nSchedule source: https://www.nf
  l.com/games/titans-at-jaguars-2026-reg-12
-LAST-MODIFIED:20261117T222946Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:EverBank Stadium\nJacksonville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4433,9 +4433,9 @@ BEGIN:VEVENT
 SUMMARY:New England Patriots @ Los Angeles Chargers
 DTSTART:20261129T210500Z
 DTEND:20261130T002000Z
-DTSTAMP:20261117T222946Z
+DTSTAMP:20261129T215058Z
 UID:d96c34c5c9db60c7f01afe702123f418@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew England Patriots @ Los Angeles Char
@@ -4449,7 +4449,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew England Patriots @ Los Angeles Char
   listings are for the US\; eligible subscriptions and geographic restricti
  ons apply.\n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: https://w
  ww.nfl.com/games/patriots-at-chargers-2026-reg-12
-LAST-MODIFIED:20261117T222946Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4459,9 +4459,9 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ San Francisco 49ers
 DTSTART:20261129T212500Z
 DTEND:20261130T004000Z
-DTSTAMP:20261117T105148Z
+DTSTAMP:20261129T215058Z
 UID:e8f60938b1f588a6811717daca5543c0@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nSeattle Seahawks @ San Francisco 49ers
@@ -4475,7 +4475,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nSeattle Seahawks @ San Francisco 49ers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
  .com/games/seahawks-at-49ers-2026-reg-12
-LAST-MODIFIED:20261117T105148Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4485,9 +4485,9 @@ BEGIN:VEVENT
 SUMMARY:Washington Commanders @ Arizona Cardinals
 DTSTART:20261129T212500Z
 DTEND:20261130T004000Z
-DTSTAMP:20261117T105148Z
+DTSTAMP:20261129T215058Z
 UID:2b6123455c7ecbf8548792381a153a7a@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nWashington Commanders @ Arizona Cardina
@@ -4501,7 +4501,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nWashington Commanders @ Arizona Cardina
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nState Farm Stadium\nGlendale\n\nSchedule source: https://www.nf
  l.com/games/commanders-at-cardinals-2026-reg-12
-LAST-MODIFIED:20261117T105148Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:State Farm Stadium\nGlendale
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

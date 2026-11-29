@@ -1,1 +1,119 @@
-[]
+[
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-ATL-MIN",
+    "away": "ATL",
+    "home": "MIN",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-BAL-HOU",
+    "away": "BAL",
+    "home": "HOU",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-NO-CIN",
+    "away": "NO",
+    "home": "CIN",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-NYG-IND",
+    "away": "NYG",
+    "home": "IND",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-NYJ-MIA",
+    "away": "NYJ",
+    "home": "MIA",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-TEN-JAX",
+    "away": "TEN",
+    "home": "JAX",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-NE-LAC",
+    "away": "NE",
+    "home": "LAC",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-SEA-SF",
+    "away": "SEA",
+    "home": "SF",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-WAS-ARI",
+    "away": "WAS",
+    "home": "ARI",
+    "week": 12,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  }
+]

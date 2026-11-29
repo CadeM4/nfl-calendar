@@ -267,9 +267,9 @@ BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Jacksonville Jaguars
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261117T222946Z
+DTSTAMP:20261129T215058Z
 UID:c95e7c35e12ccfdfc7e3d527406ce2ce@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nTennessee Titans @ Jacksonville Jaguars
@@ -283,7 +283,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nTennessee Titans @ Jacksonville Jaguars
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nEverBank Stadium\nJacksonville\n\nSchedule source: https://www.nf
  l.com/games/titans-at-jaguars-2026-reg-12
-LAST-MODIFIED:20261117T222946Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:EverBank Stadium\nJacksonville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -292,9 +292,9 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Houston Texans
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:f374d85e2deff2713b6f88c3b82c5bbc@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nBaltimore Ravens @ Houston Texans\n\nKi
@@ -308,7 +308,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nBaltimore Ravens @ Houston Texans\n\nKi
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nReliant Stadium\nHouston\n\nSchedule source: https://www.nfl.co
  m/games/ravens-at-texans-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Reliant Stadium\nHouston
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -263,9 +263,9 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Minnesota Vikings
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:7a73d90f4e1dbaf0094f6b7b1e731c8e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nAtlanta Falcons @ Minnesota Vikings\n\n
@@ -279,7 +279,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nAtlanta Falcons @ Minnesota Vikings\n\n
  r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
  nue\nU.S. Bank Stadium\nMinneapolis\n\nSchedule source: https://www.nfl.co
  m/games/falcons-at-vikings-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

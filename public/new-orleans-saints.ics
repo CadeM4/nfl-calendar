@@ -270,9 +270,9 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Cincinnati Bengals
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261117T222946Z
+DTSTAMP:20261129T215058Z
 UID:6c2263de726f7376b081789bb987e009@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew Orleans Saints @ Cincinnati Bengals
@@ -286,7 +286,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew Orleans Saints @ Cincinnati Bengals
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nPaycor Stadium\nCincinnati\n\nSchedule source: https://ww
  w.nfl.com/games/saints-at-bengals-2026-reg-12
-LAST-MODIFIED:20261117T222946Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

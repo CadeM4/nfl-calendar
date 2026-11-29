@@ -300,9 +300,9 @@ BEGIN:VEVENT
 SUMMARY:New York Jets @ Miami Dolphins
 DTSTART:20261129T180000Z
 DTEND:20261129T211500Z
-DTSTAMP:20261116T095549Z
+DTSTAMP:20261129T215058Z
 UID:115a78095509f13f3337cc15a5ed9f19@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nNew York Jets @ Miami Dolphins\n\nKicko
@@ -316,7 +316,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nNew York Jets @ Miami Dolphins\n\nKicko
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.
  com/games/jets-at-dolphins-2026-reg-12
-LAST-MODIFIED:20261116T095549Z
+LAST-MODIFIED:20261129T215058Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
