@@ -315,18 +315,23 @@ BEGIN:VEVENT
 SUMMARY:Denver Broncos @ New York Jets
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261130T115453Z
 UID:ac34c5197aca3924efe3f1dc73f66f76@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nDenver Broncos @ New York Jets\n\nKicko
  ff: Sunday\, December 13\, 2026 at 1:00 PM EST (America/New_York)\nEstimat
- ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional broadcas
- t\; local market coverage varies.\n\nVenue\nMetLife Stadium\nEast Rutherfo
- rd\n\nSchedule source: https://www.nfl.com/games/broncos-at-jets-2026-reg-
- 14
-LAST-MODIFIED:20260927T005047Z
+ ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: NFL+\,
+  Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon vi
+ ewing\; local and national blackouts apply.\nNFL+: local and primetime liv
+ e game streams require a phone or tablet\; market and device restrictions 
+ apply.\nParamount+: this game must be carried by your local CBS station.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https://www.
+ nfl.com/games/broncos-at-jets-2026-reg-14
+LAST-MODIFIED:20261130T115453Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

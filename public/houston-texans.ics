@@ -319,18 +319,23 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Washington Commanders
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261130T115453Z
 UID:6d46e1e18067a17775e02c5d8adf6119@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nHouston Texans @ Washington Commanders
  \n\nKickoff: Sunday\, December 13\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nNorthwest Stadium\nLa
- ndover\n\nSchedule source: https://www.nfl.com/games/texans-at-commanders-
- 2026-reg-14
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreamin
+ g: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday aft
+ ernoon viewing\; local and national blackouts apply.\nNFL+: local and prim
+ etime live game streams require a phone or tablet\; market and device rest
+ rictions apply.\nParamount+: this game must be carried by your local CBS s
+ tation.\nRegional broadcast\; local market coverage varies.\nStreaming lis
+ tings are for the US\; eligible subscriptions and geographic restrictions 
+ apply.\n\nVenue\nNorthwest Stadium\nLandover\n\nSchedule source: https://w
+ ww.nfl.com/games/texans-at-commanders-2026-reg-14
+LAST-MODIFIED:20261130T115453Z
 LOCATION:Northwest Stadium\nLandover
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
