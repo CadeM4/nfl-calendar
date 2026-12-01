@@ -1068,10 +1068,10 @@
     "fingerprint": "ffe2ded92d6550984dd80920115b66944652a34bf5f1645783e03af366a59715"
   },
   "2026-REG-CAR-TB": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-10-08T00:16:06Z",
-    "fingerprint": "f94c293c41d70b480279a7750f72690c7fee162d0eafb24f66a06b7a318e8e26"
+    "modified": "2026-12-01T04:47:47Z",
+    "fingerprint": "9ba1de2877102d5668ba896cc25ad85a056445ac74a88d070ed8944477e9a84a"
   },
   "2026-REG-KC-LAR": {
     "sequence": 0,
@@ -1212,28 +1212,28 @@
     "fingerprint": "1eca3438abc6d3ca8e5e95bc13f00ea92e213ec24de13bd6ecb17fdca46a1115"
   },
   "2026-REG-LAC-LV": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "e9533764fc3b86d5101172aca4050fb5e0c0b85940cd998ca5ccdcd387b82987"
+    "modified": "2026-12-01T04:47:47Z",
+    "fingerprint": "cad675f5ac58dc6fcfd85e3ff218d99aec727db2d55ca96d98a9f235d3a90bf5"
   },
   "2026-REG-KC-CIN": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "73d80c340ac32819d6566e060d2000f50af9f3944137d73d0bfc4c8260364cb2"
+    "modified": "2026-12-01T04:47:47Z",
+    "fingerprint": "071d3d0815a4e4aef6060c49b7396db82f89acbd2d190a3eb32ef63912cdac34"
   },
   "2026-REG-LAR-SF": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "d460e760a4405944592fbed944abd5188302708301264a46b7472bcb60e03999"
+    "modified": "2026-12-01T04:47:47Z",
+    "fingerprint": "e4663769f3a2e57fdbd5239f2cadb1ce242a95cefd7873b07b70934ac6677667"
   },
   "2026-REG-NYG-SEA": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "6ba7da5a196e30f75b4baba25294943a62aa5e378c8d6267c7722f2168040982"
+    "modified": "2026-12-01T04:47:47Z",
+    "fingerprint": "2644aaed6a356eae482f6a66e2de15007e80b491ca75a92b777f41dd99f9d43d"
   },
   "2026-REG-BUF-GB": {
     "sequence": 0,

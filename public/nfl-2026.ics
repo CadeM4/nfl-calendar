@@ -4535,9 +4535,9 @@ BEGIN:VEVENT
 SUMMARY:Carolina Panthers @ Tampa Bay Buccaneers
 DTSTART:20261201T011500Z
 DTEND:20261201T043000Z
-DTSTAMP:20261008T001606Z
+DTSTAMP:20261201T044747Z
 UID:2738bc9d4119f189e3be0396db801401@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 12
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 12\n\nCarolina Panthers @ Tampa Bay Buccaneer
@@ -4549,7 +4549,7 @@ DESCRIPTION:NFL 2026 · Week 12\n\nCarolina Panthers @ Tampa Bay Buccaneer
  and geographic restrictions apply.\nUS national broadcast.\n\nVenue\nRaymo
  nd James Stadium\nTampa\n\nSchedule source: https://www.nfl.com/games/pant
  hers-at-buccaneers-2026-reg-12
-LAST-MODIFIED:20261008T001606Z
+LAST-MODIFIED:20261201T044747Z
 LOCATION:Raymond James Stadium\nTampa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5137,18 +5137,23 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Las Vegas Raiders
 DTSTART:20261213T210500Z
 DTEND:20261214T002000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261201T044747Z
 UID:6fe3f6c1e27b45120f472f5b38ecf250@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
  s\n\nKickoff: Sunday\, December 13\, 2026 at 4:05 PM EST (America/New_York
- )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegiona
- l broadcast\; local market coverage varies.\n\nVenue\nAllegiant Stadium\nP
- aradise\n\nSchedule source: https://www.nfl.com/games/chargers-at-raiders-
- 2026-reg-14
-LAST-MODIFIED:20260927T005047Z
+ )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreami
+ ng: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday af
+ ternoon viewing\; local and national blackouts apply.\nNFL+: local and pri
+ metime live game streams require a phone or tablet\; market and device res
+ trictions apply.\nParamount+: this game must be carried by your local CBS 
+ station.\nRegional broadcast\; local market coverage varies.\nStreaming li
+ stings are for the US\; eligible subscriptions and geographic restrictions
+  apply.\n\nVenue\nAllegiant Stadium\nParadise\n\nSchedule source: https://
+ www.nfl.com/games/chargers-at-raiders-2026-reg-14
+LAST-MODIFIED:20261201T044747Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5158,18 +5163,23 @@ BEGIN:VEVENT
 SUMMARY:Kansas City Chiefs @ Cincinnati Bengals
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261201T044747Z
 UID:bc07ddd15fe1d3c6b9e01f6899c937c5@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nKansas City Chiefs @ Cincinnati Bengals
  \n\nKickoff: Sunday\, December 13\, 2026 at 4:25 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nPaycor Stadium\nCinci
- nnati\n\nSchedule source: https://www.nfl.com/games/chiefs-at-bengals-2026
- -reg-14
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nPaycor Stadium\nCincinnati\n\nSchedule source: https://www.nfl.co
+ m/games/chiefs-at-bengals-2026-reg-14
+LAST-MODIFIED:20261201T044747Z
 LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5179,18 +5189,23 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Rams @ San Francisco 49ers
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261201T044747Z
 UID:f93d1db696e892d793b6cff921e761f9@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Rams @ San Francisco 49ers
  \n\nKickoff: Sunday\, December 13\, 2026 at 4:25 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nLevi's® Stadium\nSan
- ta Clara\n\nSchedule source: https://www.nfl.com/games/rams-at-49ers-2026-
- reg-14
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
+ .com/games/rams-at-49ers-2026-reg-14
+LAST-MODIFIED:20261201T044747Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5200,17 +5215,23 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Seattle Seahawks
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261201T044747Z
 UID:47ae21a647fce3798b59d20587e3b5af@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nNew York Giants @ Seattle Seahawks\n\nK
  ickoff: Sunday\, December 13\, 2026 at 4:25 PM EST (America/New_York)\nEst
- imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broa
- dcast\; local market coverage varies.\n\nVenue\nLumen Field\nSeattle\n\nSc
- hedule source: https://www.nfl.com/games/giants-at-seahawks-2026-reg-14
-LAST-MODIFIED:20260927T005047Z
+ imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FO
+ X One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.\n
+ NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; local
+  and national blackouts apply.\nNFL+: local and primetime live game stream
+ s require a phone or tablet\; market and device restrictions apply.\nRegio
+ nal broadcast\; local market coverage varies.\nStreaming listings are for 
+ the US\; eligible subscriptions and geographic restrictions apply.\n\nVenu
+ e\nLumen Field\nSeattle\n\nSchedule source: https://www.nfl.com/games/gian
+ ts-at-seahawks-2026-reg-14
+LAST-MODIFIED:20261201T044747Z
 LOCATION:Lumen Field\nSeattle
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

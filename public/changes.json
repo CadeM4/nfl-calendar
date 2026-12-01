@@ -1,48 +1,9 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-NE-LAC",
-    "away": "NE",
-    "home": "LAC",
-    "week": 12,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-SEA-SF",
-    "away": "SEA",
-    "home": "SF",
-    "week": 12,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-WAS-ARI",
-    "away": "WAS",
-    "home": "ARI",
-    "week": 12,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-LV-CLE",
-    "away": "LV",
-    "home": "CLE",
+    "id": "2026-REG-CAR-TB",
+    "away": "CAR",
+    "home": "TB",
     "week": 12,
     "fields": {
       "status": {
@@ -53,9 +14,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-CHI-MIA",
-    "away": "CHI",
-    "home": "MIA",
+    "id": "2026-REG-LAC-LV",
+    "away": "LAC",
+    "home": "LV",
     "week": 14,
     "fields": {
       "broadcast": {
@@ -89,81 +50,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-DEN-NYJ",
-    "away": "DEN",
-    "home": "NYJ",
-    "week": 14,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [
-            "NFL+",
-            "Paramount+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "Paramount+: this game must be carried by your local CBS station.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-HOU-WAS",
-    "away": "HOU",
-    "home": "WAS",
-    "week": 14,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [
-            "NFL+",
-            "Paramount+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "Paramount+: this game must be carried by your local CBS station.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-IND-PHI",
-    "away": "IND",
-    "home": "PHI",
+    "id": "2026-REG-KC-CIN",
+    "away": "KC",
+    "home": "CIN",
     "week": 14,
     "fields": {
       "broadcast": {
@@ -197,9 +86,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-TB-BAL",
-    "away": "TB",
-    "home": "BAL",
+    "id": "2026-REG-LAR-SF",
+    "away": "LAR",
+    "home": "SF",
     "week": 14,
     "fields": {
       "broadcast": {
@@ -233,9 +122,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-TEN-DET",
-    "away": "TEN",
-    "home": "DET",
+    "id": "2026-REG-NYG-SEA",
+    "away": "NYG",
+    "home": "SEA",
     "week": 14,
     "fields": {
       "broadcast": {
