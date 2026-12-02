@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-01T04:47:47Z",
+  "fetched_at": "2026-12-02T05:55:31Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -8891,6 +8891,51 @@
       "source_week": 14
     },
     {
+      "id": "2026-REG-KC-CIN",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 14,
+      "away": "KC",
+      "home": "CIN",
+      "start_time": "2026-12-13T18:00:00Z",
+      "date": "2026-12-13",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-10",
+      "venue": {
+        "name": "Paycor Stadium",
+        "city": "Cincinnati",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "FOX"
+        ],
+        "streaming": [
+          "FOX One",
+          "NFL+"
+        ],
+        "notes": [
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "FOX One: local FOX coverage and market restrictions apply.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14",
+      "source_ids": {
+        "nfl": "ac412c64-4feb-11f1-abca-2c54536568a9",
+        "elias": "2026121309",
+        "gsis": "60381",
+        "slug": "chiefs-at-bengals-2026-reg-14"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 14
+    },
+    {
       "id": "2026-REG-NO-CAR",
       "season": 2026,
       "season_type": "REG",
@@ -9058,51 +9103,6 @@
         "elias": "2026121308",
         "gsis": "60380",
         "slug": "chargers-at-raiders-2026-reg-14"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 14
-    },
-    {
-      "id": "2026-REG-KC-CIN",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 14,
-      "away": "KC",
-      "home": "CIN",
-      "start_time": "2026-12-13T21:25:00Z",
-      "date": "2026-12-13",
-      "time_tbd": false,
-      "date_tbd": false,
-      "week_date": "2026-12-10",
-      "venue": {
-        "name": "Paycor Stadium",
-        "city": "Cincinnati",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [
-          "FOX"
-        ],
-        "streaming": [
-          "FOX One",
-          "NFL+"
-        ],
-        "notes": [
-          "Regional broadcast; local market coverage varies.",
-          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-          "FOX One: local FOX coverage and market restrictions apply.",
-          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-        ]
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14",
-      "source_ids": {
-        "nfl": "ac412c64-4feb-11f1-abca-2c54536568a9",
-        "elias": "2026121309",
-        "gsis": "60381",
-        "slug": "chiefs-at-bengals-2026-reg-14"
       },
       "category": null,
       "international": false,

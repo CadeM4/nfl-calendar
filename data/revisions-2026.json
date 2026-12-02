@@ -1218,10 +1218,10 @@
     "fingerprint": "cad675f5ac58dc6fcfd85e3ff218d99aec727db2d55ca96d98a9f235d3a90bf5"
   },
   "2026-REG-KC-CIN": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-01T04:47:47Z",
-    "fingerprint": "071d3d0815a4e4aef6060c49b7396db82f89acbd2d190a3eb32ef63912cdac34"
+    "modified": "2026-12-02T05:55:31Z",
+    "fingerprint": "99f78cb0d7b0e072a1f300685c2ee0ff6eca0ea0881a7be3f402f42a15a4e359"
   },
   "2026-REG-LAR-SF": {
     "sequence": 1,
