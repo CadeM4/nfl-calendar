@@ -1,4 +1,4 @@
-icalendar==7.3.0
+icalendar==7.3.2
 tzdata==2026.4
 python-dateutil==2.9.0.post0
 six==1.17.0
