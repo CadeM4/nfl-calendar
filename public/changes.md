@@ -1,8 +1,12 @@
 # Schedule changes
 
-Verified: 2026-12-02T05:55:31Z
+Verified: 2026-12-03T10:23:32Z
 
-## UPDATED: KC @ CIN — Week 14
+## UPDATED: ATL @ CLE — Week 14
 
-- Start time: Sun Dec 13, 2026 04:25 PM EST → Sun Dec 13, 2026 01:00 PM EST
+- Broadcast: tv: CBS; notes: Regional broadcast; local market coverage varies. → tv: CBS; streaming: NFL+, Paramount+; notes: Regional broadcast; local market coverage varies., NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply., Paramount+: this game must be carried by your local CBS station., NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply., Streaming listings are for the US; eligible subscriptions and geographic restrictions apply.
+
+## UPDATED: NO @ CAR — Week 14
+
+- Broadcast: tv: CBS; notes: Regional broadcast; local market coverage varies. → tv: CBS; streaming: NFL+, Paramount+; notes: Regional broadcast; local market coverage varies., NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply., Paramount+: this game must be carried by your local CBS station., NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply., Streaming listings are for the US; eligible subscriptions and geographic restrictions apply.
 

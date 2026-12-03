@@ -1164,10 +1164,10 @@
     "fingerprint": "b8b1265027af8aa627b1b24676062d4ba8ef03c347ad071d45c36a078b11b70c"
   },
   "2026-REG-ATL-CLE": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "1b6f62a687feb5034e8e7c3e849aa1d270c4d08f6882c310c9556dd088395404"
+    "modified": "2026-12-03T10:23:32Z",
+    "fingerprint": "8c7d0d5d2b4d6b6620812785a69afcf33cc0f494f0c767c98ba7b2286e34b969"
   },
   "2026-REG-CHI-MIA": {
     "sequence": 1,
@@ -1194,10 +1194,10 @@
     "fingerprint": "95f97000f7a7e36441eda1c10b5130622792c80056748fde6f7923d3186d1e40"
   },
   "2026-REG-NO-CAR": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "9dda5ee4b9a08acfe92bd86983f693a53f5c47216834a262901fdbf0f64cb92c"
+    "modified": "2026-12-03T10:23:32Z",
+    "fingerprint": "56aca4da23afaa206ecbf674a1dd6ebc3c47ea80c625757d99680d556c37cbde"
   },
   "2026-REG-TB-BAL": {
     "sequence": 1,
