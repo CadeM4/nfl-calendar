@@ -908,9 +908,9 @@ BEGIN:VEVENT
 SUMMARY:Kansas City Chiefs @ Los Angeles Rams
 DTSTART:20261204T011500Z
 DTEND:20261204T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261204T083938Z
 UID:dca78298adc22f1734a1666becd5ed11@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nKansas City Chiefs @ Los Angeles Rams\n
@@ -921,7 +921,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nKansas City Chiefs @ Los Angeles Rams\n
  for the US\; eligible subscriptions and geographic restrictions apply.\nUS
   national broadcast.\n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source:
   https://www.nfl.com/games/chiefs-at-rams-2026-reg-13
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261204T083938Z
 LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

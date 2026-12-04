@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-03T10:23:32Z",
+  "fetched_at": "2026-12-04T08:39:38Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -8033,7 +8033,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13",
       "source_ids": {
         "nfl": "abdfe9fb-4feb-11f1-abca-2c54536568a9",

@@ -1074,10 +1074,10 @@
     "fingerprint": "9ba1de2877102d5668ba896cc25ad85a056445ac74a88d070ed8944477e9a84a"
   },
   "2026-REG-KC-LAR": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "91cff62a2363e938960f091a007101f77e4b7451cbde4748a66ef329f2a01774"
+    "modified": "2026-12-04T08:39:38Z",
+    "fingerprint": "698faf4486f07c62ae461ea84a32457aad7792d3cef0a741a3c24c77e84b7bda"
   },
   "2026-REG-CIN-CLE": {
     "sequence": 1,
