@@ -1,8 +1,5 @@
 # Schedule changes
 
-Verified: 2026-12-04T08:39:38Z
+Verified: 2026-12-04T22:03:42Z
 
-## UPDATED: KC @ LAR — Week 13
-
-- Status: scheduled → final
-
+No event changes since the previous successful refresh.
