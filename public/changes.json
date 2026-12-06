@@ -1,1 +1,145 @@
-[]
+[
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-CIN-CLE",
+    "away": "CIN",
+    "home": "CLE",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-DET-ATL",
+    "away": "DET",
+    "home": "ATL",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-GB-NO",
+    "away": "GB",
+    "home": "NO",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-JAX-CHI",
+    "away": "JAX",
+    "home": "CHI",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-LAC-TB",
+    "away": "LAC",
+    "home": "TB",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-SF-NYG",
+    "away": "SF",
+    "home": "NYG",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-WAS-TEN",
+    "away": "WAS",
+    "home": "TEN",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-MIA-DEN",
+    "away": "MIA",
+    "home": "DEN",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-PHI-ARI",
+    "away": "PHI",
+    "home": "ARI",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-BUF-NE",
+    "away": "BUF",
+    "home": "NE",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-CAR-MIN",
+    "away": "CAR",
+    "home": "MIN",
+    "week": 13,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  }
+]

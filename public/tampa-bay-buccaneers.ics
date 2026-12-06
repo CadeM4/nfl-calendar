@@ -292,9 +292,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Tampa Bay Buccaneers
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z
-DTSTAMP:20261123T105607Z
+DTSTAMP:20261206T215814Z
 UID:46997c0ef809dc5f867b8f66abc3ed73@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nLos Angeles Chargers @ Tampa Bay Buccan
@@ -308,7 +308,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nLos Angeles Chargers @ Tampa Bay Buccan
  listings are for the US\; eligible subscriptions and geographic restrictio
  ns apply.\n\nVenue\nRaymond James Stadium\nTampa\n\nSchedule source: https
  ://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13
-LAST-MODIFIED:20261123T105607Z
+LAST-MODIFIED:20261206T215814Z
 LOCATION:Raymond James Stadium\nTampa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

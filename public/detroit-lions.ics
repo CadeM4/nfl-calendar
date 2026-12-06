@@ -293,9 +293,9 @@ BEGIN:VEVENT
 SUMMARY:Detroit Lions @ Atlanta Falcons
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z
-DTSTAMP:20261123T105607Z
+DTSTAMP:20261206T215814Z
 UID:25b167a64fb3015df0b27d39da35fbc7@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nDetroit Lions @ Atlanta Falcons\n\nKick
@@ -309,7 +309,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nDetroit Lions @ Atlanta Falcons\n\nKick
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https://www.nf
  l.com/games/lions-at-falcons-2026-reg-13
-LAST-MODIFIED:20261123T105607Z
+LAST-MODIFIED:20261206T215814Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

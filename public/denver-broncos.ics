@@ -289,9 +289,9 @@ BEGIN:VEVENT
 SUMMARY:Miami Dolphins @ Denver Broncos
 DTSTART:20261206T210500Z
 DTEND:20261207T002000Z
-DTSTAMP:20261125T112903Z
+DTSTAMP:20261206T215814Z
 UID:0f95da104ef7de2e80cb4bede663037f@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nMiami Dolphins @ Denver Broncos\n\nKick
@@ -305,7 +305,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nMiami Dolphins @ Denver Broncos\n\nKick
  US\; eligible subscriptions and geographic restrictions apply.\n\nVenue\nE
  mpower Field at Mile High\nDenver\n\nSchedule source: https://www.nfl.com/
  games/dolphins-at-broncos-2026-reg-13
-LAST-MODIFIED:20261125T112903Z
+LAST-MODIFIED:20261206T215814Z
 LOCATION:Empower Field at Mile High\nDenver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

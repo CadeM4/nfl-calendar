@@ -293,9 +293,9 @@ BEGIN:VEVENT
 SUMMARY:Jacksonville Jaguars @ Chicago Bears
 DTSTART:20261206T180000Z
 DTEND:20261206T211500Z
-DTSTAMP:20261123T105607Z
+DTSTAMP:20261206T215814Z
 UID:8e0ca3856776f1cee713733f09b1acfc@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nJacksonville Jaguars @ Chicago Bears\n
@@ -309,7 +309,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nJacksonville Jaguars @ Chicago Bears\n
  r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
  nue\nSoldier Field\nChicago\n\nSchedule source: https://www.nfl.com/games/
  jaguars-at-bears-2026-reg-13
-LAST-MODIFIED:20261123T105607Z
+LAST-MODIFIED:20261206T215814Z
 LOCATION:Soldier Field\nChicago
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

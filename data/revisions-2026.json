@@ -1080,70 +1080,70 @@
     "fingerprint": "698faf4486f07c62ae461ea84a32457aad7792d3cef0a741a3c24c77e84b7bda"
   },
   "2026-REG-CIN-CLE": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "f21b004b9703a0d6af72f478a35dd6afa388c6031c3b4f76f190cedcb4c4afb7"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "775e92645d61ec7a2eb37b681e87eef3258556c6098425e07f76c2cc13e8b4b2"
   },
   "2026-REG-DET-ATL": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "c3ed10a59dd745a0ac67fc20798bb762a17d759bbc2cbcd0e85880dd2b776d15"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "bf91a71190b08e0a60b1e36ea41416ed435147ddd0d0a87238d5b0895c4bf889"
   },
   "2026-REG-GB-NO": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "61a2b6d88dd6f24c31f918aceb71e5817c603ccfc354f9aebb849af5342cfc51"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "ea5675855c0d0e07e6780217ebd12ad431b45c83e22da1fe5fb86d687446765b"
   },
   "2026-REG-JAX-CHI": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "81cfb8acba16351c53ebe3f75670891acbdf88c2c50318cbed2f22f72c8ba2b7"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "30172592a93951d09afa405fb18f72f81ebec5b563a82d06368c3cce6e49925e"
   },
   "2026-REG-LAC-TB": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "6edd8cddcf94ca425223786a7446c8817f94ace3b9d752984a0e5afa48a0844f"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "02cd588ef02c78a2559423abf501f7be88b651bdd18d7b71045a18161f07adaf"
   },
   "2026-REG-SF-NYG": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-23T10:56:07Z",
-    "fingerprint": "305b5fb6f1ccff72298569cb0125b1b020b516621c892439950f1c810a73b1f5"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "c44cd7bfe69d51a067dd7ec80f640de9ac8156ae5dbb773fe73703ae15cc45a0"
   },
   "2026-REG-WAS-TEN": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-24T23:32:04Z",
-    "fingerprint": "2041c5df81a834c8ba215115a7e400919d8981b804a57af922871049ea053d2f"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "ec1619ff890ea95630b7ce46628007ad48fe1208a26f267ec2aa43ada893dd50"
   },
   "2026-REG-MIA-DEN": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-25T11:29:03Z",
-    "fingerprint": "424673bdea34cf7549cbb6073e6cb1a549a51260ed8b6454bb3af8beaec28a0b"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "fcbf69b39999768aae979a52a74536c861a37bb7da51b1eeae78591974cc03b5"
   },
   "2026-REG-PHI-ARI": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-24T01:45:00Z",
-    "fingerprint": "ba3e8ba7f5f78085f38b85c9d864b2fe85d74283a6ddaba8dbe718747b11fad3"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "5f86e9721e82a77d9f3808e3a7a24cd0e853b064543a4b2e5e2f9828a3dd75bf"
   },
   "2026-REG-BUF-NE": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-24T01:45:00Z",
-    "fingerprint": "273c5c4bddcbbbdef720517929db39559c1dccb698ee31227d6ba3cfb277dc52"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "7a92b6f1ce2414217ede9879ba8f3c81372c2bbb7b1d84b33dfa9eee8a338e6a"
   },
   "2026-REG-CAR-MIN": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-24T01:45:00Z",
-    "fingerprint": "c7b6a22f91013c49f4de3a79103b9f2dfd11788bbc416b7d0e2796ca63da2fea"
+    "modified": "2026-12-06T21:58:14Z",
+    "fingerprint": "b691e1a119255e79a3bcc1a7091973a9b844c0a8166f695b96cf69cadf9b9f78"
   },
   "2026-REG-HOU-PIT": {
     "sequence": 0,
