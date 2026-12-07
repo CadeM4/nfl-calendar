@@ -343,18 +343,23 @@ BEGIN:VEVENT
 SUMMARY:Jacksonville Jaguars @ Houston Texans
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:edef24b214541f3d8b00fa95ce914950@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nJacksonville Jaguars @ Houston Texans\n
  \nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nReliant Stadium\nHousto
- n\n\nSchedule source: https://www.nfl.com/games/jaguars-at-texans-2026-reg
- -15
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming:
+  NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday after
+ noon viewing\; local and national blackouts apply.\nNFL+: local and primet
+ ime live game streams require a phone or tablet\; market and device restri
+ ctions apply.\nParamount+: this game must be carried by your local CBS sta
+ tion.\nRegional broadcast\; local market coverage varies.\nStreaming listi
+ ngs are for the US\; eligible subscriptions and geographic restrictions ap
+ ply.\n\nVenue\nReliant Stadium\nHouston\n\nSchedule source: https://www.nf
+ l.com/games/jaguars-at-texans-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Reliant Stadium\nHouston
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

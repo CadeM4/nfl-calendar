@@ -931,9 +931,9 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Pittsburgh Steelers
 DTSTART:20261207T012000Z
 DTEND:20261207T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:c567ff618be109658f1dbbd5a5ce37a0@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
@@ -945,7 +945,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
  ns apply.\nUS national broadcast.\n\nVenue\nAcrisure Stadium\nPittsburgh\n
  \nSchedule source: https://www.nfl.com/games/texans-at-steelers-2026-reg-1
  3
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

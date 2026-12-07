@@ -337,18 +337,23 @@ BEGIN:VEVENT
 SUMMARY:Miami Dolphins @ Green Bay Packers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:14346f47e5f820697c4667652b6fddd9@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nMiami Dolphins @ Green Bay Packers\n\nK
  ickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\nEst
- imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broa
- dcast\; local market coverage varies.\n\nVenue\nLambeau Field\nGreen Bay\n
- \nSchedule source: https://www.nfl.com/games/dolphins-at-packers-2026-reg-
- 15
-LAST-MODIFIED:20260927T005047Z
+ imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FO
+ X One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.\n
+ NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; local
+  and national blackouts apply.\nNFL+: local and primetime live game stream
+ s require a phone or tablet\; market and device restrictions apply.\nRegio
+ nal broadcast\; local market coverage varies.\nStreaming listings are for 
+ the US\; eligible subscriptions and geographic restrictions apply.\n\nVenu
+ e\nLambeau Field\nGreen Bay\n\nSchedule source: https://www.nfl.com/games/
+ dolphins-at-packers-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Lambeau Field\nGreen Bay
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

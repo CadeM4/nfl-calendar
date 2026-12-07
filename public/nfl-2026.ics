@@ -4764,9 +4764,9 @@ BEGIN:VEVENT
 SUMMARY:Miami Dolphins @ Denver Broncos
 DTSTART:20261206T210500Z
 DTEND:20261207T002000Z
-DTSTAMP:20261206T215814Z
+DTSTAMP:20261207T114815Z
 UID:0f95da104ef7de2e80cb4bede663037f@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nMiami Dolphins @ Denver Broncos\n\nKick
@@ -4780,7 +4780,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nMiami Dolphins @ Denver Broncos\n\nKick
  US\; eligible subscriptions and geographic restrictions apply.\n\nVenue\nE
  mpower Field at Mile High\nDenver\n\nSchedule source: https://www.nfl.com/
  games/dolphins-at-broncos-2026-reg-13
-LAST-MODIFIED:20261206T215814Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Empower Field at Mile High\nDenver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4790,9 +4790,9 @@ BEGIN:VEVENT
 SUMMARY:Philadelphia Eagles @ Arizona Cardinals
 DTSTART:20261206T210500Z
 DTEND:20261207T002000Z
-DTSTAMP:20261206T215814Z
+DTSTAMP:20261207T114815Z
 UID:34e9f062d2582da4f42ceeb4bbd759c9@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nPhiladelphia Eagles @ Arizona Cardinals
@@ -4806,7 +4806,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nPhiladelphia Eagles @ Arizona Cardinals
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nState Farm Stadium\nGlendale\n\nSchedule source: https://www.nfl.
  com/games/eagles-at-cardinals-2026-reg-13
-LAST-MODIFIED:20261206T215814Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:State Farm Stadium\nGlendale
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4816,9 +4816,9 @@ BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ New England Patriots
 DTSTART:20261206T212500Z
 DTEND:20261207T004000Z
-DTSTAMP:20261206T215814Z
+DTSTAMP:20261207T114815Z
 UID:193174cf3af3a1d2bf2d904d08fe1297@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nBuffalo Bills @ New England Patriots\n
@@ -4832,7 +4832,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nBuffalo Bills @ New England Patriots\n
  gs are for the US\; eligible subscriptions and geographic restrictions app
  ly.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule source: https://www
  .nfl.com/games/bills-at-patriots-2026-reg-13
-LAST-MODIFIED:20261206T215814Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Gillette Stadium\nFoxborough
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4842,9 +4842,9 @@ BEGIN:VEVENT
 SUMMARY:Carolina Panthers @ Minnesota Vikings
 DTSTART:20261206T212500Z
 DTEND:20261207T004000Z
-DTSTAMP:20261206T215814Z
+DTSTAMP:20261207T114815Z
 UID:e0e68ac26a79319362ed288713fff19f@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nCarolina Panthers @ Minnesota Vikings\n
@@ -4858,7 +4858,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nCarolina Panthers @ Minnesota Vikings\n
  gs are for the US\; eligible subscriptions and geographic restrictions app
  ly.\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n\nSchedule source: https://w
  ww.nfl.com/games/panthers-at-vikings-2026-reg-13
-LAST-MODIFIED:20261206T215814Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4868,9 +4868,9 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Pittsburgh Steelers
 DTSTART:20261207T012000Z
 DTEND:20261207T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:c567ff618be109658f1dbbd5a5ce37a0@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
@@ -4882,7 +4882,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
  ns apply.\nUS national broadcast.\n\nVenue\nAcrisure Stadium\nPittsburgh\n
  \nSchedule source: https://www.nfl.com/games/texans-at-steelers-2026-reg-1
  3
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5373,18 +5373,23 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Washington Commanders
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:359c83afce229b0b8107529db810bc14@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nAtlanta Falcons @ Washington Commanders
  \n\nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nNorthwest Stadium\nLa
- ndover\n\nSchedule source: https://www.nfl.com/games/falcons-at-commanders
- -2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nNorthwest Stadium\nLandover\n\nSchedule source: https://www.nfl.c
+ om/games/falcons-at-commanders-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Northwest Stadium\nLandover
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5394,18 +5399,23 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Pittsburgh Steelers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:920cb50dd7edda58e946a1d83b8efa3a@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nBaltimore Ravens @ Pittsburgh Steelers
  \n\nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nAcrisure Stadium\nPit
- tsburgh\n\nSchedule source: https://www.nfl.com/games/ravens-at-steelers-2
- 026-reg-15
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreamin
+ g: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday aft
+ ernoon viewing\; local and national blackouts apply.\nNFL+: local and prim
+ etime live game streams require a phone or tablet\; market and device rest
+ rictions apply.\nParamount+: this game must be carried by your local CBS s
+ tation.\nRegional broadcast\; local market coverage varies.\nStreaming lis
+ tings are for the US\; eligible subscriptions and geographic restrictions 
+ apply.\n\nVenue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://
+ www.nfl.com/games/ravens-at-steelers-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5415,18 +5425,23 @@ BEGIN:VEVENT
 SUMMARY:Cincinnati Bengals @ Carolina Panthers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:7c34f9584a9d4e3f835faa668f746c6e@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nCincinnati Bengals @ Carolina Panthers
  \n\nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nBank of America Stadi
- um\nCharlotte\n\nSchedule source: https://www.nfl.com/games/bengals-at-pan
- thers-2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://ww
+ w.nfl.com/games/bengals-at-panthers-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5436,18 +5451,23 @@ BEGIN:VEVENT
 SUMMARY:Cleveland Browns @ New York Giants
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:90aaacdb9bb41c2812be1d37c6944d93@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nCleveland Browns @ New York Giants\n\nK
  ickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\nEst
- imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional broa
- dcast\; local market coverage varies.\n\nVenue\nMetLife Stadium\nEast Ruth
- erford\n\nSchedule source: https://www.nfl.com/games/browns-at-giants-2026
- -reg-15
-LAST-MODIFIED:20260927T005047Z
+ imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: NF
+ L+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afternoo
+ n viewing\; local and national blackouts apply.\nNFL+: local and primetime
+  live game streams require a phone or tablet\; market and device restricti
+ ons apply.\nParamount+: this game must be carried by your local CBS statio
+ n.\nRegional broadcast\; local market coverage varies.\nStreaming listings
+  are for the US\; eligible subscriptions and geographic restrictions apply
+ .\n\nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https://w
+ ww.nfl.com/games/browns-at-giants-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5457,18 +5477,23 @@ BEGIN:VEVENT
 SUMMARY:Indianapolis Colts @ Tennessee Titans
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:711b0c96106023a7deef509fcb95a04b@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nIndianapolis Colts @ Tennessee Titans\n
  \nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nNissan Stadium\nNashvil
- le\n\nSchedule source: https://www.nfl.com/games/colts-at-titans-2026-reg-
- 15
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming:
+  NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday after
+ noon viewing\; local and national blackouts apply.\nNFL+: local and primet
+ ime live game streams require a phone or tablet\; market and device restri
+ ctions apply.\nParamount+: this game must be carried by your local CBS sta
+ tion.\nRegional broadcast\; local market coverage varies.\nStreaming listi
+ ngs are for the US\; eligible subscriptions and geographic restrictions ap
+ ply.\n\nVenue\nNissan Stadium\nNashville\n\nSchedule source: https://www.n
+ fl.com/games/colts-at-titans-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Nissan Stadium\nNashville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5478,18 +5503,23 @@ BEGIN:VEVENT
 SUMMARY:Jacksonville Jaguars @ Houston Texans
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:edef24b214541f3d8b00fa95ce914950@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nJacksonville Jaguars @ Houston Texans\n
  \nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nReliant Stadium\nHousto
- n\n\nSchedule source: https://www.nfl.com/games/jaguars-at-texans-2026-reg
- -15
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming:
+  NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday after
+ noon viewing\; local and national blackouts apply.\nNFL+: local and primet
+ ime live game streams require a phone or tablet\; market and device restri
+ ctions apply.\nParamount+: this game must be carried by your local CBS sta
+ tion.\nRegional broadcast\; local market coverage varies.\nStreaming listi
+ ngs are for the US\; eligible subscriptions and geographic restrictions ap
+ ply.\n\nVenue\nReliant Stadium\nHouston\n\nSchedule source: https://www.nf
+ l.com/games/jaguars-at-texans-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Reliant Stadium\nHouston
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5499,18 +5529,23 @@ BEGIN:VEVENT
 SUMMARY:Miami Dolphins @ Green Bay Packers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:14346f47e5f820697c4667652b6fddd9@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nMiami Dolphins @ Green Bay Packers\n\nK
  ickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)\nEst
- imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broa
- dcast\; local market coverage varies.\n\nVenue\nLambeau Field\nGreen Bay\n
- \nSchedule source: https://www.nfl.com/games/dolphins-at-packers-2026-reg-
- 15
-LAST-MODIFIED:20260927T005047Z
+ imated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FO
+ X One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.\n
+ NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; local
+  and national blackouts apply.\nNFL+: local and primetime live game stream
+ s require a phone or tablet\; market and device restrictions apply.\nRegio
+ nal broadcast\; local market coverage varies.\nStreaming listings are for 
+ the US\; eligible subscriptions and geographic restrictions apply.\n\nVenu
+ e\nLambeau Field\nGreen Bay\n\nSchedule source: https://www.nfl.com/games/
+ dolphins-at-packers-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Lambeau Field\nGreen Bay
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

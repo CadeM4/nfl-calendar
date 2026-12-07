@@ -290,9 +290,9 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Pittsburgh Steelers
 DTSTART:20261207T012000Z
 DTEND:20261207T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:c567ff618be109658f1dbbd5a5ce37a0@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
@@ -304,7 +304,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nHouston Texans @ Pittsburgh Steelers\n
  ns apply.\nUS national broadcast.\n\nVenue\nAcrisure Stadium\nPittsburgh\n
  \nSchedule source: https://www.nfl.com/games/texans-at-steelers-2026-reg-1
  3
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -338,18 +338,23 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Pittsburgh Steelers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261207T114815Z
 UID:920cb50dd7edda58e946a1d83b8efa3a@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nBaltimore Ravens @ Pittsburgh Steelers
  \n\nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nAcrisure Stadium\nPit
- tsburgh\n\nSchedule source: https://www.nfl.com/games/ravens-at-steelers-2
- 026-reg-15
-LAST-MODIFIED:20260927T005047Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreamin
+ g: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday aft
+ ernoon viewing\; local and national blackouts apply.\nNFL+: local and prim
+ etime live game streams require a phone or tablet\; market and device rest
+ rictions apply.\nParamount+: this game must be carried by your local CBS s
+ tation.\nRegional broadcast\; local market coverage varies.\nStreaming lis
+ tings are for the US\; eligible subscriptions and geographic restrictions 
+ apply.\n\nVenue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://
+ www.nfl.com/games/ravens-at-steelers-2026-reg-15
+LAST-MODIFIED:20261207T114815Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
