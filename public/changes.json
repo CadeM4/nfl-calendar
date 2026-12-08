@@ -1,74 +1,22 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-MIA-DEN",
-    "away": "MIA",
-    "home": "DEN",
-    "week": 13,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-PHI-ARI",
-    "away": "PHI",
-    "home": "ARI",
-    "week": 13,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-BUF-NE",
-    "away": "BUF",
-    "home": "NE",
-    "week": 13,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-CAR-MIN",
-    "away": "CAR",
-    "home": "MIN",
-    "week": 13,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-HOU-PIT",
-    "away": "HOU",
-    "home": "PIT",
+    "id": "2026-REG-DAL-SEA",
+    "away": "DAL",
+    "home": "SEA",
     "week": 13,
     "fields": {
       "status": {
         "before": "scheduled",
-        "after": "final"
+        "after": "live"
       }
     }
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-ATL-WAS",
-    "away": "ATL",
-    "home": "WAS",
+    "id": "2026-REG-NYJ-ARI",
+    "away": "NYJ",
+    "home": "ARI",
     "week": 15,
     "fields": {
       "broadcast": {
@@ -102,9 +50,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-BAL-PIT",
-    "away": "BAL",
-    "home": "PIT",
+    "id": "2026-REG-DAL-LAR",
+    "away": "DAL",
+    "home": "LAR",
     "week": 15,
     "fields": {
       "broadcast": {
@@ -138,45 +86,9 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-CIN-CAR",
-    "away": "CIN",
-    "home": "CAR",
-    "week": 15,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "FOX"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "FOX"
-          ],
-          "streaming": [
-            "FOX One",
-            "NFL+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "FOX One: local FOX coverage and market restrictions apply.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-CLE-NYG",
-    "away": "CLE",
-    "home": "NYG",
+    "id": "2026-REG-DEN-LV",
+    "away": "DEN",
+    "home": "LV",
     "week": 15,
     "fields": {
       "broadcast": {
@@ -201,114 +113,6 @@
             "Regional broadcast; local market coverage varies.",
             "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
             "Paramount+: this game must be carried by your local CBS station.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-IND-TEN",
-    "away": "IND",
-    "home": "TEN",
-    "week": 15,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [
-            "NFL+",
-            "Paramount+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "Paramount+: this game must be carried by your local CBS station.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-JAX-HOU",
-    "away": "JAX",
-    "home": "HOU",
-    "week": 15,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "CBS"
-          ],
-          "streaming": [
-            "NFL+",
-            "Paramount+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "Paramount+: this game must be carried by your local CBS station.",
-            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
-            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
-          ]
-        }
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-MIA-GB",
-    "away": "MIA",
-    "home": "GB",
-    "week": 15,
-    "fields": {
-      "broadcast": {
-        "before": {
-          "tv": [
-            "FOX"
-          ],
-          "streaming": [],
-          "notes": [
-            "Regional broadcast; local market coverage varies."
-          ]
-        },
-        "after": {
-          "tv": [
-            "FOX"
-          ],
-          "streaming": [
-            "FOX One",
-            "NFL+"
-          ],
-          "notes": [
-            "Regional broadcast; local market coverage varies.",
-            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-            "FOX One: local FOX coverage and market restrictions apply.",
             "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
             "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
           ]
