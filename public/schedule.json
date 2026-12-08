@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-08T03:39:39Z",
+  "fetched_at": "2026-12-08T20:37:17Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -8619,7 +8619,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13",
       "source_ids": {
         "nfl": "ac207eae-4feb-11f1-abca-2c54536568a9",

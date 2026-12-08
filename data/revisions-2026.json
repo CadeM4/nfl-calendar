@@ -1152,10 +1152,10 @@
     "fingerprint": "0d06614db70e1ee71f993c5b181941f1059fece89a758c99c38ccc7781b0174d"
   },
   "2026-REG-DAL-SEA": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-08T03:39:39Z",
-    "fingerprint": "3f8e4054b65b229fb21f1c7e8a9ef2dd1db614939e6811d1d2833469fccf9137"
+    "modified": "2026-12-08T20:37:17Z",
+    "fingerprint": "83a299ef659f058faafdbfea124daa6348a5ddb3e06e6d23287b4071b608f90c"
   },
   "2026-REG-MIN-NE": {
     "sequence": 0,
