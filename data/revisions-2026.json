@@ -1308,10 +1308,10 @@
     "fingerprint": "d89e44b75f65505399fde3f9be3d15b79a3addb7faafe8507aa25e2c76f02a97"
   },
   "2026-REG-NO-TB": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "fde42b74d3e794b7d5f15e57b9ede998a93d04a5afeae250ca6439d116926700"
+    "modified": "2026-12-09T15:06:46Z",
+    "fingerprint": "af22aeaf13507ed494423d62e43577194ca46316e4ab7b9c31e57089b08ca84a"
   },
   "2026-REG-NYJ-ARI": {
     "sequence": 1,

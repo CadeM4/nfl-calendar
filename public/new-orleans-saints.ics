@@ -348,18 +348,23 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Tampa Bay Buccaneers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261209T150646Z
 UID:c8badc068b76e3d0313ff51e1c50200b@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nNew Orleans Saints @ Tampa Bay Buccanee
  rs\n\nKickoff: Sunday\, December 20\, 2026 at 1:00 PM EST (America/New_Yor
- k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegion
- al broadcast\; local market coverage varies.\n\nVenue\nRaymond James Stadi
- um\nTampa\n\nSchedule source: https://www.nfl.com/games/saints-at-buccanee
- rs-2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStream
+ ing: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions a
+ pply.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing
+ \; local and national blackouts apply.\nNFL+: local and primetime live gam
+ e streams require a phone or tablet\; market and device restrictions apply
+ .\nRegional broadcast\; local market coverage varies.\nStreaming listings 
+ are for the US\; eligible subscriptions and geographic restrictions apply.
+ \n\nVenue\nRaymond James Stadium\nTampa\n\nSchedule source: https://www.nf
+ l.com/games/saints-at-buccaneers-2026-reg-15
+LAST-MODIFIED:20261209T150646Z
 LOCATION:Raymond James Stadium\nTampa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

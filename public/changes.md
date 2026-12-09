@@ -1,8 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-08T20:37:17Z
+Verified: 2026-12-09T15:06:46Z
 
-## UPDATED: DAL @ SEA — Week 13
+## UPDATED: NO @ TB — Week 15
 
-- Status: live → final
+- Broadcast: tv: FOX; notes: Regional broadcast; local market coverage varies. → tv: FOX; streaming: FOX One, NFL+; notes: Regional broadcast; local market coverage varies., NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply., FOX One: local FOX coverage and market restrictions apply., NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply., Streaming listings are for the US; eligible subscriptions and geographic restrictions apply.
 
