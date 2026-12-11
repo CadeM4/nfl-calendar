@@ -1158,10 +1158,10 @@
     "fingerprint": "83a299ef659f058faafdbfea124daa6348a5ddb3e06e6d23287b4071b608f90c"
   },
   "2026-REG-MIN-NE": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "b8b1265027af8aa627b1b24676062d4ba8ef03c347ad071d45c36a078b11b70c"
+    "modified": "2026-12-11T07:11:38Z",
+    "fingerprint": "0311799ac4f083f887f13c5620d1d08b07801cac0429355ec03d7a6fe7135bc7"
   },
   "2026-REG-ATL-CLE": {
     "sequence": 1,

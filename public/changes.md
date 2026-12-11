@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-10T08:55:10Z
+Verified: 2026-12-11T07:11:38Z
 
-No event changes since the previous successful refresh.
+## UPDATED: MIN @ NE — Week 14
+
+- Status: scheduled → final
+
