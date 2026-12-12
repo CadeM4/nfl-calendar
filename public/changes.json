@@ -1,15 +1,1 @@
-[
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-MIN-NE",
-    "away": "MIN",
-    "home": "NE",
-    "week": 14,
-    "fields": {
-      "status": {
-        "before": "scheduled",
-        "after": "final"
-      }
-    }
-  }
-]
+[]
