@@ -315,9 +315,9 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Cleveland Browns
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261203T102332Z
+DTSTAMP:20261214T051014Z
 UID:b8f9c2a516494b1cb7f5f4d37d354528@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nAtlanta Falcons @ Cleveland Browns\n\nK
@@ -331,7 +331,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nAtlanta Falcons @ Cleveland Browns\n\nK
   are for the US\; eligible subscriptions and geographic restrictions apply
  .\n\nVenue\nHuntington Bank Field\nCleveland\n\nSchedule source: https://w
  ww.nfl.com/games/falcons-at-browns-2026-reg-14
-LAST-MODIFIED:20261203T102332Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Huntington Bank Field\nCleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

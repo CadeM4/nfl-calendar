@@ -4939,9 +4939,9 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Cleveland Browns
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261203T102332Z
+DTSTAMP:20261214T051014Z
 UID:b8f9c2a516494b1cb7f5f4d37d354528@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nAtlanta Falcons @ Cleveland Browns\n\nK
@@ -4955,7 +4955,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nAtlanta Falcons @ Cleveland Browns\n\nK
   are for the US\; eligible subscriptions and geographic restrictions apply
  .\n\nVenue\nHuntington Bank Field\nCleveland\n\nSchedule source: https://w
  ww.nfl.com/games/falcons-at-browns-2026-reg-14
-LAST-MODIFIED:20261203T102332Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Huntington Bank Field\nCleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4965,9 +4965,9 @@ BEGIN:VEVENT
 SUMMARY:Chicago Bears @ Miami Dolphins
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:b6b293b29e9084b738f757250cdce825@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nChicago Bears @ Miami Dolphins\n\nKicko
@@ -4981,7 +4981,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nChicago Bears @ Miami Dolphins\n\nKicko
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.
  com/games/bears-at-dolphins-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4991,9 +4991,9 @@ BEGIN:VEVENT
 SUMMARY:Denver Broncos @ New York Jets
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:ac34c5197aca3924efe3f1dc73f66f76@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nDenver Broncos @ New York Jets\n\nKicko
@@ -5007,7 +5007,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nDenver Broncos @ New York Jets\n\nKicko
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https://www.
  nfl.com/games/broncos-at-jets-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5017,9 +5017,9 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Washington Commanders
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:6d46e1e18067a17775e02c5d8adf6119@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nHouston Texans @ Washington Commanders
@@ -5033,7 +5033,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nHouston Texans @ Washington Commanders
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nNorthwest Stadium\nLandover\n\nSchedule source: https://w
  ww.nfl.com/games/texans-at-commanders-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Northwest Stadium\nLandover
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5043,9 +5043,9 @@ BEGIN:VEVENT
 SUMMARY:Indianapolis Colts @ Philadelphia Eagles
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:18330b36010debd4a47c17d72ceae8a7@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nIndianapolis Colts @ Philadelphia Eagle
@@ -5059,7 +5059,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nIndianapolis Colts @ Philadelphia Eagle
  re for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nLincoln Financial Field\nPhiladelphia\n\nSchedule source: https
  ://www.nfl.com/games/colts-at-eagles-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Lincoln Financial Field\nPhiladelphia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5069,9 +5069,9 @@ BEGIN:VEVENT
 SUMMARY:Kansas City Chiefs @ Cincinnati Bengals
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261202T055531Z
+DTSTAMP:20261214T051014Z
 UID:bc07ddd15fe1d3c6b9e01f6899c937c5@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nKansas City Chiefs @ Cincinnati Bengals
@@ -5085,7 +5085,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nKansas City Chiefs @ Cincinnati Bengals
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nPaycor Stadium\nCincinnati\n\nSchedule source: https://www.nfl.co
  m/games/chiefs-at-bengals-2026-reg-14
-LAST-MODIFIED:20261202T055531Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5095,9 +5095,9 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Carolina Panthers
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261203T102332Z
+DTSTAMP:20261214T051014Z
 UID:8c6ef29195a79445228d5102ddf24843@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nNew Orleans Saints @ Carolina Panthers
@@ -5111,7 +5111,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nNew Orleans Saints @ Carolina Panthers
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: ht
  tps://www.nfl.com/games/saints-at-panthers-2026-reg-14
-LAST-MODIFIED:20261203T102332Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5121,9 +5121,9 @@ BEGIN:VEVENT
 SUMMARY:Tampa Bay Buccaneers @ Baltimore Ravens
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:103ebd70a20d51e5c6f981990a14923e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nTampa Bay Buccaneers @ Baltimore Ravens
@@ -5137,7 +5137,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nTampa Bay Buccaneers @ Baltimore Ravens
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nM&T Bank Stadium\nBaltimore\n\nSchedule source: https://www.nfl.c
  om/games/buccaneers-at-ravens-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:M&T Bank Stadium\nBaltimore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5147,9 +5147,9 @@ BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Detroit Lions
 DTSTART:20261213T180000Z
 DTEND:20261213T211500Z
-DTSTAMP:20261130T115453Z
+DTSTAMP:20261214T051014Z
 UID:9c2cee98abbf46d55f4f8dbedb61da83@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nTennessee Titans @ Detroit Lions\n\nKic
@@ -5163,7 +5163,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nTennessee Titans @ Detroit Lions\n\nKic
  e US\; eligible subscriptions and geographic restrictions apply.\n\nVenue
  \nFord Field\nDetroit\n\nSchedule source: https://www.nfl.com/games/titans
  -at-lions-2026-reg-14
-LAST-MODIFIED:20261130T115453Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Ford Field\nDetroit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5173,9 +5173,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Las Vegas Raiders
 DTSTART:20261213T210500Z
 DTEND:20261214T002000Z
-DTSTAMP:20261201T044747Z
+DTSTAMP:20261214T051014Z
 UID:6fe3f6c1e27b45120f472f5b38ecf250@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
@@ -5189,7 +5189,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
  stings are for the US\; eligible subscriptions and geographic restrictions
   apply.\n\nVenue\nAllegiant Stadium\nParadise\n\nSchedule source: https://
  www.nfl.com/games/chargers-at-raiders-2026-reg-14
-LAST-MODIFIED:20261201T044747Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5199,9 +5199,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Rams @ San Francisco 49ers
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
-DTSTAMP:20261201T044747Z
+DTSTAMP:20261214T051014Z
 UID:f93d1db696e892d793b6cff921e761f9@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Rams @ San Francisco 49ers
@@ -5215,7 +5215,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Rams @ San Francisco 49ers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
  .com/games/rams-at-49ers-2026-reg-14
-LAST-MODIFIED:20261201T044747Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5225,9 +5225,9 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Seattle Seahawks
 DTSTART:20261213T212500Z
 DTEND:20261214T004000Z
-DTSTAMP:20261201T044747Z
+DTSTAMP:20261214T051014Z
 UID:47ae21a647fce3798b59d20587e3b5af@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nNew York Giants @ Seattle Seahawks\n\nK
@@ -5241,7 +5241,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nNew York Giants @ Seattle Seahawks\n\nK
  the US\; eligible subscriptions and geographic restrictions apply.\n\nVenu
  e\nLumen Field\nSeattle\n\nSchedule source: https://www.nfl.com/games/gian
  ts-at-seahawks-2026-reg-14
-LAST-MODIFIED:20261201T044747Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Lumen Field\nSeattle
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5251,9 +5251,9 @@ BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ Green Bay Packers
 DTSTART:20261214T012000Z
 DTEND:20261214T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261214T051014Z
 UID:4d1c419287047fe120aec1800524e0f4@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nBuffalo Bills @ Green Bay Packers\n\nKi
@@ -5264,7 +5264,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nBuffalo Bills @ Green Bay Packers\n\nKi
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\nUS national broadcast.\n\nVenue\nLambeau Field\nGreen Bay\n\nSched
  ule source: https://www.nfl.com/games/bills-at-packers-2026-reg-14
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Lambeau Field\nGreen Bay
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5906,18 +5906,23 @@ BEGIN:VEVENT
 SUMMARY:Cleveland Browns @ Baltimore Ravens
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261214T051014Z
 UID:956cc47e23da5e22707469b4bbeba373@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCleveland Browns @ Baltimore Ravens\n\n
  Kickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional bro
- adcast\; local market coverage varies.\n\nVenue\nM&T Bank Stadium\nBaltimo
- re\n\nSchedule source: https://www.nfl.com/games/browns-at-ravens-2026-reg
- -16
-LAST-MODIFIED:20260927T005047Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: N
+ FL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afterno
+ on viewing\; local and national blackouts apply.\nNFL+: local and primetim
+ e live game streams require a phone or tablet\; market and device restrict
+ ions apply.\nParamount+: this game must be carried by your local CBS stati
+ on.\nRegional broadcast\; local market coverage varies.\nStreaming listing
+ s are for the US\; eligible subscriptions and geographic restrictions appl
+ y.\n\nVenue\nM&T Bank Stadium\nBaltimore\n\nSchedule source: https://www.n
+ fl.com/games/browns-at-ravens-2026-reg-16
+LAST-MODIFIED:20261214T051014Z
 LOCATION:M&T Bank Stadium\nBaltimore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5927,18 +5932,23 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Miami Dolphins
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261214T051014Z
 UID:bf4ab9371fe441565524ac7caef9c177@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Chargers @ Miami Dolphins\n
  \nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nHard Rock Stadium\nOpa 
- Locka\n\nSchedule source: https://www.nfl.com/games/chargers-at-dolphins-2
- 026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.com
+ /games/chargers-at-dolphins-2026-reg-16
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5948,18 +5958,23 @@ BEGIN:VEVENT
 SUMMARY:New England Patriots @ New York Jets
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261214T051014Z
 UID:83c6243855c5f5208d3d43134030a6c4@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nNew England Patriots @ New York Jets\n
  \nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nMetLife Stadium\nEast R
- utherford\n\nSchedule source: https://www.nfl.com/games/patriots-at-jets-2
- 026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming:
+  NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday after
+ noon viewing\; local and national blackouts apply.\nNFL+: local and primet
+ ime live game streams require a phone or tablet\; market and device restri
+ ctions apply.\nParamount+: this game must be carried by your local CBS sta
+ tion.\nRegional broadcast\; local market coverage varies.\nStreaming listi
+ ngs are for the US\; eligible subscriptions and geographic restrictions ap
+ ply.\n\nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https:
+ //www.nfl.com/games/patriots-at-jets-2026-reg-16
+LAST-MODIFIED:20261214T051014Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

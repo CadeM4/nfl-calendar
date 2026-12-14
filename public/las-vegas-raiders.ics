@@ -324,9 +324,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Las Vegas Raiders
 DTSTART:20261213T210500Z
 DTEND:20261214T002000Z
-DTSTAMP:20261201T044747Z
+DTSTAMP:20261214T051014Z
 UID:6fe3f6c1e27b45120f472f5b38ecf250@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
@@ -340,7 +340,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
  stings are for the US\; eligible subscriptions and geographic restrictions
   apply.\n\nVenue\nAllegiant Stadium\nParadise\n\nSchedule source: https://
  www.nfl.com/games/chargers-at-raiders-2026-reg-14
-LAST-MODIFIED:20261201T044747Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

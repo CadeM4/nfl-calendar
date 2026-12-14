@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-13T08:45:04Z",
+  "fetched_at": "2026-12-14T05:10:14Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -8705,7 +8705,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14",
       "source_ids": {
         "nfl": "ac208bad-4feb-11f1-abca-2c54536568a9",
@@ -8750,7 +8750,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
       "source_ids": {
         "nfl": "ac2091af-4feb-11f1-abca-2c54536568a9",
@@ -8795,7 +8795,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/broncos-at-jets-2026-reg-14",
       "source_ids": {
         "nfl": "ac2094c8-4feb-11f1-abca-2c54536568a9",
@@ -8840,7 +8840,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
       "source_ids": {
         "nfl": "ac4122e2-4feb-11f1-abca-2c54536568a9",
@@ -8885,7 +8885,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14",
       "source_ids": {
         "nfl": "ac411814-4feb-11f1-abca-2c54536568a9",
@@ -8930,7 +8930,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14",
       "source_ids": {
         "nfl": "ac412c64-4feb-11f1-abca-2c54536568a9",
@@ -8975,7 +8975,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/saints-at-panthers-2026-reg-14",
       "source_ids": {
         "nfl": "ac208883-4feb-11f1-abca-2c54536568a9",
@@ -9020,7 +9020,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
       "source_ids": {
         "nfl": "ac208548-4feb-11f1-abca-2c54536568a9",
@@ -9065,7 +9065,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
       "source_ids": {
         "nfl": "ac208ebc-4feb-11f1-abca-2c54536568a9",
@@ -9110,7 +9110,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
       "source_ids": {
         "nfl": "ac4128a9-4feb-11f1-abca-2c54536568a9",
@@ -9155,7 +9155,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/rams-at-49ers-2026-reg-14",
       "source_ids": {
         "nfl": "ac4134f5-4feb-11f1-abca-2c54536568a9",
@@ -9200,7 +9200,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/giants-at-seahawks-2026-reg-14",
       "source_ids": {
         "nfl": "ac413167-4feb-11f1-abca-2c54536568a9",
@@ -9244,7 +9244,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
       "source_ids": {
         "nfl": "ac41381d-4feb-11f1-abca-2c54536568a9",
@@ -10247,9 +10247,16 @@
         "tv": [
           "CBS"
         ],
-        "streaming": [],
+        "streaming": [
+          "NFL+",
+          "Paramount+"
+        ],
         "notes": [
-          "Regional broadcast; local market coverage varies."
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "Paramount+: this game must be carried by your local CBS station.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
       "status": "scheduled",
@@ -10285,9 +10292,16 @@
         "tv": [
           "FOX"
         ],
-        "streaming": [],
+        "streaming": [
+          "FOX One",
+          "NFL+"
+        ],
         "notes": [
-          "Regional broadcast; local market coverage varies."
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "FOX One: local FOX coverage and market restrictions apply.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
       "status": "scheduled",
@@ -10323,9 +10337,16 @@
         "tv": [
           "CBS"
         ],
-        "streaming": [],
+        "streaming": [
+          "NFL+",
+          "Paramount+"
+        ],
         "notes": [
-          "Regional broadcast; local market coverage varies."
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "Paramount+: this game must be carried by your local CBS station.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
       "status": "scheduled",

@@ -324,9 +324,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Las Vegas Raiders
 DTSTART:20261213T210500Z
 DTEND:20261214T002000Z
-DTSTAMP:20261201T044747Z
+DTSTAMP:20261214T051014Z
 UID:6fe3f6c1e27b45120f472f5b38ecf250@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
@@ -340,7 +340,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nLos Angeles Chargers @ Las Vegas Raider
  stings are for the US\; eligible subscriptions and geographic restrictions
   apply.\n\nVenue\nAllegiant Stadium\nParadise\n\nSchedule source: https://
  www.nfl.com/games/chargers-at-raiders-2026-reg-14
-LAST-MODIFIED:20261201T044747Z
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -373,18 +373,23 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Miami Dolphins
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261214T051014Z
 UID:bf4ab9371fe441565524ac7caef9c177@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Chargers @ Miami Dolphins\n
  \nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nHard Rock Stadium\nOpa 
- Locka\n\nSchedule source: https://www.nfl.com/games/chargers-at-dolphins-2
- 026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.com
+ /games/chargers-at-dolphins-2026-reg-16
+LAST-MODIFIED:20261214T051014Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
