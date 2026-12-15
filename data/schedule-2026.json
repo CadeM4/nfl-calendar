@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-14T05:10:14Z",
+  "fetched_at": "2026-12-15T05:22:46Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -9289,7 +9289,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
       "source_ids": {
         "nfl": "ac413b2b-4feb-11f1-abca-2c54536568a9",
@@ -10189,6 +10189,82 @@
       "source_week": 16
     },
     {
+      "id": "2026-REG-CIN-IND",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 16,
+      "away": "CIN",
+      "home": "IND",
+      "start_time": "2026-12-26T21:30:00Z",
+      "date": "2026-12-26",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-24",
+      "venue": {
+        "name": "Lucas Oil Stadium",
+        "city": "Indianapolis",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "NFL Network"
+        ],
+        "streaming": [],
+        "notes": [
+          "US national broadcast."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/bengals-at-colts-2026-reg-16",
+      "source_ids": {
+        "nfl": "ac7f7ddf-4feb-11f1-abca-2c54536568a9",
+        "elias": "2026122601",
+        "gsis": "60407",
+        "slug": "bengals-at-colts-2026-reg-16"
+      },
+      "category": "NFLN",
+      "international": false,
+      "source_week": 16
+    },
+    {
+      "id": "2026-REG-WAS-MIN",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 16,
+      "away": "WAS",
+      "home": "MIN",
+      "start_time": "2026-12-27T01:00:00Z",
+      "date": "2026-12-26",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-24",
+      "venue": {
+        "name": "U.S. Bank Stadium",
+        "city": "Minneapolis",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "NFL Network"
+        ],
+        "streaming": [],
+        "notes": [
+          "US national broadcast."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/commanders-at-vikings-2026-reg-16",
+      "source_ids": {
+        "nfl": "ac9e2a00-4feb-11f1-abca-2c54536568a9",
+        "elias": "2026122602",
+        "gsis": "60408",
+        "slug": "commanders-at-vikings-2026-reg-16"
+      },
+      "category": "NFLN",
+      "international": false,
+      "source_week": 16
+    },
+    {
       "id": "2026-REG-ARI-NO",
       "season": 2026,
       "season_type": "REG",
@@ -10221,6 +10297,44 @@
         "elias": "2026122706",
         "gsis": "60412",
         "slug": "cardinals-at-saints-2026-reg-16"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 16
+    },
+    {
+      "id": "2026-REG-CAR-PIT",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 16,
+      "away": "CAR",
+      "home": "PIT",
+      "start_time": "2026-12-27T18:00:00Z",
+      "date": "2026-12-27",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-24",
+      "venue": {
+        "name": "Acrisure Stadium",
+        "city": "Pittsburgh",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "FOX"
+        ],
+        "streaming": [],
+        "notes": [
+          "Regional broadcast; local market coverage varies."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/panthers-at-steelers-2026-reg-16",
+      "source_ids": {
+        "nfl": "ac9e330f-4feb-11f1-abca-2c54536568a9",
+        "elias": "2026122711",
+        "gsis": "60409",
+        "slug": "panthers-at-steelers-2026-reg-16"
       },
       "category": null,
       "international": false,
@@ -10362,6 +10476,44 @@
       "source_week": 16
     },
     {
+      "id": "2026-REG-TB-ATL",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 16,
+      "away": "TB",
+      "home": "ATL",
+      "start_time": "2026-12-27T18:00:00Z",
+      "date": "2026-12-27",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-24",
+      "venue": {
+        "name": "Mercedes-Benz Stadium",
+        "city": "Atlanta",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "CBS"
+        ],
+        "streaming": [],
+        "notes": [
+          "Regional broadcast; local market coverage varies."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16",
+      "source_ids": {
+        "nfl": "ac7f7b15-4feb-11f1-abca-2c54536568a9",
+        "elias": "2026122712",
+        "gsis": "60406",
+        "slug": "buccaneers-at-falcons-2026-reg-16"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 16
+    },
+    {
       "id": "2026-REG-TEN-LV",
       "season": 2026,
       "season_type": "REG",
@@ -10382,9 +10534,16 @@
         "tv": [
           "FOX"
         ],
-        "streaming": [],
+        "streaming": [
+          "FOX One",
+          "NFL+"
+        ],
         "notes": [
-          "Regional broadcast; local market coverage varies."
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "FOX One: local FOX coverage and market restrictions apply.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
       "status": "scheduled",
@@ -10420,9 +10579,16 @@
         "tv": [
           "CBS"
         ],
-        "streaming": [],
+        "streaming": [
+          "NFL+",
+          "Paramount+"
+        ],
         "notes": [
-          "Regional broadcast; local market coverage varies."
+          "Regional broadcast; local market coverage varies.",
+          "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "Paramount+: this game must be carried by your local CBS station.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
       "status": "scheduled",
@@ -10501,7 +10667,9 @@
       "broadcast": {
         "tv": [
           "ESPN",
-          "ESPN Deportes"
+          "ESPN Deportes",
+          "ESPN2",
+          "NFL Network"
         ],
         "streaming": [
           "ESPN Unlimited",
@@ -10522,142 +10690,6 @@
         "slug": "giants-at-lions-2026-reg-16"
       },
       "category": "MNF",
-      "international": false,
-      "source_week": 16
-    },
-    {
-      "id": "2026-REG-CAR-PIT",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 16,
-      "away": "CAR",
-      "home": "PIT",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-24",
-      "venue": {
-        "name": "Acrisure Stadium",
-        "city": "Pittsburgh",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/panthers-at-steelers-2026-reg-16",
-      "source_ids": {
-        "nfl": "ac9e330f-4feb-11f1-abca-2c54536568a9",
-        "elias": "2026122603",
-        "gsis": "60409",
-        "slug": "panthers-at-steelers-2026-reg-16"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 16
-    },
-    {
-      "id": "2026-REG-CIN-IND",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 16,
-      "away": "CIN",
-      "home": "IND",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-24",
-      "venue": {
-        "name": "Lucas Oil Stadium",
-        "city": "Indianapolis",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/bengals-at-colts-2026-reg-16",
-      "source_ids": {
-        "nfl": "ac7f7ddf-4feb-11f1-abca-2c54536568a9",
-        "elias": "2026122601",
-        "gsis": "60407",
-        "slug": "bengals-at-colts-2026-reg-16"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 16
-    },
-    {
-      "id": "2026-REG-TB-ATL",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 16,
-      "away": "TB",
-      "home": "ATL",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-24",
-      "venue": {
-        "name": "Mercedes-Benz Stadium",
-        "city": "Atlanta",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16",
-      "source_ids": {
-        "nfl": "ac7f7b15-4feb-11f1-abca-2c54536568a9",
-        "elias": "2026122600",
-        "gsis": "60406",
-        "slug": "buccaneers-at-falcons-2026-reg-16"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 16
-    },
-    {
-      "id": "2026-REG-WAS-MIN",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 16,
-      "away": "WAS",
-      "home": "MIN",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-24",
-      "venue": {
-        "name": "U.S. Bank Stadium",
-        "city": "Minneapolis",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/commanders-at-vikings-2026-reg-16",
-      "source_ids": {
-        "nfl": "ac9e2a00-4feb-11f1-abca-2c54536568a9",
-        "elias": "2026122602",
-        "gsis": "60408",
-        "slug": "commanders-at-vikings-2026-reg-16"
-      },
-      "category": null,
       "international": false,
       "source_week": 16
     },

@@ -364,23 +364,23 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/falcons-at-commanders-2026-reg-15
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Tampa Bay Buccaneers @ Atlanta Falcons
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20260927T005047Z
+SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+DTSTAMP:20261215T052246Z
 UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https://www.nf
- l.com/games/buccaneers-at-falcons-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ \n\nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
+  broadcast\; local market coverage varies.\n\nVenue\nMercedes-Benz Stadium
+ \nAtlanta\n\nSchedule source: https://www.nfl.com/games/buccaneers-at-falc
+ ons-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
 END:VEVENT

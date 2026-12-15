@@ -364,18 +364,23 @@ BEGIN:VEVENT
 SUMMARY:San Francisco 49ers @ Kansas City Chiefs
 DTSTART:20261227T212500Z
 DTEND:20261228T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261215T052246Z
 UID:91ed3471db2577551c28802d5e4d5a51@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
  s\n\nKickoff: Sunday\, December 27\, 2026 at 4:25 PM EST (America/New_York
- )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegiona
- l broadcast\; local market coverage varies.\n\nVenue\nArrowhead Stadium\nK
- ansas City\n\nSchedule source: https://www.nfl.com/games/49ers-at-chiefs-2
- 026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreami
+ ng: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday af
+ ternoon viewing\; local and national blackouts apply.\nNFL+: local and pri
+ metime live game streams require a phone or tablet\; market and device res
+ trictions apply.\nParamount+: this game must be carried by your local CBS 
+ station.\nRegional broadcast\; local market coverage varies.\nStreaming li
+ stings are for the US\; eligible subscriptions and geographic restrictions
+  apply.\n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https
+ ://www.nfl.com/games/49ers-at-chiefs-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Arrowhead Stadium\nKansas City
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

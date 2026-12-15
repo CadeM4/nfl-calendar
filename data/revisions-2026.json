@@ -1242,10 +1242,10 @@
     "fingerprint": "2d996079886fd2d35b19a691719490b0791842494ff2d81658f57fd283f7891b"
   },
   "2026-REG-PIT-JAX": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-10-08T09:10:05Z",
-    "fingerprint": "0af53cb8bbc4abf3ae3b28975e735bb7acc834e7b65f69adcb6f9037d3ee8079"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "5b833d317704282c141ec36788eb2986d63e2be2cb28299560c781a556a8d312"
   },
   "2026-REG-SF-LAC": {
     "sequence": 0,
@@ -1392,16 +1392,16 @@
     "fingerprint": "cff8ef451729312feca58cd18ef514236638f3aeb2bf5fa239ba8182f4cdd2ee"
   },
   "2026-REG-TEN-LV": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "34c75418c751ff876807f4b2881bc4468ffb7aced63435726ec8b6e71870cac8"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "6f4776c7d9810c040c7b44e20515ce7c2ca818d55c6bcc20917c2f7ea7207ea4"
   },
   "2026-REG-SF-KC": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "50b956a2c7d1ee8f8808c7a1ac2ab65e4d6b9aa41c88519bb3fdeafb80929430"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "e96ba8f8ca7d86c5485be07ac7e4d436483fd11a98ecf51dcea4a9e78f93f99f"
   },
   "2026-REG-JAX-DAL": {
     "sequence": 0,
@@ -1410,34 +1410,34 @@
     "fingerprint": "c809ca90d40a656c23f8f9e8c3f167305dbe5b6f7290933ab06c9d194edc2cb9"
   },
   "2026-REG-NYG-DET": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "a6f0aca3f12d00bc34fdb69a6deb3a3c6b60f6d0f05691872f0348d998686bf6"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "3d18cb43af877f8668059ed758757574c6c15902a2ce0daf680b46a393c16d9d"
   },
   "2026-REG-CAR-PIT": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-19T22:18:08Z",
-    "fingerprint": "4b4c418481771765d8ad1b9a69b860c906249bbc7b3481f2f6c8a2214dffbf16"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "727b9dd4c031e1e4bce9a15279f2b1588167661bfef0ebf174e91bdf4c1d2a6a"
   },
   "2026-REG-CIN-IND": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "83b9f1c7f9efd4f4f7844000c9e0935022d5c01cb80a23495d3b0c1d2bb4b661"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "6c2d6d70a3b9a490493431bf04315096000ab4ed32f991ee087c7ce68077bd06"
   },
   "2026-REG-TB-ATL": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "d59cf028e76fdcd723cb444485fb2ac22e4e387355f5160162982ead913a802a"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "97eb13193be501a444b05f31400ad85b8b9471f2ffbe7902973d4ea11a32199c"
   },
   "2026-REG-WAS-MIN": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "9fce6bdfda27fc822be0b25d74b43dee10fd65885a302a90fcda15b58c7d1422"
+    "modified": "2026-12-15T05:22:46Z",
+    "fingerprint": "5e4f5f1e48a9bb61f9a9a2881b71715285ae906d8d4f7b26636dfc6fdfb7f343"
   },
   "2026-REG-BAL-CIN": {
     "sequence": 0,

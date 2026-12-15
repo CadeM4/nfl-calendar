@@ -368,23 +368,22 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/bengals-at-panthers-2026-reg-15
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Cincinnati Bengals @ Indianapolis Colts
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20260927T005047Z
+SUMMARY:Cincinnati Bengals @ Indianapolis Colts
+DTSTART:20261226T213000Z
+DTEND:20261227T004500Z
+DTSTAMP:20261215T052246Z
 UID:669d2839c7452310e77899e5f1c80098@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCincinnati Bengals @ Indianapolis Colts
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nLucas Oil Stadium\nIndianapolis\n\nSchedule source: https://www.n
- fl.com/games/bengals-at-colts-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ \n\nKickoff: Saturday\, December 26\, 2026 at 4:30 PM EST (America/New_Yor
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NFL Network
+ \nUS national broadcast.\n\nVenue\nLucas Oil Stadium\nIndianapolis\n\nSche
+ dule source: https://www.nfl.com/games/bengals-at-colts-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Lucas Oil Stadium\nIndianapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/bengals-at-colts-2026-reg-16
 END:VEVENT

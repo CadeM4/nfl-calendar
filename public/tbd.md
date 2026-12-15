@@ -1,13 +1,9 @@
 # Games awaiting schedule information
 
-Last verified: 2026-12-14T05:10:14Z
+Last verified: 2026-12-15T05:22:46Z
 
 Week | Away | Home | Date | Kickoff | Broadcast
 --- | --- | --- | --- | --- | ---
-16 | Carolina Panthers | Pittsburgh Steelers | TBD | TBD | TBD
-16 | Cincinnati Bengals | Indianapolis Colts | TBD | TBD | TBD
-16 | Tampa Bay Buccaneers | Atlanta Falcons | TBD | TBD | TBD
-16 | Washington Commanders | Minnesota Vikings | TBD | TBD | TBD
 17 | Denver Broncos | New England Patriots | TBD | TBD | TBD
 17 | Kansas City Chiefs | Los Angeles Chargers | TBD | TBD | TBD
 17 | Los Angeles Rams | Tampa Bay Buccaneers | TBD | TBD | TBD

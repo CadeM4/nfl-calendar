@@ -5274,9 +5274,9 @@ BEGIN:VEVENT
 SUMMARY:Pittsburgh Steelers @ Jacksonville Jaguars
 DTSTART:20261215T011500Z
 DTEND:20261215T043000Z
-DTSTAMP:20261008T091005Z
+DTSTAMP:20261215T052246Z
 UID:b90054d76e7b3fd9d2a4d2d1a9127563@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 14
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 14\n\nPittsburgh Steelers @ Jacksonville Jagu
@@ -5288,7 +5288,7 @@ DESCRIPTION:NFL 2026 · Week 14\n\nPittsburgh Steelers @ Jacksonville Jagu
  s and geographic restrictions apply.\nUS national broadcast.\n\nVenue\nEve
  rBank Stadium\nJacksonville\n\nSchedule source: https://www.nfl.com/games/
  steelers-at-jaguars-2026-reg-14
-LAST-MODIFIED:20261008T091005Z
+LAST-MODIFIED:20261215T052246Z
 LOCATION:EverBank Stadium\nJacksonville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5703,90 +5703,6 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Carolina Panthers @ Pittsburgh Steelers
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261119T221808Z
-UID:110a78a3ff98473588e6672f9567fbe2@nfl-calendar.local
-SEQUENCE:2
-CATEGORIES:NFL,Football,Week 16
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 16\n\nCarolina Panthers @ Pittsburgh Steelers
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://www.nfl.
- com/games/panthers-at-steelers-2026-reg-16
-LAST-MODIFIED:20261119T221808Z
-LOCATION:Acrisure Stadium\nPittsburgh
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/panthers-at-steelers-2026-reg-16
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Cincinnati Bengals @ Indianapolis Colts
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20260927T005047Z
-UID:669d2839c7452310e77899e5f1c80098@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 16
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 16\n\nCincinnati Bengals @ Indianapolis Colts
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nLucas Oil Stadium\nIndianapolis\n\nSchedule source: https://www.n
- fl.com/games/bengals-at-colts-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
-LOCATION:Lucas Oil Stadium\nIndianapolis
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/bengals-at-colts-2026-reg-16
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Tampa Bay Buccaneers @ Atlanta Falcons
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20260927T005047Z
-UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 16
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https://www.nf
- l.com/games/buccaneers-at-falcons-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
-LOCATION:Mercedes-Benz Stadium\nAtlanta
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Washington Commanders @ Minnesota Vikings
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20260927T005047Z
-UID:369173e879c206917442818849fc167c@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 16
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 16\n\nWashington Commanders @ Minnesota Vikin
- gs\n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 24\, 2
- 026. This is not a confirmed game date.\nThe event will move to its confir
- med date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.
- \n\nVenue\nU.S. Bank Stadium\nMinneapolis\n\nSchedule source: https://www.
- nfl.com/games/commanders-at-vikings-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
-LOCATION:U.S. Bank Stadium\nMinneapolis
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/commanders-at-vikings-2026-reg-16
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Houston Texans @ Philadelphia Eagles
 DTSTART:20261225T011500Z
 DTEND:20261225T043000Z
@@ -5882,6 +5798,46 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/rams-at-seahawks-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cincinnati Bengals @ Indianapolis Colts
+DTSTART:20261226T213000Z
+DTEND:20261227T004500Z
+DTSTAMP:20261215T052246Z
+UID:669d2839c7452310e77899e5f1c80098@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 16
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 16\n\nCincinnati Bengals @ Indianapolis Colts
+ \n\nKickoff: Saturday\, December 26\, 2026 at 4:30 PM EST (America/New_Yor
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NFL Network
+ \nUS national broadcast.\n\nVenue\nLucas Oil Stadium\nIndianapolis\n\nSche
+ dule source: https://www.nfl.com/games/bengals-at-colts-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
+LOCATION:Lucas Oil Stadium\nIndianapolis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/bengals-at-colts-2026-reg-16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Washington Commanders @ Minnesota Vikings
+DTSTART:20261227T010000Z
+DTEND:20261227T041500Z
+DTSTAMP:20261215T052246Z
+UID:369173e879c206917442818849fc167c@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 16
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 16\n\nWashington Commanders @ Minnesota Vikin
+ gs\n\nKickoff: Saturday\, December 26\, 2026 at 8:00 PM EST (America/New_Y
+ ork)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NFL Netwo
+ rk\nUS national broadcast.\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n\nSch
+ edule source: https://www.nfl.com/games/commanders-at-vikings-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
+LOCATION:U.S. Bank Stadium\nMinneapolis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/commanders-at-vikings-2026-reg-16
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Arizona Cardinals @ New Orleans Saints
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
@@ -5901,6 +5857,27 @@ LOCATION:Caesars Superdome\nNew Orleans
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/cardinals-at-saints-2026-reg-16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carolina Panthers @ Pittsburgh Steelers
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+DTSTAMP:20261215T052246Z
+UID:110a78a3ff98473588e6672f9567fbe2@nfl-calendar.local
+SEQUENCE:3
+CATEGORIES:NFL,Football,Week 16
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 16\n\nCarolina Panthers @ Pittsburgh Steelers
+ \n\nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional
+  broadcast\; local market coverage varies.\n\nVenue\nAcrisure Stadium\nPit
+ tsburgh\n\nSchedule source: https://www.nfl.com/games/panthers-at-steelers
+ -2026-reg-16
+LAST-MODIFIED:20261215T052246Z
+LOCATION:Acrisure Stadium\nPittsburgh
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/panthers-at-steelers-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cleveland Browns @ Baltimore Ravens
@@ -5981,21 +5958,47 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/patriots-at-jets-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
+DTSTART:20261227T180000Z
+DTEND:20261227T211500Z
+DTSTAMP:20261215T052246Z
+UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 16
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
+ \n\nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
+  broadcast\; local market coverage varies.\n\nVenue\nMercedes-Benz Stadium
+ \nAtlanta\n\nSchedule source: https://www.nfl.com/games/buccaneers-at-falc
+ ons-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
+LOCATION:Mercedes-Benz Stadium\nAtlanta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Las Vegas Raiders
 DTSTART:20261227T210500Z
 DTEND:20261228T002000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261215T052246Z
 UID:ae79e3e7640bb66078b400dd99fe5dde@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTennessee Titans @ Las Vegas Raiders\n
  \nKickoff: Sunday\, December 27\, 2026 at 4:05 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nAllegiant Stadium\nPara
- dise\n\nSchedule source: https://www.nfl.com/games/titans-at-raiders-2026-
- reg-16
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nAllegiant Stadium\nParadise\n\nSchedule source: https://www.nfl.com/
+ games/titans-at-raiders-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6005,18 +6008,23 @@ BEGIN:VEVENT
 SUMMARY:San Francisco 49ers @ Kansas City Chiefs
 DTSTART:20261227T212500Z
 DTEND:20261228T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261215T052246Z
 UID:91ed3471db2577551c28802d5e4d5a51@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
  s\n\nKickoff: Sunday\, December 27\, 2026 at 4:25 PM EST (America/New_York
- )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegiona
- l broadcast\; local market coverage varies.\n\nVenue\nArrowhead Stadium\nK
- ansas City\n\nSchedule source: https://www.nfl.com/games/49ers-at-chiefs-2
- 026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ )\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreami
+ ng: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday af
+ ternoon viewing\; local and national blackouts apply.\nNFL+: local and pri
+ metime live game streams require a phone or tablet\; market and device res
+ trictions apply.\nParamount+: this game must be carried by your local CBS 
+ station.\nRegional broadcast\; local market coverage varies.\nStreaming li
+ stings are for the US\; eligible subscriptions and geographic restrictions
+  apply.\n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https
+ ://www.nfl.com/games/49ers-at-chiefs-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Arrowhead Stadium\nKansas City
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6049,20 +6057,21 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Detroit Lions
 DTSTART:20261229T011500Z
 DTEND:20261229T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261215T052246Z
 UID:bc9239ca6a575a658345469ff7f6df7c@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nNew York Giants @ Detroit Lions\n\nKick
  off: Monday\, December 28\, 2026 at 8:15 PM EST (America/New_York)\nEstima
  ted game duration: 3 hours 15 minutes.\n\nWatch\nTV: ESPN\, ESPN Deportes
- \nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and primetime live game st
- reams require a phone or tablet\; market and device restrictions apply.\nS
- treaming listings are for the US\; eligible subscriptions and geographic r
- estrictions apply.\nUS national broadcast.\n\nVenue\nFord Field\nDetroit\n
- \nSchedule source: https://www.nfl.com/games/giants-at-lions-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+ \, ESPN2\, NFL Network\nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and 
+ primetime live game streams require a phone or tablet\; market and device 
+ restrictions apply.\nStreaming listings are for the US\; eligible subscrip
+ tions and geographic restrictions apply.\nUS national broadcast.\n\nVenue
+ \nFord Field\nDetroit\n\nSchedule source: https://www.nfl.com/games/giants
+ -at-lions-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Ford Field\nDetroit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

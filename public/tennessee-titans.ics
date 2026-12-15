@@ -378,18 +378,23 @@ BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Las Vegas Raiders
 DTSTART:20261227T210500Z
 DTEND:20261228T002000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261215T052246Z
 UID:ae79e3e7640bb66078b400dd99fe5dde@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTennessee Titans @ Las Vegas Raiders\n
  \nKickoff: Sunday\, December 27\, 2026 at 4:05 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nAllegiant Stadium\nPara
- dise\n\nSchedule source: https://www.nfl.com/games/titans-at-raiders-2026-
- reg-16
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nAllegiant Stadium\nParadise\n\nSchedule source: https://www.nfl.com/
+ games/titans-at-raiders-2026-reg-16
+LAST-MODIFIED:20261215T052246Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
