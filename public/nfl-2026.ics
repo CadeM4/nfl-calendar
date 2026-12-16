@@ -5801,17 +5801,21 @@ BEGIN:VEVENT
 SUMMARY:Cincinnati Bengals @ Indianapolis Colts
 DTSTART:20261226T213000Z
 DTEND:20261227T004500Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261216T034826Z
 UID:669d2839c7452310e77899e5f1c80098@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCincinnati Bengals @ Indianapolis Colts
  \n\nKickoff: Saturday\, December 26\, 2026 at 4:30 PM EST (America/New_Yor
  k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NFL Network
- \nUS national broadcast.\n\nVenue\nLucas Oil Stadium\nIndianapolis\n\nSche
- dule source: https://www.nfl.com/games/bengals-at-colts-2026-reg-16
-LAST-MODIFIED:20261215T052246Z
+ \nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and primetime live game st
+ reams require a phone or tablet\; market and device restrictions apply.\nS
+ treaming listings are for the US\; eligible subscriptions and geographic r
+ estrictions apply.\nUS national broadcast.\n\nVenue\nLucas Oil Stadium\nIn
+ dianapolis\n\nSchedule source: https://www.nfl.com/games/bengals-at-colts-
+ 2026-reg-16
+LAST-MODIFIED:20261216T034826Z
 LOCATION:Lucas Oil Stadium\nIndianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5821,17 +5825,21 @@ BEGIN:VEVENT
 SUMMARY:Washington Commanders @ Minnesota Vikings
 DTSTART:20261227T010000Z
 DTEND:20261227T041500Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261216T034826Z
 UID:369173e879c206917442818849fc167c@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nWashington Commanders @ Minnesota Vikin
  gs\n\nKickoff: Saturday\, December 26\, 2026 at 8:00 PM EST (America/New_Y
  ork)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NFL Netwo
- rk\nUS national broadcast.\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n\nSch
- edule source: https://www.nfl.com/games/commanders-at-vikings-2026-reg-16
-LAST-MODIFIED:20261215T052246Z
+ rk\nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and primetime live game 
+ streams require a phone or tablet\; market and device restrictions apply.
+ \nStreaming listings are for the US\; eligible subscriptions and geographi
+ c restrictions apply.\nUS national broadcast.\n\nVenue\nU.S. Bank Stadium
+ \nMinneapolis\n\nSchedule source: https://www.nfl.com/games/commanders-at-
+ vikings-2026-reg-16
+LAST-MODIFIED:20261216T034826Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5961,18 +5969,23 @@ BEGIN:VEVENT
 SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261216T034826Z
 UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
  \n\nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional
-  broadcast\; local market coverage varies.\n\nVenue\nMercedes-Benz Stadium
- \nAtlanta\n\nSchedule source: https://www.nfl.com/games/buccaneers-at-falc
- ons-2026-reg-16
-LAST-MODIFIED:20261215T052246Z
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreamin
+ g: NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday aft
+ ernoon viewing\; local and national blackouts apply.\nNFL+: local and prim
+ etime live game streams require a phone or tablet\; market and device rest
+ rictions apply.\nParamount+: this game must be carried by your local CBS s
+ tation.\nRegional broadcast\; local market coverage varies.\nStreaming lis
+ tings are for the US\; eligible subscriptions and geographic restrictions 
+ apply.\n\nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https:
+ //www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
+LAST-MODIFIED:20261216T034826Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
