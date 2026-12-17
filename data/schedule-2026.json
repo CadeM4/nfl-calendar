@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-17T19:08:33Z",
+  "fetched_at": "2026-12-17T23:41:59Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10097,7 +10097,7 @@
         "gsis": "60403",
         "slug": "packers-at-bears-2026-reg-16"
       },
-      "category": null,
+      "category": "NETFLIX",
       "international": false,
       "source_week": 16
     },
@@ -10138,7 +10138,7 @@
         "gsis": "60404",
         "slug": "bills-at-broncos-2026-reg-16"
       },
-      "category": null,
+      "category": "NETFLIX",
       "international": false,
       "source_week": 16
     },
