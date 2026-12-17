@@ -1,6 +1,6 @@
 # Games awaiting schedule information
 
-Last verified: 2026-12-17T08:37:28Z
+Last verified: 2026-12-17T19:08:33Z
 
 Week | Away | Home | Date | Kickoff | Broadcast
 --- | --- | --- | --- | --- | ---
