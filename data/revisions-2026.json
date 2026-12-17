@@ -1368,10 +1368,10 @@
     "fingerprint": "0e8f343465cba94da152d6d9a9a263ab590b32701a023c0937404e66e2607674"
   },
   "2026-REG-ARI-NO": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "cd3a6e49a2e906f2b744cc2fabae3b27b1f78b1af4a7892dca16f7c4f1d76e38"
+    "modified": "2026-12-17T01:28:23Z",
+    "fingerprint": "37bf674ace4c92c650ca21403354c4f0b39abde32a5c20a24e1de0ad3b95d335"
   },
   "2026-REG-CLE-BAL": {
     "sequence": 1,
@@ -1416,10 +1416,10 @@
     "fingerprint": "3d18cb43af877f8668059ed758757574c6c15902a2ce0daf680b46a393c16d9d"
   },
   "2026-REG-CAR-PIT": {
-    "sequence": 3,
+    "sequence": 4,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-15T05:22:46Z",
-    "fingerprint": "727b9dd4c031e1e4bce9a15279f2b1588167661bfef0ebf174e91bdf4c1d2a6a"
+    "modified": "2026-12-17T01:28:23Z",
+    "fingerprint": "933739030258d13bc0139ede5ece92c77e1ef5c2e0ab6cf2c977c7a005e15547"
   },
   "2026-REG-CIN-IND": {
     "sequence": 2,
