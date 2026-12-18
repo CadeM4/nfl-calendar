@@ -1338,10 +1338,10 @@
     "fingerprint": "95a763e636b5e5bb1b5f6c5278ebbf5ff2e2c0d325623b934141b1017b5fdbb2"
   },
   "2026-REG-NE-KC": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-11-24T01:45:00Z",
-    "fingerprint": "7950c46dd254e4b96bcf03c930b064e2282161051cb5b71935c64a47e4759c27"
+    "modified": "2026-12-18T19:04:11Z",
+    "fingerprint": "e7152e53086052b872d3ac085f68d8177090652e3ba938d0595d225d298c0d00"
   },
   "2026-REG-HOU-PHI": {
     "sequence": 0,

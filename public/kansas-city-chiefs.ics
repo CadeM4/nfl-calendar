@@ -340,21 +340,21 @@ BEGIN:VEVENT
 SUMMARY:New England Patriots @ Kansas City Chiefs
 DTSTART:20261222T011500Z
 DTEND:20261222T043000Z
-DTSTAMP:20261124T014500Z
+DTSTAMP:20261218T190411Z
 UID:8fd4c7824096c9b9cfe6d3f5ef8a483f@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nNew England Patriots @ Kansas City Chie
  fs\n\nKickoff: Monday\, December 21\, 2026 at 8:15 PM EST (America/New_Yor
- k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: ABC\, ESPN
- \, ESPN Deportes\, ESPN2\, NFL Network\nStreaming: ESPN Unlimited\, NFL+\n
- NFL+: local and primetime live game streams require a phone or tablet\; ma
- rket and device restrictions apply.\nStreaming listings are for the US\; e
- ligible subscriptions and geographic restrictions apply.\nUS national broa
- dcast.\n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https:
- //www.nfl.com/games/patriots-at-chiefs-2026-reg-15
-LAST-MODIFIED:20261124T014500Z
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: ESPN\, ESPN
+  Deportes\, ESPN2\, NFL Network\nStreaming: ESPN Unlimited\, NFL+\nNFL+: l
+ ocal and primetime live game streams require a phone or tablet\; market an
+ d device restrictions apply.\nStreaming listings are for the US\; eligible
+  subscriptions and geographic restrictions apply.\nUS national broadcast.
+ \n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https://www.
+ nfl.com/games/patriots-at-chiefs-2026-reg-15
+LAST-MODIFIED:20261218T190411Z
 LOCATION:Arrowhead Stadium\nKansas City
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
