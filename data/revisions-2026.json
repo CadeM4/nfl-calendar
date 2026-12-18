@@ -1248,10 +1248,10 @@
     "fingerprint": "5b833d317704282c141ec36788eb2986d63e2be2cb28299560c781a556a8d312"
   },
   "2026-REG-SF-LAC": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "0c5fd279655b54b20375b57197f9c50b0eb59a40563aa5861ac4c44a2d56a9f0"
+    "modified": "2026-12-18T08:30:00Z",
+    "fingerprint": "d4bdf3f6f0177abd436725aee217caf48d0d71231ecaa5190daa2ac47bd7f821"
   },
   "2026-REG-SEA-PHI": {
     "sequence": 0,

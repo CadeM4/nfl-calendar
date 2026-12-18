@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-17T23:41:59Z",
+  "fetched_at": "2026-12-18T08:30:00Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -9330,7 +9330,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
       "source_ids": {
         "nfl": "ac413e34-4feb-11f1-abca-2c54536568a9",

@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-SF-LAC",
+    "away": "SF",
+    "home": "LAC",
+    "week": 15,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  }
+]

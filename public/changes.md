@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-17T23:41:59Z
+Verified: 2026-12-18T08:30:00Z
 
-No event changes since the previous successful refresh.
+## UPDATED: SF @ LAC — Week 15
+
+- Status: scheduled → final
+
