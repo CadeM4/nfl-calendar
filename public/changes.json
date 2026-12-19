@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-SEA-PHI",
+    "away": "SEA",
+    "home": "PHI",
+    "week": 15,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  }
+]

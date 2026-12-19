@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-19T18:39:55Z
+Verified: 2026-12-19T23:12:30Z
 
-No event changes since the previous successful refresh.
+## UPDATED: SEA @ PHI — Week 15
+
+- Status: scheduled → live
+

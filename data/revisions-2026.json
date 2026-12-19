@@ -1254,10 +1254,10 @@
     "fingerprint": "d4bdf3f6f0177abd436725aee217caf48d0d71231ecaa5190daa2ac47bd7f821"
   },
   "2026-REG-SEA-PHI": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "baa3ef3f7422975f63803e4970a9fb21d925b2d84862003351423e16ebda82bb"
+    "modified": "2026-12-19T23:12:30Z",
+    "fingerprint": "296c7e81744df87bdcb3cd0ac15b63b4d899818187b0332601e8400f248fd8e1"
   },
   "2026-REG-CHI-BUF": {
     "sequence": 0,
