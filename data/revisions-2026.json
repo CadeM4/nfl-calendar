@@ -1254,16 +1254,16 @@
     "fingerprint": "d4bdf3f6f0177abd436725aee217caf48d0d71231ecaa5190daa2ac47bd7f821"
   },
   "2026-REG-SEA-PHI": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-19T23:12:30Z",
-    "fingerprint": "296c7e81744df87bdcb3cd0ac15b63b4d899818187b0332601e8400f248fd8e1"
+    "modified": "2026-12-20T08:27:20Z",
+    "fingerprint": "cf3d44daf4afffe31ade5d8fc09cc5963b8981c8f0f4e0a1145f758356f22712"
   },
   "2026-REG-CHI-BUF": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "817884c620f9d21f8959bd1fa69d85e0e38c5d25a76826f090c9753d71f24988"
+    "modified": "2026-12-20T08:27:20Z",
+    "fingerprint": "f21296ad5793c7331b3feff3ea5de9b24af2762c265573ad62f220bb300d658b"
   },
   "2026-REG-ATL-WAS": {
     "sequence": 1,

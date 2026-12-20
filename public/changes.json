@@ -7,8 +7,21 @@
     "week": 15,
     "fields": {
       "status": {
+        "before": "live",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-CHI-BUF",
+    "away": "CHI",
+    "home": "BUF",
+    "week": 15,
+    "fields": {
+      "status": {
         "before": "scheduled",
-        "after": "live"
+        "after": "final"
       }
     }
   }

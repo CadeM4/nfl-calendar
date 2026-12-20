@@ -1072,9 +1072,9 @@ BEGIN:VEVENT
 SUMMARY:Chicago Bears @ Buffalo Bills
 DTSTART:20261220T012000Z
 DTEND:20261220T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261220T082720Z
 UID:853f07071e829fd51eb34f522e9dc4d6@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nChicago Bears @ Buffalo Bills\n\nKickof
@@ -1088,7 +1088,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nChicago Bears @ Buffalo Bills\n\nKickof
  c restrictions apply.\nUS national broadcast.\n\nVenue\nHighmark Stadium\n
  Orchard Park\n\nSchedule source: https://www.nfl.com/games/bears-at-bills-
  2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261220T082720Z
 LOCATION:Highmark Stadium\nOrchard Park
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

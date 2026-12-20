@@ -344,9 +344,9 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ Philadelphia Eagles
 DTSTART:20261219T220000Z
 DTEND:20261220T011500Z
-DTSTAMP:20261219T231230Z
+DTSTAMP:20261220T082720Z
 UID:89a9fc865c52d7c5b64214ffa4b4cdee@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nSeattle Seahawks @ Philadelphia Eagles
@@ -360,7 +360,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nSeattle Seahawks @ Philadelphia Eagles
  s and geographic restrictions apply.\nUS national broadcast.\n\nVenue\nLin
  coln Financial Field\nPhiladelphia\n\nSchedule source: https://www.nfl.com
  /games/seahawks-at-eagles-2026-reg-15
-LAST-MODIFIED:20261219T231230Z
+LAST-MODIFIED:20261220T082720Z
 LOCATION:Lincoln Financial Field\nPhiladelphia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
