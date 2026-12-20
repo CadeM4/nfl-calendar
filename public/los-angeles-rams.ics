@@ -337,9 +337,9 @@ BEGIN:VEVENT
 SUMMARY:Dallas Cowboys @ Los Angeles Rams
 DTSTART:20261220T212500Z
 DTEND:20261221T004000Z
-DTSTAMP:20261208T033939Z
+DTSTAMP:20261220T234302Z
 UID:b5f9b2c499af7917b3ec43045600e09e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nDallas Cowboys @ Los Angeles Rams\n\nKi
@@ -353,7 +353,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nDallas Cowboys @ Los Angeles Rams\n\nKi
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: https://www.nfl.com
  /games/cowboys-at-rams-2026-reg-15
-LAST-MODIFIED:20261208T033939Z
+LAST-MODIFIED:20261220T234302Z
 LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

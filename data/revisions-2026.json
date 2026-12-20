@@ -1266,70 +1266,70 @@
     "fingerprint": "f21296ad5793c7331b3feff3ea5de9b24af2762c265573ad62f220bb300d658b"
   },
   "2026-REG-ATL-WAS": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "ba5e533556229d4662d3529ea5f287ee3aa1550562351209cfe70b5755d63bfe"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "e46c257bad23957920dc9522dc8ca4bda33a743288e858c38596920d0944fcb3"
   },
   "2026-REG-BAL-PIT": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "651c9a99ba71b09fe7f6777270e2914be3dc4694600abbed4ddfe91ae16245e7"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "c1ff5f4e1eb515f604fe269bfb5e75291845e9491c4bc747b066e181af47ad89"
   },
   "2026-REG-CIN-CAR": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "f751d23782a02000fba510ebb8ec019dc1ec77f733af5e6fd27313e52d54ccef"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "999da5c86d0b4ce72732c6c831b1ec3be57b623a63965d13afa215a8a5921611"
   },
   "2026-REG-CLE-NYG": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "9e3de01833e3ce7f1f35b6370096c403711d95d5dffaf02dd20098b7905136eb"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "aca545bec709c0cbe86644a8c6a90c98c5d10d696b59419f6a3d7660bab02538"
   },
   "2026-REG-IND-TEN": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "e4de10d7e11fb5a32ff8b68194e5aac5416666dab5b9e688107a26ebbfa22d93"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "31c7d2f87c455063cd4dbcbbc8a92f41c52296fadfe466f60ea523d51c0689a2"
   },
   "2026-REG-JAX-HOU": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "d4fa1ae72d1a3bdf718624b3fa35e63f8c95a56549bc1dbacaf389473f621650"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "a9f464d5f499ed354234232e82ae9ef59deae3d9770089ccc0e399372e16fd40"
   },
   "2026-REG-MIA-GB": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "1878a207ea4bbd7ec5bbdcd58f05374a579cb468912d95c3d150dbea812e265a"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "196dbfbd8730a4add0d76052b628bd02abac59cf86719988a85477523473c09a"
   },
   "2026-REG-NO-TB": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-20T18:38:41Z",
-    "fingerprint": "21701752fef1f2dd836a354b84cf57b5a6d094e67ca437229d833c533546f2b4"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "4041c1b7c85e386845cb43266170e721bcce50d8204abdd1599cc67c564e80cc"
   },
   "2026-REG-NYJ-ARI": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-08T03:39:39Z",
-    "fingerprint": "f742be7f07cbe418eadc155df903df8f4335d0239f532adcc517a865da4034ee"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "1bfb5a9ac3ad3f082b96eede864511c81452cdd88315c4f4dc51071ee4c96e24"
   },
   "2026-REG-DAL-LAR": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-08T03:39:39Z",
-    "fingerprint": "10e4595dc801df4101ce98c2cc7d9eaee12e312bc3ecfb7fb47452136d58216e"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "8042d20352a46084a248b0dad8d0c751214f1fa879a6e41cc7cdd965a8428505"
   },
   "2026-REG-DEN-LV": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-08T03:39:39Z",
-    "fingerprint": "a980204c8b6c1004f90525a6dfdbbc203b33e7a3eaa081fcffab2fdfd87807f4"
+    "modified": "2026-12-20T23:43:02Z",
+    "fingerprint": "b298f61c1b2c2229785b876f0624c4860acf1c7d5e23891748f7bdcfe5ca8609"
   },
   "2026-REG-DET-MIN": {
     "sequence": 0,
