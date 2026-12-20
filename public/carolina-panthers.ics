@@ -344,9 +344,9 @@ BEGIN:VEVENT
 SUMMARY:Cincinnati Bengals @ Carolina Panthers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:7c34f9584a9d4e3f835faa668f746c6e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nCincinnati Bengals @ Carolina Panthers
@@ -360,7 +360,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nCincinnati Bengals @ Carolina Panthers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://ww
  w.nfl.com/games/bengals-at-panthers-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1,12 +1,36 @@
 # Schedule changes
 
-Verified: 2026-12-20T08:27:20Z
+Verified: 2026-12-20T18:38:41Z
 
-## UPDATED: SEA @ PHI — Week 15
+## UPDATED: ATL @ WAS — Week 15
 
-- Status: live → final
+- Status: scheduled → live
 
-## UPDATED: CHI @ BUF — Week 15
+## UPDATED: BAL @ PIT — Week 15
 
-- Status: scheduled → final
+- Status: scheduled → live
+
+## UPDATED: CIN @ CAR — Week 15
+
+- Status: scheduled → live
+
+## UPDATED: CLE @ NYG — Week 15
+
+- Status: scheduled → live
+
+## UPDATED: IND @ TEN — Week 15
+
+- Status: scheduled → live
+
+## UPDATED: JAX @ HOU — Week 15
+
+- Status: scheduled → live
+
+## UPDATED: MIA @ GB — Week 15
+
+- Status: scheduled → live
+
+## UPDATED: NO @ TB — Week 15
+
+- Status: scheduled → live
 

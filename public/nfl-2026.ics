@@ -5373,9 +5373,9 @@ BEGIN:VEVENT
 SUMMARY:Atlanta Falcons @ Washington Commanders
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:359c83afce229b0b8107529db810bc14@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nAtlanta Falcons @ Washington Commanders
@@ -5389,7 +5389,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nAtlanta Falcons @ Washington Commanders
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nNorthwest Stadium\nLandover\n\nSchedule source: https://www.nfl.c
  om/games/falcons-at-commanders-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Northwest Stadium\nLandover
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5399,9 +5399,9 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Pittsburgh Steelers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:920cb50dd7edda58e946a1d83b8efa3a@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nBaltimore Ravens @ Pittsburgh Steelers
@@ -5415,7 +5415,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nBaltimore Ravens @ Pittsburgh Steelers
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://
  www.nfl.com/games/ravens-at-steelers-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5425,9 +5425,9 @@ BEGIN:VEVENT
 SUMMARY:Cincinnati Bengals @ Carolina Panthers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:7c34f9584a9d4e3f835faa668f746c6e@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nCincinnati Bengals @ Carolina Panthers
@@ -5441,7 +5441,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nCincinnati Bengals @ Carolina Panthers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://ww
  w.nfl.com/games/bengals-at-panthers-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5451,9 +5451,9 @@ BEGIN:VEVENT
 SUMMARY:Cleveland Browns @ New York Giants
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:90aaacdb9bb41c2812be1d37c6944d93@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nCleveland Browns @ New York Giants\n\nK
@@ -5467,7 +5467,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nCleveland Browns @ New York Giants\n\nK
   are for the US\; eligible subscriptions and geographic restrictions apply
  .\n\nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https://w
  ww.nfl.com/games/browns-at-giants-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5477,9 +5477,9 @@ BEGIN:VEVENT
 SUMMARY:Indianapolis Colts @ Tennessee Titans
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:711b0c96106023a7deef509fcb95a04b@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nIndianapolis Colts @ Tennessee Titans\n
@@ -5493,7 +5493,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nIndianapolis Colts @ Tennessee Titans\n
  ngs are for the US\; eligible subscriptions and geographic restrictions ap
  ply.\n\nVenue\nNissan Stadium\nNashville\n\nSchedule source: https://www.n
  fl.com/games/colts-at-titans-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Nissan Stadium\nNashville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5503,9 +5503,9 @@ BEGIN:VEVENT
 SUMMARY:Jacksonville Jaguars @ Houston Texans
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:edef24b214541f3d8b00fa95ce914950@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nJacksonville Jaguars @ Houston Texans\n
@@ -5519,7 +5519,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nJacksonville Jaguars @ Houston Texans\n
  ngs are for the US\; eligible subscriptions and geographic restrictions ap
  ply.\n\nVenue\nReliant Stadium\nHouston\n\nSchedule source: https://www.nf
  l.com/games/jaguars-at-texans-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Reliant Stadium\nHouston
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5529,9 +5529,9 @@ BEGIN:VEVENT
 SUMMARY:Miami Dolphins @ Green Bay Packers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261207T114815Z
+DTSTAMP:20261220T183841Z
 UID:14346f47e5f820697c4667652b6fddd9@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nMiami Dolphins @ Green Bay Packers\n\nK
@@ -5545,7 +5545,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nMiami Dolphins @ Green Bay Packers\n\nK
  the US\; eligible subscriptions and geographic restrictions apply.\n\nVenu
  e\nLambeau Field\nGreen Bay\n\nSchedule source: https://www.nfl.com/games/
  dolphins-at-packers-2026-reg-15
-LAST-MODIFIED:20261207T114815Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Lambeau Field\nGreen Bay
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5555,9 +5555,9 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Tampa Bay Buccaneers
 DTSTART:20261220T180000Z
 DTEND:20261220T211500Z
-DTSTAMP:20261209T150646Z
+DTSTAMP:20261220T183841Z
 UID:c8badc068b76e3d0313ff51e1c50200b@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nNew Orleans Saints @ Tampa Bay Buccanee
@@ -5571,7 +5571,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nNew Orleans Saints @ Tampa Bay Buccanee
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nRaymond James Stadium\nTampa\n\nSchedule source: https://www.nf
  l.com/games/saints-at-buccaneers-2026-reg-15
-LAST-MODIFIED:20261209T150646Z
+LAST-MODIFIED:20261220T183841Z
 LOCATION:Raymond James Stadium\nTampa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
