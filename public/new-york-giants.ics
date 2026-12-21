@@ -394,17 +394,23 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Dallas Cowboys
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:a27d3cb39279da72699d7ec1f71f820d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nNew York Giants @ Dallas Cowboys\n\nKic
  koff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEstimat
- ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broadcas
- t\; local market coverage varies.\n\nVenue\nAT&T Stadium\nArlington\n\nSch
- edule source: https://www.nfl.com/games/giants-at-cowboys-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FOX On
+ e\, NFL+\nFOX One: local FOX coverage and market restrictions apply.\nNFL 
+ Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; local and
+  national blackouts apply.\nNFL+: local and primetime live game streams re
+ quire a phone or tablet\; market and device restrictions apply.\nRegional 
+ broadcast\; local market coverage varies.\nStreaming listings are for the 
+ US\; eligible subscriptions and geographic restrictions apply.\n\nVenue\nA
+ T&T Stadium\nArlington\n\nSchedule source: https://www.nfl.com/games/giant
+ s-at-cowboys-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:AT&T Stadium\nArlington
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

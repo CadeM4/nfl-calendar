@@ -352,9 +352,9 @@ BEGIN:VEVENT
 SUMMARY:New York Jets @ Arizona Cardinals
 DTSTART:20261220T210500Z
 DTEND:20261221T002000Z
-DTSTAMP:20261220T234302Z
+DTSTAMP:20261221T091411Z
 UID:3ba6e8b244685a3ae2968998e40dbc1e@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nNew York Jets @ Arizona Cardinals\n\nKi
@@ -368,7 +368,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nNew York Jets @ Arizona Cardinals\n\nKi
  he US\; eligible subscriptions and geographic restrictions apply.\n\nVenue
  \nState Farm Stadium\nGlendale\n\nSchedule source: https://www.nfl.com/gam
  es/jets-at-cardinals-2026-reg-15
-LAST-MODIFIED:20261220T234302Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:State Farm Stadium\nGlendale
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1098,9 +1098,9 @@ BEGIN:VEVENT
 SUMMARY:Detroit Lions @ Minnesota Vikings
 DTSTART:20261221T012000Z
 DTEND:20261221T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:5054d8db963a83698004905b514c6457@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nDetroit Lions @ Minnesota Vikings\n\nKi
@@ -1111,7 +1111,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nDetroit Lions @ Minnesota Vikings\n\nKi
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\nUS national broadcast.\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n
  \nSchedule source: https://www.nfl.com/games/lions-at-vikings-2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

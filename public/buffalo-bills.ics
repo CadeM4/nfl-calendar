@@ -389,17 +389,23 @@ BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ Miami Dolphins
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:c8efa0113da8cd0169f95897c9701e04@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nBuffalo Bills @ Miami Dolphins\n\nKicko
  ff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEstimated
-  game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional broadcast
- \; local market coverage varies.\n\nVenue\nHard Rock Stadium\nOpa Locka\n
- \nSchedule source: https://www.nfl.com/games/bills-at-dolphins-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+  game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: NFL+\, P
+ aramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon view
+ ing\; local and national blackouts apply.\nNFL+: local and primetime live 
+ game streams require a phone or tablet\; market and device restrictions ap
+ ply.\nParamount+: this game must be carried by your local CBS station.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.com
+ /games/bills-at-dolphins-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

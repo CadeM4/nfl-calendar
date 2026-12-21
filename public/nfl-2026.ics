@@ -5581,9 +5581,9 @@ BEGIN:VEVENT
 SUMMARY:New York Jets @ Arizona Cardinals
 DTSTART:20261220T210500Z
 DTEND:20261221T002000Z
-DTSTAMP:20261220T234302Z
+DTSTAMP:20261221T091411Z
 UID:3ba6e8b244685a3ae2968998e40dbc1e@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nNew York Jets @ Arizona Cardinals\n\nKi
@@ -5597,7 +5597,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nNew York Jets @ Arizona Cardinals\n\nKi
  he US\; eligible subscriptions and geographic restrictions apply.\n\nVenue
  \nState Farm Stadium\nGlendale\n\nSchedule source: https://www.nfl.com/gam
  es/jets-at-cardinals-2026-reg-15
-LAST-MODIFIED:20261220T234302Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:State Farm Stadium\nGlendale
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5607,9 +5607,9 @@ BEGIN:VEVENT
 SUMMARY:Dallas Cowboys @ Los Angeles Rams
 DTSTART:20261220T212500Z
 DTEND:20261221T004000Z
-DTSTAMP:20261220T234302Z
+DTSTAMP:20261221T091411Z
 UID:b5f9b2c499af7917b3ec43045600e09e@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nDallas Cowboys @ Los Angeles Rams\n\nKi
@@ -5623,7 +5623,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nDallas Cowboys @ Los Angeles Rams\n\nKi
  are for the US\; eligible subscriptions and geographic restrictions apply.
  \n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: https://www.nfl.com
  /games/cowboys-at-rams-2026-reg-15
-LAST-MODIFIED:20261220T234302Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5633,9 +5633,9 @@ BEGIN:VEVENT
 SUMMARY:Denver Broncos @ Las Vegas Raiders
 DTSTART:20261220T212500Z
 DTEND:20261221T004000Z
-DTSTAMP:20261220T234302Z
+DTSTAMP:20261221T091411Z
 UID:e1da1c8f22519e41f73ae8c65062fcf1@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nDenver Broncos @ Las Vegas Raiders\n\nK
@@ -5649,7 +5649,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nDenver Broncos @ Las Vegas Raiders\n\nK
   are for the US\; eligible subscriptions and geographic restrictions apply
  .\n\nVenue\nAllegiant Stadium\nParadise\n\nSchedule source: https://www.nf
  l.com/games/broncos-at-raiders-2026-reg-15
-LAST-MODIFIED:20261220T234302Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5659,9 +5659,9 @@ BEGIN:VEVENT
 SUMMARY:Detroit Lions @ Minnesota Vikings
 DTSTART:20261221T012000Z
 DTEND:20261221T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:5054d8db963a83698004905b514c6457@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 15
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 15\n\nDetroit Lions @ Minnesota Vikings\n\nKi
@@ -5672,7 +5672,7 @@ DESCRIPTION:NFL 2026 · Week 15\n\nDetroit Lions @ Minnesota Vikings\n\nKi
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\nUS national broadcast.\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n
  \nSchedule source: https://www.nfl.com/games/lions-at-vikings-2026-reg-15
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261221T091411Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6211,17 +6211,23 @@ BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ Miami Dolphins
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:c8efa0113da8cd0169f95897c9701e04@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nBuffalo Bills @ Miami Dolphins\n\nKicko
  ff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEstimated
-  game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional broadcast
- \; local market coverage varies.\n\nVenue\nHard Rock Stadium\nOpa Locka\n
- \nSchedule source: https://www.nfl.com/games/bills-at-dolphins-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+  game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: NFL+\, P
+ aramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon view
+ ing\; local and national blackouts apply.\nNFL+: local and primetime live 
+ game streams require a phone or tablet\; market and device restrictions ap
+ ply.\nParamount+: this game must be carried by your local CBS station.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.com
+ /games/bills-at-dolphins-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6231,18 +6237,23 @@ BEGIN:VEVENT
 SUMMARY:Indianapolis Colts @ Cleveland Browns
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:9cc1f3b8936f5374495c0ebb228313a2@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nIndianapolis Colts @ Cleveland Browns\n
  \nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional bro
- adcast\; local market coverage varies.\n\nVenue\nHuntington Bank Field\nCl
- eveland\n\nSchedule source: https://www.nfl.com/games/colts-at-browns-2026
- -reg-17
-LAST-MODIFIED:20260927T005047Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: F
+ OX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.
+ \nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; loc
+ al and national blackouts apply.\nNFL+: local and primetime live game stre
+ ams require a phone or tablet\; market and device restrictions apply.\nReg
+ ional broadcast\; local market coverage varies.\nStreaming listings are fo
+ r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
+ nue\nHuntington Bank Field\nCleveland\n\nSchedule source: https://www.nfl.
+ com/games/colts-at-browns-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Huntington Bank Field\nCleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6294,17 +6305,23 @@ BEGIN:VEVENT
 SUMMARY:New York Giants @ Dallas Cowboys
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:a27d3cb39279da72699d7ec1f71f820d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nNew York Giants @ Dallas Cowboys\n\nKic
  koff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEstimat
- ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broadcas
- t\; local market coverage varies.\n\nVenue\nAT&T Stadium\nArlington\n\nSch
- edule source: https://www.nfl.com/games/giants-at-cowboys-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ ed game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FOX On
+ e\, NFL+\nFOX One: local FOX coverage and market restrictions apply.\nNFL 
+ Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; local and
+  national blackouts apply.\nNFL+: local and primetime live game streams re
+ quire a phone or tablet\; market and device restrictions apply.\nRegional 
+ broadcast\; local market coverage varies.\nStreaming listings are for the 
+ US\; eligible subscriptions and geographic restrictions apply.\n\nVenue\nA
+ T&T Stadium\nArlington\n\nSchedule source: https://www.nfl.com/games/giant
+ s-at-cowboys-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:AT&T Stadium\nArlington
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6314,18 +6331,23 @@ BEGIN:VEVENT
 SUMMARY:Pittsburgh Steelers @ Tennessee Titans
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:b6452d1f373c5063ee9b6a918d164460@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nPittsburgh Steelers @ Tennessee Titans
  \n\nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nNissan Stadium\nNashvil
- le\n\nSchedule source: https://www.nfl.com/games/steelers-at-titans-2026-r
- eg-17
-LAST-MODIFIED:20260927T005047Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming:
+  NFL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday after
+ noon viewing\; local and national blackouts apply.\nNFL+: local and primet
+ ime live game streams require a phone or tablet\; market and device restri
+ ctions apply.\nParamount+: this game must be carried by your local CBS sta
+ tion.\nRegional broadcast\; local market coverage varies.\nStreaming listi
+ ngs are for the US\; eligible subscriptions and geographic restrictions ap
+ ply.\n\nVenue\nNissan Stadium\nNashville\n\nSchedule source: https://www.n
+ fl.com/games/steelers-at-titans-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Nissan Stadium\nNashville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6335,18 +6357,23 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ Carolina Panthers
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261221T091411Z
 UID:5fb69148fd2a91f733e65cb40977b8a2@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nSeattle Seahawks @ Carolina Panthers\n
  \nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional bro
- adcast\; local market coverage varies.\n\nVenue\nBank of America Stadium\n
- Charlotte\n\nSchedule source: https://www.nfl.com/games/seahawks-at-panthe
- rs-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: F
+ OX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.
+ \nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; loc
+ al and national blackouts apply.\nNFL+: local and primetime live game stre
+ ams require a phone or tablet\; market and device restrictions apply.\nReg
+ ional broadcast\; local market coverage varies.\nStreaming listings are fo
+ r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
+ nue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://www.nf
+ l.com/games/seahawks-at-panthers-2026-reg-17
+LAST-MODIFIED:20261221T091411Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
