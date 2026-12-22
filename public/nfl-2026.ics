@@ -6101,90 +6101,6 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/giants-at-lions-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Denver Broncos @ New England Patriots
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
-UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 17
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
- \nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31\, 2026.
-  This is not a confirmed game date.\nThe event will move to its confirmed 
- date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n\n
- Venue\nGillette Stadium\nFoxborough\n\nSchedule source: https://www.nfl.co
- m/games/broncos-at-patriots-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
-LOCATION:Gillette Stadium\nFoxborough
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Kansas City Chiefs @ Los Angeles Chargers
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
-UID:303d136ca3481969340b5a683ae76a5d@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 17
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 17\n\nKansas City Chiefs @ Los Angeles Charge
- rs\n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31\, 2
- 026. This is not a confirmed game date.\nThe event will move to its confir
- med date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.
- \n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: https://www.nfl.com
- /games/chiefs-at-chargers-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
-LOCATION:SoFi Stadium\nInglewood
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Los Angeles Rams @ Tampa Bay Buccaneers
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
-UID:2ccf1753a24fa8db56738b6e16e0a4d4@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 17
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 17\n\nLos Angeles Rams @ Tampa Bay Buccaneers
- \n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31\, 202
- 6. This is not a confirmed game date.\nThe event will move to its confirme
- d date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n
- \nVenue\nRaymond James Stadium\nTampa\n\nSchedule source: https://www.nfl.
- com/games/rams-at-buccaneers-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
-LOCATION:Raymond James Stadium\nTampa
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/rams-at-buccaneers-2026-reg-17
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Washington Commanders @ Jacksonville Jaguars
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
-UID:25980ee227c89701d43f3e306280861d@nfl-calendar.local
-SEQUENCE:0
-CATEGORIES:NFL,Football,Week 17
-CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 17\n\nWashington Commanders @ Jacksonville Ja
- guars\n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31
- \, 2026. This is not a confirmed game date.\nThe event will move to its co
- nfirmed date and kickoff when announced.\n\nWatch\nBroadcast information: 
- TBD.\n\nVenue\nEverBank Stadium\nJacksonville\n\nSchedule source: https://
- www.nfl.com/games/commanders-at-jaguars-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
-LOCATION:EverBank Stadium\nJacksonville
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/commanders-at-jaguars-2026-reg-17
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Cincinnati Bengals
 DTSTART:20270101T011500Z
 DTEND:20270101T043000Z
@@ -6206,6 +6122,49 @@ LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/ravens-at-bengals-2026-reg-17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Washington Commanders @ Jacksonville Jaguars
+DTSTART:20270102T213000Z
+DTEND:20270103T004500Z
+DTSTAMP:20261222T202811Z
+UID:25980ee227c89701d43f3e306280861d@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 17
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 17\n\nWashington Commanders @ Jacksonville Ja
+ guars\n\nKickoff: Saturday\, January 2\, 2027 at 4:30 PM EST (America/New_
+ York)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Un
+ iverso\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJacksonville\n
+ \nSchedule source: https://www.nfl.com/games/commanders-at-jaguars-2026-re
+ g-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:EverBank Stadium\nJacksonville
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/commanders-at-jaguars-2026-reg-17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kansas City Chiefs @ Los Angeles Chargers
+DTSTART:20270103T010000Z
+DTEND:20270103T041500Z
+DTSTAMP:20261222T202811Z
+UID:303d136ca3481969340b5a683ae76a5d@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 17
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 17\n\nKansas City Chiefs @ Los Angeles Charge
+ rs\n\nKickoff: Saturday\, January 2\, 2027 at 8:00 PM EST (America/New_Yor
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nStreaming: Peac
+ ock\nStreaming listings are for the US\; eligible subscriptions and geogra
+ phic restrictions apply.\nUS national broadcast.\n\nVenue\nSoFi Stadium\nI
+ nglewood\n\nSchedule source: https://www.nfl.com/games/chiefs-at-chargers-
+ 2026-reg-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:SoFi Stadium\nInglewood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ Miami Dolphins
@@ -6258,6 +6217,27 @@ LOCATION:Huntington Bank Field\nCleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/colts-at-browns-2026-reg-17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Los Angeles Rams @ Tampa Bay Buccaneers
+DTSTART:20270103T180000Z
+DTEND:20270103T211500Z
+DTSTAMP:20261222T202811Z
+UID:2ccf1753a24fa8db56738b6e16e0a4d4@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 17
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 17\n\nLos Angeles Rams @ Tampa Bay Buccaneers
+ \n\nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\n
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
+ roadcast\; local market coverage varies.\n\nVenue\nRaymond James Stadium\n
+ Tampa\n\nSchedule source: https://www.nfl.com/games/rams-at-buccaneers-202
+ 6-reg-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:Raymond James Stadium\nTampa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/rams-at-buccaneers-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minnesota Vikings @ New York Jets
@@ -6357,23 +6337,23 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ Carolina Panthers
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20261221T091411Z
+DTSTAMP:20261222T202811Z
 UID:5fb69148fd2a91f733e65cb40977b8a2@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nSeattle Seahawks @ Carolina Panthers\n
  \nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: F
- OX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.
- \nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; loc
- al and national blackouts apply.\nNFL+: local and primetime live game stre
- ams require a phone or tablet\; market and device restrictions apply.\nReg
- ional broadcast\; local market coverage varies.\nStreaming listings are fo
- r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
- nue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://www.nf
- l.com/games/seahawks-at-panthers-2026-reg-17
-LAST-MODIFIED:20261221T091411Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: N
+ FL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afterno
+ on viewing\; local and national blackouts apply.\nNFL+: local and primetim
+ e live game streams require a phone or tablet\; market and device restrict
+ ions apply.\nParamount+: this game must be carried by your local CBS stati
+ on.\nRegional broadcast\; local market coverage varies.\nStreaming listing
+ s are for the US\; eligible subscriptions and geographic restrictions appl
+ y.\n\nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: https:
+ //www.nfl.com/games/seahawks-at-panthers-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6433,27 +6413,49 @@ URL:https://www.nfl.com/games/lions-at-bears-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Philadelphia Eagles @ San Francisco 49ers
-DTSTART:20270104T012000Z
-DTEND:20270104T043500Z
-DTSTAMP:20260927T005047Z
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+DTSTAMP:20261222T202811Z
 UID:e12c913f92fee1a63ba2c28496b2c71c@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nPhiladelphia Eagles @ San Francisco 49e
- rs\n\nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Univers
- o\nStreaming: NFL+\, Peacock\nNFL+: local and primetime live game streams 
- require a phone or tablet\; market and device restrictions apply.\nStreami
- ng listings are for the US\; eligible subscriptions and geographic restric
- tions apply.\nUS national broadcast.\n\nVenue\nLevi's® Stadium\nSanta Cla
- ra\n\nSchedule source: https://www.nfl.com/games/eagles-at-49ers-2026-reg-
- 17
-LAST-MODIFIED:20260927T005047Z
+ rs\n\nKickoff: Sunday\, January 3\, 2027 at 4:25 PM EST (America/New_York)
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
+ .com/games/eagles-at-49ers-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/eagles-at-49ers-2026-reg-17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Denver Broncos @ New England Patriots
+DTSTART:20270104T012000Z
+DTEND:20270104T043500Z
+DTSTAMP:20261222T202811Z
+UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 17
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
+ \nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)\nEs
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nU
+ S national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule s
+ ource: https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:Gillette Stadium\nFoxborough
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Houston Texans @ Green Bay Packers

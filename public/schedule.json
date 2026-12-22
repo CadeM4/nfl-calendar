@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-22T09:13:32Z",
+  "fetched_at": "2026-12-22T20:28:11Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10765,6 +10765,84 @@
       "source_week": 17
     },
     {
+      "id": "2026-REG-WAS-JAX",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 17,
+      "away": "WAS",
+      "home": "JAX",
+      "start_time": "2027-01-02T21:30:00Z",
+      "date": "2027-01-02",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-31",
+      "venue": {
+        "name": "EverBank Stadium",
+        "city": "Jacksonville",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "NBC",
+          "Universo"
+        ],
+        "streaming": [],
+        "notes": [
+          "US national broadcast."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/commanders-at-jaguars-2026-reg-17",
+      "source_ids": {
+        "nfl": "acc1dc59-4feb-11f1-abca-2c54536568a9",
+        "elias": "2027010200",
+        "gsis": "60419",
+        "slug": "commanders-at-jaguars-2026-reg-17"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 17
+    },
+    {
+      "id": "2026-REG-KC-LAC",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 17,
+      "away": "KC",
+      "home": "LAC",
+      "start_time": "2027-01-03T01:00:00Z",
+      "date": "2027-01-02",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-31",
+      "venue": {
+        "name": "SoFi Stadium",
+        "city": "Inglewood",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "Peacock"
+        ],
+        "notes": [
+          "US national broadcast.",
+          "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17",
+      "source_ids": {
+        "nfl": "acc1e08e-4feb-11f1-abca-2c54536568a9",
+        "elias": "2027010201",
+        "gsis": "60420",
+        "slug": "chiefs-at-chargers-2026-reg-17"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 17
+    },
+    {
       "id": "2026-REG-BUF-MIA",
       "season": 2026,
       "season_type": "REG",
@@ -10849,6 +10927,44 @@
         "elias": "2027010306",
         "gsis": "60425",
         "slug": "colts-at-browns-2026-reg-17"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 17
+    },
+    {
+      "id": "2026-REG-LAR-TB",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 17,
+      "away": "LAR",
+      "home": "TB",
+      "start_time": "2027-01-03T18:00:00Z",
+      "date": "2027-01-03",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-31",
+      "venue": {
+        "name": "Raymond James Stadium",
+        "city": "Tampa",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "FOX"
+        ],
+        "streaming": [],
+        "notes": [
+          "Regional broadcast; local market coverage varies."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/rams-at-buccaneers-2026-reg-17",
+      "source_ids": {
+        "nfl": "acc1e702-4feb-11f1-abca-2c54536568a9",
+        "elias": "2027010314",
+        "gsis": "60422",
+        "slug": "rams-at-buccaneers-2026-reg-17"
       },
       "category": null,
       "international": false,
@@ -11039,16 +11155,16 @@
       },
       "broadcast": {
         "tv": [
-          "FOX"
+          "CBS"
         ],
         "streaming": [
-          "FOX One",
-          "NFL+"
+          "NFL+",
+          "Paramount+"
         ],
         "notes": [
           "Regional broadcast; local market coverage varies.",
           "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
-          "FOX One: local FOX coverage and market restrictions apply.",
+          "Paramount+: this game must be carried by your local CBS station.",
           "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
@@ -11162,7 +11278,7 @@
       "week": 17,
       "away": "PHI",
       "home": "SF",
-      "start_time": "2027-01-04T01:20:00Z",
+      "start_time": "2027-01-03T21:25:00Z",
       "date": "2027-01-03",
       "time_tbd": false,
       "date_tbd": false,
@@ -11174,16 +11290,17 @@
       },
       "broadcast": {
         "tv": [
-          "NBC",
-          "Universo"
+          "FOX"
         ],
         "streaming": [
-          "NFL+",
-          "Peacock"
+          "FOX One",
+          "NFL+"
         ],
         "notes": [
-          "US national broadcast.",
+          "Regional broadcast; local market coverage varies.",
           "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+          "FOX One: local FOX coverage and market restrictions apply.",
+          "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
@@ -11194,6 +11311,45 @@
         "elias": "2027010313",
         "gsis": "60432",
         "slug": "eagles-at-49ers-2026-reg-17"
+      },
+      "category": null,
+      "international": false,
+      "source_week": 17
+    },
+    {
+      "id": "2026-REG-DEN-NE",
+      "season": 2026,
+      "season_type": "REG",
+      "week": 17,
+      "away": "DEN",
+      "home": "NE",
+      "start_time": "2027-01-04T01:20:00Z",
+      "date": "2027-01-03",
+      "time_tbd": false,
+      "date_tbd": false,
+      "week_date": "2026-12-31",
+      "venue": {
+        "name": "Gillette Stadium",
+        "city": "Foxborough",
+        "country": "USA"
+      },
+      "broadcast": {
+        "tv": [
+          "NBC",
+          "Universo"
+        ],
+        "streaming": [],
+        "notes": [
+          "US national broadcast."
+        ]
+      },
+      "status": "scheduled",
+      "source_url": "https://www.nfl.com/games/broncos-at-patriots-2026-reg-17",
+      "source_ids": {
+        "nfl": "acc1e3de-4feb-11f1-abca-2c54536568a9",
+        "elias": "2027010315",
+        "gsis": "60421",
+        "slug": "broncos-at-patriots-2026-reg-17"
       },
       "category": "SNF",
       "international": false,
@@ -11242,142 +11398,6 @@
         "slug": "texans-at-packers-2026-reg-17"
       },
       "category": "MNF",
-      "international": false,
-      "source_week": 17
-    },
-    {
-      "id": "2026-REG-DEN-NE",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 17,
-      "away": "DEN",
-      "home": "NE",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-31",
-      "venue": {
-        "name": "Gillette Stadium",
-        "city": "Foxborough",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/broncos-at-patriots-2026-reg-17",
-      "source_ids": {
-        "nfl": "acc1e3de-4feb-11f1-abca-2c54536568a9",
-        "elias": "2027010202",
-        "gsis": "60421",
-        "slug": "broncos-at-patriots-2026-reg-17"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 17
-    },
-    {
-      "id": "2026-REG-KC-LAC",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 17,
-      "away": "KC",
-      "home": "LAC",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-31",
-      "venue": {
-        "name": "SoFi Stadium",
-        "city": "Inglewood",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17",
-      "source_ids": {
-        "nfl": "acc1e08e-4feb-11f1-abca-2c54536568a9",
-        "elias": "2027010201",
-        "gsis": "60420",
-        "slug": "chiefs-at-chargers-2026-reg-17"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 17
-    },
-    {
-      "id": "2026-REG-LAR-TB",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 17,
-      "away": "LAR",
-      "home": "TB",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-31",
-      "venue": {
-        "name": "Raymond James Stadium",
-        "city": "Tampa",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/rams-at-buccaneers-2026-reg-17",
-      "source_ids": {
-        "nfl": "acc1e702-4feb-11f1-abca-2c54536568a9",
-        "elias": "2027010203",
-        "gsis": "60422",
-        "slug": "rams-at-buccaneers-2026-reg-17"
-      },
-      "category": null,
-      "international": false,
-      "source_week": 17
-    },
-    {
-      "id": "2026-REG-WAS-JAX",
-      "season": 2026,
-      "season_type": "REG",
-      "week": 17,
-      "away": "WAS",
-      "home": "JAX",
-      "start_time": null,
-      "date": null,
-      "time_tbd": true,
-      "date_tbd": true,
-      "week_date": "2026-12-31",
-      "venue": {
-        "name": "EverBank Stadium",
-        "city": "Jacksonville",
-        "country": "USA"
-      },
-      "broadcast": {
-        "tv": [],
-        "streaming": [],
-        "notes": []
-      },
-      "status": "scheduled",
-      "source_url": "https://www.nfl.com/games/commanders-at-jaguars-2026-reg-17",
-      "source_ids": {
-        "nfl": "acc1dc59-4feb-11f1-abca-2c54536568a9",
-        "elias": "2027010200",
-        "gsis": "60419",
-        "slug": "commanders-at-jaguars-2026-reg-17"
-      },
-      "category": null,
       "international": false,
       "source_week": 17
     },

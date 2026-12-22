@@ -387,23 +387,22 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/bills-at-broncos-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Denver Broncos @ New England Patriots
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
+SUMMARY:Denver Broncos @ New England Patriots
+DTSTART:20270104T012000Z
+DTEND:20270104T043500Z
+DTSTAMP:20261222T202811Z
 UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
- \nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31\, 2026.
-  This is not a confirmed game date.\nThe event will move to its confirmed 
- date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.\n\n
- Venue\nGillette Stadium\nFoxborough\n\nSchedule source: https://www.nfl.co
- m/games/broncos-at-patriots-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ \nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)\nEs
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nU
+ S national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule s
+ ource: https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:Gillette Stadium\nFoxborough
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
 END:VEVENT

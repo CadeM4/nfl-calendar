@@ -396,23 +396,23 @@ BEGIN:VEVENT
 SUMMARY:Seattle Seahawks @ Carolina Panthers
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20261221T091411Z
+DTSTAMP:20261222T202811Z
 UID:5fb69148fd2a91f733e65cb40977b8a2@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nSeattle Seahawks @ Carolina Panthers\n
  \nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: F
- OX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.
- \nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; loc
- al and national blackouts apply.\nNFL+: local and primetime live game stre
- ams require a phone or tablet\; market and device restrictions apply.\nReg
- ional broadcast\; local market coverage varies.\nStreaming listings are fo
- r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
- nue\nBank of America Stadium\nCharlotte\n\nSchedule source: https://www.nf
- l.com/games/seahawks-at-panthers-2026-reg-17
-LAST-MODIFIED:20261221T091411Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: N
+ FL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afterno
+ on viewing\; local and national blackouts apply.\nNFL+: local and primetim
+ e live game streams require a phone or tablet\; market and device restrict
+ ions apply.\nParamount+: this game must be carried by your local CBS stati
+ on.\nRegional broadcast\; local market coverage varies.\nStreaming listing
+ s are for the US\; eligible subscriptions and geographic restrictions appl
+ y.\n\nVenue\nBank of America Stadium\nCharlotte\n\nSchedule source: https:
+ //www.nfl.com/games/seahawks-at-panthers-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:Bank of America Stadium\nCharlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

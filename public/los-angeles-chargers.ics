@@ -396,23 +396,24 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Kansas City Chiefs @ Los Angeles Chargers
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
+SUMMARY:Kansas City Chiefs @ Los Angeles Chargers
+DTSTART:20270103T010000Z
+DTEND:20270103T041500Z
+DTSTAMP:20261222T202811Z
 UID:303d136ca3481969340b5a683ae76a5d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nKansas City Chiefs @ Los Angeles Charge
- rs\n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31\, 2
- 026. This is not a confirmed game date.\nThe event will move to its confir
- med date and kickoff when announced.\n\nWatch\nBroadcast information: TBD.
- \n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: https://www.nfl.com
- /games/chiefs-at-chargers-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ rs\n\nKickoff: Saturday\, January 2\, 2027 at 8:00 PM EST (America/New_Yor
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nStreaming: Peac
+ ock\nStreaming listings are for the US\; eligible subscriptions and geogra
+ phic restrictions apply.\nUS national broadcast.\n\nVenue\nSoFi Stadium\nI
+ nglewood\n\nSchedule source: https://www.nfl.com/games/chiefs-at-chargers-
+ 2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:SoFi Stadium\nInglewood
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17
 END:VEVENT

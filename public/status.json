@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-22T09:13:32Z",
+  "fetched_at": "2026-12-22T20:28:11Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -12,50 +12,10 @@
     "teams": 32
   },
   "tbd": {
-    "time": 20,
-    "date": 20,
-    "broadcast": 20,
+    "time": 16,
+    "date": 16,
+    "broadcast": 16,
     "games": [
-      {
-        "id": "2026-REG-DEN-NE",
-        "away": "DEN",
-        "home": "NE",
-        "week": 17,
-        "season_type": "REG",
-        "time_tbd": true,
-        "date_tbd": true,
-        "broadcast_tbd": true
-      },
-      {
-        "id": "2026-REG-KC-LAC",
-        "away": "KC",
-        "home": "LAC",
-        "week": 17,
-        "season_type": "REG",
-        "time_tbd": true,
-        "date_tbd": true,
-        "broadcast_tbd": true
-      },
-      {
-        "id": "2026-REG-LAR-TB",
-        "away": "LAR",
-        "home": "TB",
-        "week": 17,
-        "season_type": "REG",
-        "time_tbd": true,
-        "date_tbd": true,
-        "broadcast_tbd": true
-      },
-      {
-        "id": "2026-REG-WAS-JAX",
-        "away": "WAS",
-        "home": "JAX",
-        "week": 17,
-        "season_type": "REG",
-        "time_tbd": true,
-        "date_tbd": true,
-        "broadcast_tbd": true
-      },
       {
         "id": "2026-REG-ATL-CAR",
         "away": "ATL",
@@ -476,7 +436,7 @@
       "count": 17
     }
   ],
-  "primetime_count": 56,
-  "change_count": 3,
+  "primetime_count": 57,
+  "change_count": 6,
   "refresh_hours": 6
 }

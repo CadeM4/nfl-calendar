@@ -1285,28 +1285,46 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/ravens-at-bengals-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philadelphia Eagles @ San Francisco 49ers
-DTSTART:20270104T012000Z
-DTEND:20270104T043500Z
-DTSTAMP:20260927T005047Z
-UID:e12c913f92fee1a63ba2c28496b2c71c@nfl-calendar.local
-SEQUENCE:0
+SUMMARY:Kansas City Chiefs @ Los Angeles Chargers
+DTSTART:20270103T010000Z
+DTEND:20270103T041500Z
+DTSTAMP:20261222T202811Z
+UID:303d136ca3481969340b5a683ae76a5d@nfl-calendar.local
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
-DESCRIPTION:NFL 2026 · Week 17\n\nPhiladelphia Eagles @ San Francisco 49e
- rs\n\nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Univers
- o\nStreaming: NFL+\, Peacock\nNFL+: local and primetime live game streams 
- require a phone or tablet\; market and device restrictions apply.\nStreami
- ng listings are for the US\; eligible subscriptions and geographic restric
- tions apply.\nUS national broadcast.\n\nVenue\nLevi's® Stadium\nSanta Cla
- ra\n\nSchedule source: https://www.nfl.com/games/eagles-at-49ers-2026-reg-
- 17
-LAST-MODIFIED:20260927T005047Z
-LOCATION:Levi's® Stadium\nSanta Clara
+DESCRIPTION:NFL 2026 · Week 17\n\nKansas City Chiefs @ Los Angeles Charge
+ rs\n\nKickoff: Saturday\, January 2\, 2027 at 8:00 PM EST (America/New_Yor
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nStreaming: Peac
+ ock\nStreaming listings are for the US\; eligible subscriptions and geogra
+ phic restrictions apply.\nUS national broadcast.\n\nVenue\nSoFi Stadium\nI
+ nglewood\n\nSchedule source: https://www.nfl.com/games/chiefs-at-chargers-
+ 2026-reg-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.nfl.com/games/eagles-at-49ers-2026-reg-17
+URL:https://www.nfl.com/games/chiefs-at-chargers-2026-reg-17
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Denver Broncos @ New England Patriots
+DTSTART:20270104T012000Z
+DTEND:20270104T043500Z
+DTSTAMP:20261222T202811Z
+UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
+SEQUENCE:1
+CATEGORIES:NFL,Football,Week 17
+CREATED:20260927T005047Z
+DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
+ \nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)\nEs
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nU
+ S national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule s
+ ource: https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
+LOCATION:Gillette Stadium\nFoxborough
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Houston Texans @ Green Bay Packers

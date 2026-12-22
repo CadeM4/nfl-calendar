@@ -391,23 +391,25 @@ URL:https://www.nfl.com/games/texans-at-eagles-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Philadelphia Eagles @ San Francisco 49ers
-DTSTART:20270104T012000Z
-DTEND:20270104T043500Z
-DTSTAMP:20260927T005047Z
+DTSTART:20270103T212500Z
+DTEND:20270104T004000Z
+DTSTAMP:20261222T202811Z
 UID:e12c913f92fee1a63ba2c28496b2c71c@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nPhiladelphia Eagles @ San Francisco 49e
- rs\n\nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)
- \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Univers
- o\nStreaming: NFL+\, Peacock\nNFL+: local and primetime live game streams 
- require a phone or tablet\; market and device restrictions apply.\nStreami
- ng listings are for the US\; eligible subscriptions and geographic restric
- tions apply.\nUS national broadcast.\n\nVenue\nLevi's® Stadium\nSanta Cla
- ra\n\nSchedule source: https://www.nfl.com/games/eagles-at-49ers-2026-reg-
- 17
-LAST-MODIFIED:20260927T005047Z
+ rs\n\nKickoff: Sunday\, January 3\, 2027 at 4:25 PM EST (America/New_York)
+ \nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreamin
+ g: FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions app
+ ly.\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; 
+ local and national blackouts apply.\nNFL+: local and primetime live game s
+ treams require a phone or tablet\; market and device restrictions apply.\n
+ Regional broadcast\; local market coverage varies.\nStreaming listings are
+  for the US\; eligible subscriptions and geographic restrictions apply.\n
+ \nVenue\nLevi's® Stadium\nSanta Clara\n\nSchedule source: https://www.nfl
+ .com/games/eagles-at-49ers-2026-reg-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:Levi's® Stadium\nSanta Clara
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -389,23 +389,23 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/jaguars-at-cowboys-2026-reg-16
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Date & time TBD] Washington Commanders @ Jacksonville Jaguars
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20260927T005047Z
+SUMMARY:Washington Commanders @ Jacksonville Jaguars
+DTSTART:20270102T213000Z
+DTEND:20270103T004500Z
+DTSTAMP:20261222T202811Z
 UID:25980ee227c89701d43f3e306280861d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nWashington Commanders @ Jacksonville Ja
- guars\n\nDate and kickoff: TBD.\nWeek placeholder: Thursday\, December 31
- \, 2026. This is not a confirmed game date.\nThe event will move to its co
- nfirmed date and kickoff when announced.\n\nWatch\nBroadcast information: 
- TBD.\n\nVenue\nEverBank Stadium\nJacksonville\n\nSchedule source: https://
- www.nfl.com/games/commanders-at-jaguars-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ guars\n\nKickoff: Saturday\, January 2\, 2027 at 4:30 PM EST (America/New_
+ York)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Un
+ iverso\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJacksonville\n
+ \nSchedule source: https://www.nfl.com/games/commanders-at-jaguars-2026-re
+ g-17
+LAST-MODIFIED:20261222T202811Z
 LOCATION:EverBank Stadium\nJacksonville
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/commanders-at-jaguars-2026-reg-17
 END:VEVENT

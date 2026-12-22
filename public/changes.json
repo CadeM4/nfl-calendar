@@ -1,32 +1,151 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-NE-KC",
-    "away": "NE",
-    "home": "KC",
-    "week": 15,
+    "id": "2026-REG-WAS-JAX",
+    "away": "WAS",
+    "home": "JAX",
+    "week": 17,
     "fields": {
-      "status": {
-        "before": "scheduled",
-        "after": "final"
+      "start_time": {
+        "before": null,
+        "after": "2027-01-02T21:30:00Z"
+      },
+      "date": {
+        "before": null,
+        "after": "2027-01-02"
+      },
+      "date_tbd": {
+        "before": true,
+        "after": false
+      },
+      "time_tbd": {
+        "before": true,
+        "after": false
+      },
+      "broadcast": {
+        "before": {
+          "tv": [],
+          "streaming": [],
+          "notes": []
+        },
+        "after": {
+          "tv": [
+            "NBC",
+            "Universo"
+          ],
+          "streaming": [],
+          "notes": [
+            "US national broadcast."
+          ]
+        }
       }
     }
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-LV-ARI",
-    "away": "LV",
-    "home": "ARI",
+    "id": "2026-REG-KC-LAC",
+    "away": "KC",
+    "home": "LAC",
+    "week": 17,
+    "fields": {
+      "start_time": {
+        "before": null,
+        "after": "2027-01-03T01:00:00Z"
+      },
+      "date": {
+        "before": null,
+        "after": "2027-01-02"
+      },
+      "date_tbd": {
+        "before": true,
+        "after": false
+      },
+      "time_tbd": {
+        "before": true,
+        "after": false
+      },
+      "broadcast": {
+        "before": {
+          "tv": [],
+          "streaming": [],
+          "notes": []
+        },
+        "after": {
+          "tv": [],
+          "streaming": [
+            "Peacock"
+          ],
+          "notes": [
+            "US national broadcast.",
+            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-LAR-TB",
+    "away": "LAR",
+    "home": "TB",
+    "week": 17,
+    "fields": {
+      "start_time": {
+        "before": null,
+        "after": "2027-01-03T18:00:00Z"
+      },
+      "date": {
+        "before": null,
+        "after": "2027-01-03"
+      },
+      "date_tbd": {
+        "before": true,
+        "after": false
+      },
+      "time_tbd": {
+        "before": true,
+        "after": false
+      },
+      "broadcast": {
+        "before": {
+          "tv": [],
+          "streaming": [],
+          "notes": []
+        },
+        "after": {
+          "tv": [
+            "FOX"
+          ],
+          "streaming": [],
+          "notes": [
+            "Regional broadcast; local market coverage varies."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-SEA-CAR",
+    "away": "SEA",
+    "home": "CAR",
     "week": 17,
     "fields": {
       "broadcast": {
         "before": {
           "tv": [
-            "CBS"
+            "FOX"
           ],
-          "streaming": [],
+          "streaming": [
+            "FOX One",
+            "NFL+"
+          ],
           "notes": [
-            "Regional broadcast; local market coverage varies."
+            "Regional broadcast; local market coverage varies.",
+            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+            "FOX One: local FOX coverage and market restrictions apply.",
+            "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
+            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
           ]
         },
         "after": {
@@ -50,19 +169,29 @@
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-DET-CHI",
-    "away": "DET",
-    "home": "CHI",
+    "id": "2026-REG-PHI-SF",
+    "away": "PHI",
+    "home": "SF",
     "week": 17,
     "fields": {
+      "start_time": {
+        "before": "2027-01-04T01:20:00Z",
+        "after": "2027-01-03T21:25:00Z"
+      },
       "broadcast": {
         "before": {
           "tv": [
-            "FOX"
+            "NBC",
+            "Universo"
           ],
-          "streaming": [],
+          "streaming": [
+            "NFL+",
+            "Peacock"
+          ],
           "notes": [
-            "Regional broadcast; local market coverage varies."
+            "US national broadcast.",
+            "NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply.",
+            "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
           ]
         },
         "after": {
@@ -79,6 +208,48 @@
             "FOX One: local FOX coverage and market restrictions apply.",
             "NFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing; local and national blackouts apply.",
             "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-DEN-NE",
+    "away": "DEN",
+    "home": "NE",
+    "week": 17,
+    "fields": {
+      "start_time": {
+        "before": null,
+        "after": "2027-01-04T01:20:00Z"
+      },
+      "date": {
+        "before": null,
+        "after": "2027-01-03"
+      },
+      "date_tbd": {
+        "before": true,
+        "after": false
+      },
+      "time_tbd": {
+        "before": true,
+        "after": false
+      },
+      "broadcast": {
+        "before": {
+          "tv": [],
+          "streaming": [],
+          "notes": []
+        },
+        "after": {
+          "tv": [
+            "NBC",
+            "Universo"
+          ],
+          "streaming": [],
+          "notes": [
+            "US national broadcast."
           ]
         }
       }

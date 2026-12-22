@@ -1482,10 +1482,10 @@
     "fingerprint": "a29c1abb9152a318b6cfb9e4f5ab1d347e777ad4c4d8bf4b84b79b84705d9096"
   },
   "2026-REG-SEA-CAR": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-21T09:14:11Z",
-    "fingerprint": "bb687e2dcdb1da2a1a40708259e83e1d5cbb8d6f98176d3c1fff94de456c8ec1"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "1b575b2811c322bea8246bbf5d658429d7aeb97a6b85449c876199f3791d0bc2"
   },
   "2026-REG-LV-ARI": {
     "sequence": 1,
@@ -1500,10 +1500,10 @@
     "fingerprint": "ca8320b2b4852bd709956fbd2c849de2e8342d2a2dced735736b34cbefa9f6d5"
   },
   "2026-REG-PHI-SF": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "747f5a7b195e94c5b0da6d7c55db054b688f7969616ca3f1e4005bbc05b39615"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "5e441d566a5d8626975d10b3c2401fb136c3c126e82e777281443a47a2135438"
   },
   "2026-REG-HOU-GB": {
     "sequence": 0,
@@ -1512,28 +1512,28 @@
     "fingerprint": "ea10cc6b4ab6a76e11bd4ca5117f51c8c853a6ff0091538a836e05eed1f2d0fd"
   },
   "2026-REG-DEN-NE": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "7f30828a2d6dc5381e4b961a5595a2e948472c30a21b7b4374f6dcc9df9e30f1"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "8b9f91d7ecbdfbab17bf87a19d349be734a00f5e603179051e7f7a80d81163ae"
   },
   "2026-REG-KC-LAC": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "cbed0e6bb468e8338ea2dedf98e3a6744358c65244876e2885d879bfc22ab279"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "281a25d34aadfc47dbd225ef8f15e1cb5cd7f4d664d82e3fef6048505aabe3a0"
   },
   "2026-REG-LAR-TB": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "d2855f62f4a68f6f99ec4db126086497687b9f3f1f07f2a2af3577b303428eed"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "12f0e1e3dcca8ce475e40287021b10785854ecd940a81e50e802e2876645fd44"
   },
   "2026-REG-WAS-JAX": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "fa2a7d912c47385008735676583679685e087f480d39016c047fc2c2718ce9b9"
+    "modified": "2026-12-22T20:28:11Z",
+    "fingerprint": "8510fb840f9c9f29f89abfa3198a4a04e93533d13f5ab10306d7e99136f2203a"
   },
   "2026-REG-ATL-CAR": {
     "sequence": 0,
