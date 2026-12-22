@@ -390,17 +390,23 @@ BEGIN:VEVENT
 SUMMARY:Detroit Lions @ Chicago Bears
 DTSTART:20270103T212500Z
 DTEND:20270104T004000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261222T091332Z
 UID:94b517b2de4e205320a6f0d0980f9b3c@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nDetroit Lions @ Chicago Bears\n\nKickof
  f: Sunday\, January 3\, 2027 at 4:25 PM EST (America/New_York)\nEstimated 
- game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional broadcast\;
-  local market coverage varies.\n\nVenue\nSoldier Field\nChicago\n\nSchedul
- e source: https://www.nfl.com/games/lions-at-bears-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: FOX One\,
+  NFL+\nFOX One: local FOX coverage and market restrictions apply.\nNFL Sun
+ day Ticket: eligible out-of-market Sunday afternoon viewing\; local and na
+ tional blackouts apply.\nNFL+: local and primetime live game streams requi
+ re a phone or tablet\; market and device restrictions apply.\nRegional bro
+ adcast\; local market coverage varies.\nStreaming listings are for the US
+ \; eligible subscriptions and geographic restrictions apply.\n\nVenue\nSol
+ dier Field\nChicago\n\nSchedule source: https://www.nfl.com/games/lions-at
+ -bears-2026-reg-17
+LAST-MODIFIED:20261222T091332Z
 LOCATION:Soldier Field\nChicago
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

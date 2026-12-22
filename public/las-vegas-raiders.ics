@@ -402,18 +402,23 @@ BEGIN:VEVENT
 SUMMARY:Las Vegas Raiders @ Arizona Cardinals
 DTSTART:20270103T210500Z
 DTEND:20270104T002000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261222T091332Z
 UID:51f85bb66bb6de035a8e8962f114b8d7@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nLas Vegas Raiders @ Arizona Cardinals\n
  \nKickoff: Sunday\, January 3\, 2027 at 4:05 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional bro
- adcast\; local market coverage varies.\n\nVenue\nState Farm Stadium\nGlend
- ale\n\nSchedule source: https://www.nfl.com/games/raiders-at-cardinals-202
- 6-reg-17
-LAST-MODIFIED:20260927T005047Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: N
+ FL+\, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afterno
+ on viewing\; local and national blackouts apply.\nNFL+: local and primetim
+ e live game streams require a phone or tablet\; market and device restrict
+ ions apply.\nParamount+: this game must be carried by your local CBS stati
+ on.\nRegional broadcast\; local market coverage varies.\nStreaming listing
+ s are for the US\; eligible subscriptions and geographic restrictions appl
+ y.\n\nVenue\nState Farm Stadium\nGlendale\n\nSchedule source: https://www.
+ nfl.com/games/raiders-at-cardinals-2026-reg-17
+LAST-MODIFIED:20261222T091332Z
 LOCATION:State Farm Stadium\nGlendale
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

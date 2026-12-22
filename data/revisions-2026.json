@@ -1338,10 +1338,10 @@
     "fingerprint": "3a48a941ed8d92e8eedfbc56e98c1b8376bdab3510418a31d3bd29112e7678dc"
   },
   "2026-REG-NE-KC": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-18T19:04:11Z",
-    "fingerprint": "e7152e53086052b872d3ac085f68d8177090652e3ba938d0595d225d298c0d00"
+    "modified": "2026-12-22T09:13:32Z",
+    "fingerprint": "475f91a245fccd108b22ec03fa8bf754f51e3b2c611f20dfddfb9e9f659c53e4"
   },
   "2026-REG-HOU-PHI": {
     "sequence": 0,
@@ -1488,16 +1488,16 @@
     "fingerprint": "bb687e2dcdb1da2a1a40708259e83e1d5cbb8d6f98176d3c1fff94de456c8ec1"
   },
   "2026-REG-LV-ARI": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "08a739c2010a954b68da68b6d59aa430b5f683cfe616c3446350f149c48d8eb3"
+    "modified": "2026-12-22T09:13:32Z",
+    "fingerprint": "fdc149990ba42e35cd877b641b8fcf96214a3b7fc43ec86715df601fb7b87aa1"
   },
   "2026-REG-DET-CHI": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "8d6abf8e5e2498d918cfb81627b543c88a4c6f8f34951b642ff04a7833b53dd4"
+    "modified": "2026-12-22T09:13:32Z",
+    "fingerprint": "ca8320b2b4852bd709956fbd2c849de2e8342d2a2dced735736b34cbefa9f6d5"
   },
   "2026-REG-PHI-SF": {
     "sequence": 0,
