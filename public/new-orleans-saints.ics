@@ -400,18 +400,23 @@ BEGIN:VEVENT
 SUMMARY:New Orleans Saints @ Atlanta Falcons
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261223T200048Z
 UID:5d2ca54c6902ed3b6479d9f53ada37e2@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nNew Orleans Saints @ Atlanta Falcons\n
  \nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional bro
- adcast\; local market coverage varies.\n\nVenue\nMercedes-Benz Stadium\nAt
- lanta\n\nSchedule source: https://www.nfl.com/games/saints-at-falcons-2026
- -reg-17
-LAST-MODIFIED:20260927T005047Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming: F
+ OX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply.
+ \nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; loc
+ al and national blackouts apply.\nNFL+: local and primetime live game stre
+ ams require a phone or tablet\; market and device restrictions apply.\nReg
+ ional broadcast\; local market coverage varies.\nStreaming listings are fo
+ r the US\; eligible subscriptions and geographic restrictions apply.\n\nVe
+ nue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https://www.nfl.co
+ m/games/saints-at-falcons-2026-reg-17
+LAST-MODIFIED:20261223T200048Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

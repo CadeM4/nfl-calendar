@@ -396,18 +396,23 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Rams @ Tampa Bay Buccaneers
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T200048Z
 UID:2ccf1753a24fa8db56738b6e16e0a4d4@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nLos Angeles Rams @ Tampa Bay Buccaneers
  \n\nKickoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nRaymond James Stadium\n
- Tampa\n\nSchedule source: https://www.nfl.com/games/rams-at-buccaneers-202
- 6-reg-17
-LAST-MODIFIED:20261222T202811Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nRaymond James Stadium\nTampa\n\nSchedule source: https://www.nfl.com
+ /games/rams-at-buccaneers-2026-reg-17
+LAST-MODIFIED:20261223T200048Z
 LOCATION:Raymond James Stadium\nTampa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
