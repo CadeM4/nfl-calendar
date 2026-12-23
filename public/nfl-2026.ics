@@ -6127,18 +6127,21 @@ BEGIN:VEVENT
 SUMMARY:Washington Commanders @ Jacksonville Jaguars
 DTSTART:20270102T213000Z
 DTEND:20270103T004500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T085521Z
 UID:25980ee227c89701d43f3e306280861d@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nWashington Commanders @ Jacksonville Ja
  guars\n\nKickoff: Saturday\, January 2\, 2027 at 4:30 PM EST (America/New_
  York)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Un
- iverso\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJacksonville\n
- \nSchedule source: https://www.nfl.com/games/commanders-at-jaguars-2026-re
- g-17
-LAST-MODIFIED:20261222T202811Z
+ iverso\nStreaming: NFL+\, Peacock\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nSt
+ reaming listings are for the US\; eligible subscriptions and geographic re
+ strictions apply.\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJack
+ sonville\n\nSchedule source: https://www.nfl.com/games/commanders-at-jagua
+ rs-2026-reg-17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:EverBank Stadium\nJacksonville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6148,19 +6151,20 @@ BEGIN:VEVENT
 SUMMARY:Kansas City Chiefs @ Los Angeles Chargers
 DTSTART:20270103T010000Z
 DTEND:20270103T041500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T085521Z
 UID:303d136ca3481969340b5a683ae76a5d@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nKansas City Chiefs @ Los Angeles Charge
  rs\n\nKickoff: Saturday\, January 2\, 2027 at 8:00 PM EST (America/New_Yor
- k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nStreaming: Peac
- ock\nStreaming listings are for the US\; eligible subscriptions and geogra
- phic restrictions apply.\nUS national broadcast.\n\nVenue\nSoFi Stadium\nI
- nglewood\n\nSchedule source: https://www.nfl.com/games/chiefs-at-chargers-
- 2026-reg-17
-LAST-MODIFIED:20261222T202811Z
+ k)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nStreaming: NFL+
+ \, Peacock\nNFL+: local and primetime live game streams require a phone or
+  tablet\; market and device restrictions apply.\nStreaming listings are fo
+ r the US\; eligible subscriptions and geographic restrictions apply.\nUS n
+ ational broadcast.\n\nVenue\nSoFi Stadium\nInglewood\n\nSchedule source: h
+ ttps://www.nfl.com/games/chiefs-at-chargers-2026-reg-17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:SoFi Stadium\nInglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6243,18 +6247,23 @@ BEGIN:VEVENT
 SUMMARY:Minnesota Vikings @ New York Jets
 DTSTART:20270103T180000Z
 DTEND:20270103T211500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261223T085521Z
 UID:bf2cd0d0da71929f738beacc303ca48d@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nMinnesota Vikings @ New York Jets\n\nKi
  ckoff: Sunday\, January 3\, 2027 at 1:00 PM EST (America/New_York)\nEstima
- ted game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nRegional broadca
- st\; local market coverage varies.\n\nVenue\nMetLife Stadium\nEast Rutherf
- ord\n\nSchedule source: https://www.nfl.com/games/vikings-at-jets-2026-reg
- -17
-LAST-MODIFIED:20260927T005047Z
+ ted game duration: 3 hours 15 minutes.\n\nWatch\nTV: CBS\nStreaming: NFL+
+ \, Paramount+\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon 
+ viewing\; local and national blackouts apply.\nNFL+: local and primetime l
+ ive game streams require a phone or tablet\; market and device restriction
+ s apply.\nParamount+: this game must be carried by your local CBS station.
+ \nRegional broadcast\; local market coverage varies.\nStreaming listings a
+ re for the US\; eligible subscriptions and geographic restrictions apply.
+ \n\nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https://ww
+ w.nfl.com/games/vikings-at-jets-2026-reg-17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6441,17 +6450,21 @@ BEGIN:VEVENT
 SUMMARY:Denver Broncos @ New England Patriots
 DTSTART:20270104T012000Z
 DTEND:20270104T043500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T085521Z
 UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
  \nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nU
- S national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule s
- ource: https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
-LAST-MODIFIED:20261222T202811Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nS
+ treaming: NFL+\, Peacock\nNFL+: local and primetime live game streams requ
+ ire a phone or tablet\; market and device restrictions apply.\nStreaming l
+ istings are for the US\; eligible subscriptions and geographic restriction
+ s apply.\nUS national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n
+ \nSchedule source: https://www.nfl.com/games/broncos-at-patriots-2026-reg-
+ 17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:Gillette Stadium\nFoxborough
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

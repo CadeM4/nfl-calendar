@@ -391,18 +391,21 @@ BEGIN:VEVENT
 SUMMARY:Washington Commanders @ Jacksonville Jaguars
 DTSTART:20270102T213000Z
 DTEND:20270103T004500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T085521Z
 UID:25980ee227c89701d43f3e306280861d@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nWashington Commanders @ Jacksonville Ja
  guars\n\nKickoff: Saturday\, January 2\, 2027 at 4:30 PM EST (America/New_
  York)\nEstimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Un
- iverso\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJacksonville\n
- \nSchedule source: https://www.nfl.com/games/commanders-at-jaguars-2026-re
- g-17
-LAST-MODIFIED:20261222T202811Z
+ iverso\nStreaming: NFL+\, Peacock\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nSt
+ reaming listings are for the US\; eligible subscriptions and geographic re
+ strictions apply.\nUS national broadcast.\n\nVenue\nEverBank Stadium\nJack
+ sonville\n\nSchedule source: https://www.nfl.com/games/commanders-at-jagua
+ rs-2026-reg-17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:EverBank Stadium\nJacksonville
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

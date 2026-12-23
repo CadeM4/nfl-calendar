@@ -390,17 +390,21 @@ BEGIN:VEVENT
 SUMMARY:Denver Broncos @ New England Patriots
 DTSTART:20270104T012000Z
 DTEND:20270104T043500Z
-DTSTAMP:20261222T202811Z
+DTSTAMP:20261223T085521Z
 UID:05c20917a71925077b9bff6b4754a60c@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nDenver Broncos @ New England Patriots\n
  \nKickoff: Sunday\, January 3\, 2027 at 8:20 PM EST (America/New_York)\nEs
- timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nU
- S national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n\nSchedule s
- ource: https://www.nfl.com/games/broncos-at-patriots-2026-reg-17
-LAST-MODIFIED:20261222T202811Z
+ timated game duration: 3 hours 15 minutes.\n\nWatch\nTV: NBC\, Universo\nS
+ treaming: NFL+\, Peacock\nNFL+: local and primetime live game streams requ
+ ire a phone or tablet\; market and device restrictions apply.\nStreaming l
+ istings are for the US\; eligible subscriptions and geographic restriction
+ s apply.\nUS national broadcast.\n\nVenue\nGillette Stadium\nFoxborough\n
+ \nSchedule source: https://www.nfl.com/games/broncos-at-patriots-2026-reg-
+ 17
+LAST-MODIFIED:20261223T085521Z
 LOCATION:Gillette Stadium\nFoxborough
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
