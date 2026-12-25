@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-25T00:24:08Z
+Verified: 2026-12-25T09:13:29Z
 
-No event changes since the previous successful refresh.
+## UPDATED: HOU @ PHI — Week 16
+
+- Status: scheduled → final
+

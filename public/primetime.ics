@@ -1145,9 +1145,9 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Philadelphia Eagles
 DTSTART:20261225T011500Z
 DTEND:20261225T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261225T091329Z
 UID:ca0f6f82bdf8c282dd67805bce571799@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nHouston Texans @ Philadelphia Eagles\n
@@ -1158,7 +1158,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nHouston Texans @ Philadelphia Eagles\n
  for the US\; eligible subscriptions and geographic restrictions apply.\nUS
   national broadcast.\n\nVenue\nLincoln Financial Field\nPhiladelphia\n\nSc
  hedule source: https://www.nfl.com/games/texans-at-eagles-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261225T091329Z
 LOCATION:Lincoln Financial Field\nPhiladelphia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

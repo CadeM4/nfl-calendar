@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-HOU-PHI",
+    "away": "HOU",
+    "home": "PHI",
+    "week": 16,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "final"
+      }
+    }
+  }
+]
