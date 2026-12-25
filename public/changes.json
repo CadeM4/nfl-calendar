@@ -1,14 +1,14 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-HOU-PHI",
-    "away": "HOU",
-    "home": "PHI",
+    "id": "2026-REG-GB-CHI",
+    "away": "GB",
+    "home": "CHI",
     "week": 16,
     "fields": {
       "status": {
         "before": "scheduled",
-        "after": "final"
+        "after": "live"
       }
     }
   }

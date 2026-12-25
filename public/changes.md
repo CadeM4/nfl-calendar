@@ -1,8 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-25T09:13:29Z
+Verified: 2026-12-25T19:57:24Z
 
-## UPDATED: HOU @ PHI — Week 16
+## UPDATED: GB @ CHI — Week 16
 
-- Status: scheduled → final
+- Status: scheduled → live
 
