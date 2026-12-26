@@ -1350,16 +1350,16 @@
     "fingerprint": "8ae50ea8818318a73b6beeb58a651aa4cbdfb89e8ad00d07d64504dd9f2037ed"
   },
   "2026-REG-GB-CHI": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-25T19:57:24Z",
-    "fingerprint": "f38bef307921818ee2e54867aafba3d9018dd4f845957166e545bdc77565e0d4"
+    "modified": "2026-12-26T00:18:15Z",
+    "fingerprint": "230fcfbed1b5eb911317e231d797df88c8d612df30f337c4b4cacf195a693366"
   },
   "2026-REG-BUF-DEN": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "ee89fe3df05a983600787cd5ec0d023200f941e1d6e126c540cc9a852955a841"
+    "modified": "2026-12-26T00:18:15Z",
+    "fingerprint": "bcf2786519db7b0943c6754d3162b142216c79ddfd44bde4e3f0cc8e91cd5e08"
   },
   "2026-REG-LAR-SEA": {
     "sequence": 0,

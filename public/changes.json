@@ -7,6 +7,19 @@
     "week": 16,
     "fields": {
       "status": {
+        "before": "live",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-BUF-DEN",
+    "away": "BUF",
+    "home": "DEN",
+    "week": 16,
+    "fields": {
+      "status": {
         "before": "scheduled",
         "after": "live"
       }

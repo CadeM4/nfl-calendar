@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-25T19:57:24Z",
+  "fetched_at": "2026-12-26T00:18:15Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10088,7 +10088,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/packers-at-bears-2026-reg-16",
       "source_ids": {
         "nfl": "ac7f71a4-4feb-11f1-abca-2c54536568a9",
@@ -10129,7 +10129,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "live",
       "source_url": "https://www.nfl.com/games/bills-at-broncos-2026-reg-16",
       "source_ids": {
         "nfl": "ac7f74ca-4feb-11f1-abca-2c54536568a9",
