@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-26T18:57:55Z
+Verified: 2026-12-26T23:48:03Z
 
-No event changes since the previous successful refresh.
+## UPDATED: CIN @ IND — Week 16
+
+- Status: scheduled → live
+

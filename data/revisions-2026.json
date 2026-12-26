@@ -1422,10 +1422,10 @@
     "fingerprint": "933739030258d13bc0139ede5ece92c77e1ef5c2e0ab6cf2c977c7a005e15547"
   },
   "2026-REG-CIN-IND": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-16T03:48:26Z",
-    "fingerprint": "8b498aa7f53be4e97e21190e1821e34e832d38b1799e057ff1794bdbfc251f4f"
+    "modified": "2026-12-26T23:48:03Z",
+    "fingerprint": "9b175cdc62fdbc0c3cc9503a063384f6713d73898465de09e79bb40ddb097bf6"
   },
   "2026-REG-TB-ATL": {
     "sequence": 2,
