@@ -367,9 +367,9 @@ BEGIN:VEVENT
 SUMMARY:Buffalo Bills @ Denver Broncos
 DTSTART:20261225T213000Z
 DTEND:20261226T004500Z
-DTSTAMP:20261226T001815Z
+DTSTAMP:20261226T084927Z
 UID:275f595977abf6c88b309479b632a6fc@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nBuffalo Bills @ Denver Broncos\n\nKicko
@@ -380,7 +380,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nBuffalo Bills @ Denver Broncos\n\nKicko
   eligible subscriptions and geographic restrictions apply.\nUS national br
  oadcast.\n\nVenue\nEmpower Field at Mile High\nDenver\n\nSchedule source: 
  https://www.nfl.com/games/bills-at-broncos-2026-reg-16
-LAST-MODIFIED:20261226T001815Z
+LAST-MODIFIED:20261226T084927Z
 LOCATION:Empower Field at Mile High\nDenver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

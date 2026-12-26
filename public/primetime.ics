@@ -1168,9 +1168,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Rams @ Seattle Seahawks
 DTSTART:20261226T011500Z
 DTEND:20261226T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261226T084927Z
 UID:25ed6e2c91b4b240cca8b02767d4ac44@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Rams @ Seattle Seahawks\n\n
@@ -1184,7 +1184,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Rams @ Seattle Seahawks\n\n
  geographic restrictions apply.\nUS national broadcast.\n\nVenue\nLumen Fie
  ld\nSeattle\n\nSchedule source: https://www.nfl.com/games/rams-at-seahawks
  -2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261226T084927Z
 LOCATION:Lumen Field\nSeattle
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

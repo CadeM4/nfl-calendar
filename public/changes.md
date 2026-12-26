@@ -1,12 +1,12 @@
 # Schedule changes
 
-Verified: 2026-12-26T00:18:15Z
-
-## UPDATED: GB @ CHI — Week 16
-
-- Status: live → final
+Verified: 2026-12-26T08:49:27Z
 
 ## UPDATED: BUF @ DEN — Week 16
 
-- Status: scheduled → live
+- Status: live → final
+
+## UPDATED: LAR @ SEA — Week 16
+
+- Status: scheduled → final
 
