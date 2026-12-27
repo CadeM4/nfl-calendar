@@ -1,12 +1,28 @@
 # Schedule changes
 
-Verified: 2026-12-27T09:01:28Z
+Verified: 2026-12-27T18:58:34Z
 
-## UPDATED: CIN @ IND — Week 16
+## UPDATED: ARI @ NO — Week 16
 
-- Status: live → final
+- Status: scheduled → live
 
-## UPDATED: WAS @ MIN — Week 16
+## UPDATED: CAR @ PIT — Week 16
 
-- Status: scheduled → final
+- Status: scheduled → live
+
+## UPDATED: CLE @ BAL — Week 16
+
+- Status: scheduled → live
+
+## UPDATED: LAC @ MIA — Week 16
+
+- Status: scheduled → live
+
+## UPDATED: NE @ NYJ — Week 16
+
+- Status: scheduled → live
+
+## UPDATED: TB @ ATL — Week 16
+
+- Status: scheduled → live
 

@@ -1,27 +1,79 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-CIN-IND",
-    "away": "CIN",
-    "home": "IND",
+    "id": "2026-REG-ARI-NO",
+    "away": "ARI",
+    "home": "NO",
     "week": 16,
     "fields": {
       "status": {
-        "before": "live",
-        "after": "final"
+        "before": "scheduled",
+        "after": "live"
       }
     }
   },
   {
     "kind": "UPDATED",
-    "id": "2026-REG-WAS-MIN",
-    "away": "WAS",
-    "home": "MIN",
+    "id": "2026-REG-CAR-PIT",
+    "away": "CAR",
+    "home": "PIT",
     "week": 16,
     "fields": {
       "status": {
         "before": "scheduled",
-        "after": "final"
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-CLE-BAL",
+    "away": "CLE",
+    "home": "BAL",
+    "week": 16,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-LAC-MIA",
+    "away": "LAC",
+    "home": "MIA",
+    "week": 16,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-NE-NYJ",
+    "away": "NE",
+    "home": "NYJ",
+    "week": 16,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-TB-ATL",
+    "away": "TB",
+    "home": "ATL",
+    "week": 16,
+    "fields": {
+      "status": {
+        "before": "scheduled",
+        "after": "live"
       }
     }
   }

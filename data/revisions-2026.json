@@ -1368,28 +1368,28 @@
     "fingerprint": "1e245de081642d05bb5a58ee943bb898b1cb14cfd5cccb3b3c53ae93e81945df"
   },
   "2026-REG-ARI-NO": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-17T01:28:23Z",
-    "fingerprint": "37bf674ace4c92c650ca21403354c4f0b39abde32a5c20a24e1de0ad3b95d335"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "9c2750cd1720b6a0fa97774028a386369b6d3c6d711e76762da574c4bdcc7182"
   },
   "2026-REG-CLE-BAL": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-14T05:10:14Z",
-    "fingerprint": "24faa02c97473d1a1f63fe728513e4c6b87c3f686068657b1a2a7b0289cc5e01"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "c37809374adc842cc8dcd3289d471a33a832a413bfe7151e8f2a1778b0c47efd"
   },
   "2026-REG-LAC-MIA": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-14T05:10:14Z",
-    "fingerprint": "d0340de1d326ecbefd36cd55d2b21a60a3efeff13f2fe81d2cce9445f63ad389"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "a59e1e46ef5513a5cb488cceb5d97c2fa7b693db08f9583a420d439711fab7a7"
   },
   "2026-REG-NE-NYJ": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-14T05:10:14Z",
-    "fingerprint": "cff8ef451729312feca58cd18ef514236638f3aeb2bf5fa239ba8182f4cdd2ee"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "f83439dc0b5fd1c27d0148475adf3f14e25ebbbf9f2ce713fb82eaab73c61ce8"
   },
   "2026-REG-TEN-LV": {
     "sequence": 1,
@@ -1416,10 +1416,10 @@
     "fingerprint": "3d18cb43af877f8668059ed758757574c6c15902a2ce0daf680b46a393c16d9d"
   },
   "2026-REG-CAR-PIT": {
-    "sequence": 4,
+    "sequence": 5,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-17T01:28:23Z",
-    "fingerprint": "933739030258d13bc0139ede5ece92c77e1ef5c2e0ab6cf2c977c7a005e15547"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "1ac7eca1b3d2851feb4feadbcf032b5799b707756ec9cedf8e3b636eaff299da"
   },
   "2026-REG-CIN-IND": {
     "sequence": 4,
@@ -1428,10 +1428,10 @@
     "fingerprint": "b5aaea93e3ac21f790c1b98617b22a4add4c3d27498622f8508caba5e8f645e0"
   },
   "2026-REG-TB-ATL": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-16T03:48:26Z",
-    "fingerprint": "4f32ec05ee2080804b86dd631b2f04d23649696c50ff16a5fab4bbe61238e521"
+    "modified": "2026-12-27T18:58:34Z",
+    "fingerprint": "2a5486526af8f0e4491d8a268dd7c4d5572413591cd48bce114aedc7ce954e23"
   },
   "2026-REG-WAS-MIN": {
     "sequence": 3,
