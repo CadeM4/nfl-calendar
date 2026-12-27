@@ -1,8 +1,12 @@
 # Schedule changes
 
-Verified: 2026-12-26T23:48:03Z
+Verified: 2026-12-27T09:01:28Z
 
 ## UPDATED: CIN @ IND — Week 16
 
-- Status: scheduled → live
+- Status: live → final
+
+## UPDATED: WAS @ MIN — Week 16
+
+- Status: scheduled → final
 
