@@ -1,16 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-28T09:58:42Z
+Verified: 2026-12-28T23:52:16Z
 
-## UPDATED: TEN @ LV — Week 16
+## UPDATED: HOU @ GB — Week 17
 
-- Status: live → final
-
-## UPDATED: SF @ KC — Week 16
-
-- Status: live → final
-
-## UPDATED: JAX @ DAL — Week 16
-
-- Status: scheduled → final
+- Broadcast: tv: ABC, ESPN, ESPN Deportes, ESPN2; streaming: ESPN Unlimited, NFL+; notes: US national broadcast., NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply., Streaming listings are for the US; eligible subscriptions and geographic restrictions apply. → tv: ESPN, ESPN Deportes, ESPN2; streaming: ESPN Unlimited, NFL+; notes: US national broadcast., NFL+: local and primetime live game streams require a phone or tablet; market and device restrictions apply., Streaming listings are for the US; eligible subscriptions and geographic restrictions apply.
 

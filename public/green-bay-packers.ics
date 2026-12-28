@@ -386,21 +386,21 @@ BEGIN:VEVENT
 SUMMARY:Houston Texans @ Green Bay Packers
 DTSTART:20270105T011500Z
 DTEND:20270105T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261228T235216Z
 UID:059c2193ebc39323148774fbddf7224b@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nHouston Texans @ Green Bay Packers\n\nK
  ickoff: Monday\, January 4\, 2027 at 8:15 PM EST (America/New_York)\nEstim
- ated game duration: 3 hours 15 minutes.\n\nWatch\nTV: ABC\, ESPN\, ESPN De
- portes\, ESPN2\nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and primetim
- e live game streams require a phone or tablet\; market and device restrict
- ions apply.\nStreaming listings are for the US\; eligible subscriptions an
- d geographic restrictions apply.\nUS national broadcast.\n\nVenue\nLambeau
-  Field\nGreen Bay\n\nSchedule source: https://www.nfl.com/games/texans-at-
- packers-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+ ated game duration: 3 hours 15 minutes.\n\nWatch\nTV: ESPN\, ESPN Deportes
+ \, ESPN2\nStreaming: ESPN Unlimited\, NFL+\nNFL+: local and primetime live
+  game streams require a phone or tablet\; market and device restrictions a
+ pply.\nStreaming listings are for the US\; eligible subscriptions and geog
+ raphic restrictions apply.\nUS national broadcast.\n\nVenue\nLambeau Field
+ \nGreen Bay\n\nSchedule source: https://www.nfl.com/games/texans-at-packer
+ s-2026-reg-17
+LAST-MODIFIED:20261228T235216Z
 LOCATION:Lambeau Field\nGreen Bay
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
