@@ -370,9 +370,9 @@ BEGIN:VEVENT
 SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
@@ -386,7 +386,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https:
  //www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-27T18:58:34Z",
+  "fetched_at": "2026-12-28T00:03:35Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10306,7 +10306,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/cardinals-at-saints-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e3e14-4feb-11f1-abca-2c54536568a9",
@@ -10351,7 +10351,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/panthers-at-steelers-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e330f-4feb-11f1-abca-2c54536568a9",
@@ -10396,7 +10396,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/browns-at-ravens-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e36ff-4feb-11f1-abca-2c54536568a9",
@@ -10441,7 +10441,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e3acb-4feb-11f1-abca-2c54536568a9",
@@ -10486,7 +10486,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/patriots-at-jets-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e4134-4feb-11f1-abca-2c54536568a9",
@@ -10531,7 +10531,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/buccaneers-at-falcons-2026-reg-16",
       "source_ids": {
         "nfl": "ac7f7b15-4feb-11f1-abca-2c54536568a9",
@@ -10576,7 +10576,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "live",
       "source_url": "https://www.nfl.com/games/titans-at-raiders-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e442c-4feb-11f1-abca-2c54536568a9",
@@ -10621,7 +10621,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "live",
       "source_url": "https://www.nfl.com/games/49ers-at-chiefs-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e473f-4feb-11f1-abca-2c54536568a9",

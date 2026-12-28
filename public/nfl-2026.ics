@@ -5849,9 +5849,9 @@ BEGIN:VEVENT
 SUMMARY:Arizona Cardinals @ New Orleans Saints
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:f367f533f2c6ffdb98f717b71dcda3ea@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nArizona Cardinals @ New Orleans Saints
@@ -5865,7 +5865,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nArizona Cardinals @ New Orleans Saints
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nCaesars Superdome\nNew Orleans\n\nSchedule source: https://www.nf
  l.com/games/cardinals-at-saints-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Caesars Superdome\nNew Orleans
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5875,9 +5875,9 @@ BEGIN:VEVENT
 SUMMARY:Carolina Panthers @ Pittsburgh Steelers
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:110a78a3ff98473588e6672f9567fbe2@nfl-calendar.local
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCarolina Panthers @ Pittsburgh Steelers
@@ -5891,7 +5891,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nCarolina Panthers @ Pittsburgh Steelers
   for the US\; eligible subscriptions and geographic restrictions apply.\n
  \nVenue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://www.nfl.
  com/games/panthers-at-steelers-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5901,9 +5901,9 @@ BEGIN:VEVENT
 SUMMARY:Cleveland Browns @ Baltimore Ravens
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:956cc47e23da5e22707469b4bbeba373@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCleveland Browns @ Baltimore Ravens\n\n
@@ -5917,7 +5917,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nCleveland Browns @ Baltimore Ravens\n\n
  s are for the US\; eligible subscriptions and geographic restrictions appl
  y.\n\nVenue\nM&T Bank Stadium\nBaltimore\n\nSchedule source: https://www.n
  fl.com/games/browns-at-ravens-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:M&T Bank Stadium\nBaltimore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5927,9 +5927,9 @@ BEGIN:VEVENT
 SUMMARY:Los Angeles Chargers @ Miami Dolphins
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:bf4ab9371fe441565524ac7caef9c177@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Chargers @ Miami Dolphins\n
@@ -5943,7 +5943,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nLos Angeles Chargers @ Miami Dolphins\n
  or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
  enue\nHard Rock Stadium\nOpa Locka\n\nSchedule source: https://www.nfl.com
  /games/chargers-at-dolphins-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Hard Rock Stadium\nOpa Locka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5953,9 +5953,9 @@ BEGIN:VEVENT
 SUMMARY:New England Patriots @ New York Jets
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:83c6243855c5f5208d3d43134030a6c4@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nNew England Patriots @ New York Jets\n
@@ -5969,7 +5969,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nNew England Patriots @ New York Jets\n
  ngs are for the US\; eligible subscriptions and geographic restrictions ap
  ply.\n\nVenue\nMetLife Stadium\nEast Rutherford\n\nSchedule source: https:
  //www.nfl.com/games/patriots-at-jets-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:MetLife Stadium\nEast Rutherford
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5979,9 +5979,9 @@ BEGIN:VEVENT
 SUMMARY:Tampa Bay Buccaneers @ Atlanta Falcons
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261227T185834Z
+DTSTAMP:20261228T000335Z
 UID:9c24a892af6c87f32aaee862c3c95c0d@nfl-calendar.local
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
@@ -5995,7 +5995,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nTampa Bay Buccaneers @ Atlanta Falcons
  tings are for the US\; eligible subscriptions and geographic restrictions 
  apply.\n\nVenue\nMercedes-Benz Stadium\nAtlanta\n\nSchedule source: https:
  //www.nfl.com/games/buccaneers-at-falcons-2026-reg-16
-LAST-MODIFIED:20261227T185834Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Mercedes-Benz Stadium\nAtlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6005,9 +6005,9 @@ BEGIN:VEVENT
 SUMMARY:Tennessee Titans @ Las Vegas Raiders
 DTSTART:20261227T210500Z
 DTEND:20261228T002000Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261228T000335Z
 UID:ae79e3e7640bb66078b400dd99fe5dde@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nTennessee Titans @ Las Vegas Raiders\n
@@ -6021,7 +6021,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nTennessee Titans @ Las Vegas Raiders\n
  or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
  enue\nAllegiant Stadium\nParadise\n\nSchedule source: https://www.nfl.com/
  games/titans-at-raiders-2026-reg-16
-LAST-MODIFIED:20261215T052246Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Allegiant Stadium\nParadise
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6031,9 +6031,9 @@ BEGIN:VEVENT
 SUMMARY:San Francisco 49ers @ Kansas City Chiefs
 DTSTART:20261227T212500Z
 DTEND:20261228T004000Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261228T000335Z
 UID:91ed3471db2577551c28802d5e4d5a51@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
@@ -6047,7 +6047,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
  stings are for the US\; eligible subscriptions and geographic restrictions
   apply.\n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https
  ://www.nfl.com/games/49ers-at-chiefs-2026-reg-16
-LAST-MODIFIED:20261215T052246Z
+LAST-MODIFIED:20261228T000335Z
 LOCATION:Arrowhead Stadium\nKansas City
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
