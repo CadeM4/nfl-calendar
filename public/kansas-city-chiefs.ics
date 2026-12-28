@@ -364,9 +364,9 @@ BEGIN:VEVENT
 SUMMARY:San Francisco 49ers @ Kansas City Chiefs
 DTSTART:20261227T212500Z
 DTEND:20261228T004000Z
-DTSTAMP:20261228T000335Z
+DTSTAMP:20261228T095842Z
 UID:91ed3471db2577551c28802d5e4d5a51@nfl-calendar.local
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
@@ -380,7 +380,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nSan Francisco 49ers @ Kansas City Chief
  stings are for the US\; eligible subscriptions and geographic restrictions
   apply.\n\nVenue\nArrowhead Stadium\nKansas City\n\nSchedule source: https
  ://www.nfl.com/games/49ers-at-chiefs-2026-reg-16
-LAST-MODIFIED:20261228T000335Z
+LAST-MODIFIED:20261228T095842Z
 LOCATION:Arrowhead Stadium\nKansas City
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

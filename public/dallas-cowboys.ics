@@ -365,9 +365,9 @@ BEGIN:VEVENT
 SUMMARY:Jacksonville Jaguars @ Dallas Cowboys
 DTSTART:20261228T012000Z
 DTEND:20261228T043500Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20261228T095842Z
 UID:3adabc7185c011fdef2ae47cebbcf712@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nJacksonville Jaguars @ Dallas Cowboys\n
@@ -378,7 +378,7 @@ DESCRIPTION:NFL 2026 · Week 16\n\nJacksonville Jaguars @ Dallas Cowboys\n
  g listings are for the US\; eligible subscriptions and geographic restrict
  ions apply.\nUS national broadcast.\n\nVenue\nAT&T Stadium\nArlington\n\nS
  chedule source: https://www.nfl.com/games/jaguars-at-cowboys-2026-reg-16
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20261228T095842Z
 LOCATION:AT&T Stadium\nArlington
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

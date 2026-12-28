@@ -1392,22 +1392,22 @@
     "fingerprint": "f787fa8ffbc17a18231e22569e755d9fd22d3c28989ab17b16062c372635d1b0"
   },
   "2026-REG-TEN-LV": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-28T00:03:35Z",
-    "fingerprint": "9d0e5b8e5bc846f67569511ca528492cd564ff1f70e9fdd70fe5ccc254345579"
+    "modified": "2026-12-28T09:58:42Z",
+    "fingerprint": "26fc7bfb35f9b751b563851c53f687ec502b834651cd35ee35ad99a642e45dbe"
   },
   "2026-REG-SF-KC": {
-    "sequence": 2,
+    "sequence": 3,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-28T00:03:35Z",
-    "fingerprint": "4b7dd4a3da9052c47bedfc9970a81b3c3b60ca3dfa427876a4877cd06657133e"
+    "modified": "2026-12-28T09:58:42Z",
+    "fingerprint": "6f2ff0c060cb25f21c6e74fc1d314b70999fb28df38df9737b8ccf80dc858454"
   },
   "2026-REG-JAX-DAL": {
-    "sequence": 0,
+    "sequence": 1,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-09-27T00:50:47Z",
-    "fingerprint": "c809ca90d40a656c23f8f9e8c3f167305dbe5b6f7290933ab06c9d194edc2cb9"
+    "modified": "2026-12-28T09:58:42Z",
+    "fingerprint": "87a5d3defee92f7de595f05aea99cf5d94a18aae565894e2735e6eea9af857cd"
   },
   "2026-REG-NYG-DET": {
     "sequence": 1,

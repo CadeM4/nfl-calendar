@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-28T00:03:35Z",
+  "fetched_at": "2026-12-28T09:58:42Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10576,7 +10576,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/titans-at-raiders-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e442c-4feb-11f1-abca-2c54536568a9",
@@ -10621,7 +10621,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "live",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/49ers-at-chiefs-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e473f-4feb-11f1-abca-2c54536568a9",
@@ -10665,7 +10665,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/jaguars-at-cowboys-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e4a3a-4feb-11f1-abca-2c54536568a9",

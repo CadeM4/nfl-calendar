@@ -1,92 +1,14 @@
 [
   {
     "kind": "UPDATED",
-    "id": "2026-REG-ARI-NO",
-    "away": "ARI",
-    "home": "NO",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-CAR-PIT",
-    "away": "CAR",
-    "home": "PIT",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-CLE-BAL",
-    "away": "CLE",
-    "home": "BAL",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-LAC-MIA",
-    "away": "LAC",
-    "home": "MIA",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-NE-NYJ",
-    "away": "NE",
-    "home": "NYJ",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
-    "id": "2026-REG-TB-ATL",
-    "away": "TB",
-    "home": "ATL",
-    "week": 16,
-    "fields": {
-      "status": {
-        "before": "live",
-        "after": "final"
-      }
-    }
-  },
-  {
-    "kind": "UPDATED",
     "id": "2026-REG-TEN-LV",
     "away": "TEN",
     "home": "LV",
     "week": 16,
     "fields": {
       "status": {
-        "before": "scheduled",
-        "after": "live"
+        "before": "live",
+        "after": "final"
       }
     }
   },
@@ -98,8 +20,21 @@
     "week": 16,
     "fields": {
       "status": {
+        "before": "live",
+        "after": "final"
+      }
+    }
+  },
+  {
+    "kind": "UPDATED",
+    "id": "2026-REG-JAX-DAL",
+    "away": "JAX",
+    "home": "DAL",
+    "week": 16,
+    "fields": {
+      "status": {
         "before": "scheduled",
-        "after": "live"
+        "after": "final"
       }
     }
   }
