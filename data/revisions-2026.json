@@ -1410,10 +1410,10 @@
     "fingerprint": "87a5d3defee92f7de595f05aea99cf5d94a18aae565894e2735e6eea9af857cd"
   },
   "2026-REG-NYG-DET": {
-    "sequence": 1,
+    "sequence": 2,
     "created": "2026-09-27T00:50:47Z",
-    "modified": "2026-12-15T05:22:46Z",
-    "fingerprint": "3d18cb43af877f8668059ed758757574c6c15902a2ce0daf680b46a393c16d9d"
+    "modified": "2026-12-29T09:46:14Z",
+    "fingerprint": "758996e932fc66a87a72f5c409b74af70a23cbea2f960ec38f6c2ff9bc6375e1"
   },
   "2026-REG-CAR-PIT": {
     "sequence": 6,

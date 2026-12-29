@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "fetched_at": "2026-12-28T23:52:16Z",
+  "fetched_at": "2026-12-29T09:46:14Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -10711,7 +10711,7 @@
           "Streaming listings are for the US; eligible subscriptions and geographic restrictions apply."
         ]
       },
-      "status": "scheduled",
+      "status": "final",
       "source_url": "https://www.nfl.com/games/giants-at-lions-2026-reg-16",
       "source_ids": {
         "nfl": "ac9e4d51-4feb-11f1-abca-2c54536568a9",
