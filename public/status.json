@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-29T09:46:14Z",
+  "fetched_at": "2026-12-29T21:22:57Z",
   "source": {
     "name": "NFL.com official schedule and game-specific viewing data",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-1"
@@ -437,6 +437,6 @@
     }
   ],
   "primetime_count": 57,
-  "change_count": 1,
+  "change_count": 0,
   "refresh_hours": 6
 }

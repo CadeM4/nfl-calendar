@@ -1,8 +1,5 @@
 # Schedule changes
 
-Verified: 2026-12-29T09:46:14Z
+Verified: 2026-12-29T21:22:57Z
 
-## UPDATED: NYG @ DET — Week 16
-
-- Status: scheduled → final
-
+No event changes since the previous successful refresh.
