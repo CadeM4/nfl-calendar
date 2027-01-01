@@ -6104,9 +6104,9 @@ BEGIN:VEVENT
 SUMMARY:Baltimore Ravens @ Cincinnati Bengals
 DTSTART:20270101T011500Z
 DTEND:20270101T043000Z
-DTSTAMP:20260927T005047Z
+DTSTAMP:20270101T095643Z
 UID:225176ee091f2a1c459d8d52a0308448@nfl-calendar.local
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:NFL,Football,Week 17
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 17\n\nBaltimore Ravens @ Cincinnati Bengals\n
@@ -6117,7 +6117,7 @@ DESCRIPTION:NFL 2026 · Week 17\n\nBaltimore Ravens @ Cincinnati Bengals\n
  for the US\; eligible subscriptions and geographic restrictions apply.\nUS
   national broadcast.\n\nVenue\nPaycor Stadium\nCincinnati\n\nSchedule sour
  ce: https://www.nfl.com/games/ravens-at-bengals-2026-reg-17
-LAST-MODIFIED:20260927T005047Z
+LAST-MODIFIED:20270101T095643Z
 LOCATION:Paycor Stadium\nCincinnati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

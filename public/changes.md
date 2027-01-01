@@ -1,5 +1,8 @@
 # Schedule changes
 
-Verified: 2026-12-31T20:58:09Z
+Verified: 2027-01-01T09:56:43Z
 
-No event changes since the previous successful refresh.
+## UPDATED: BAL @ CIN — Week 17
+
+- Status: scheduled → final
+
